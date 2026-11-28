@@ -188,6 +188,16 @@
   "gamerpower": {
     "items": [
       {
+        "id": "3864",
+        "title": "The Sims 4: Free Maker Packs",
+        "platforms": "PC, Playstation 4, Xbox One",
+        "type": "DLC",
+        "key": false,
+        "worth": null,
+        "endsAt": "2026-12-14 23:59:00",
+        "url": "https://www.gamerpower.com/open/the-sims-4-free-maker-packs"
+      },
+      {
         "id": "3863",
         "title": "Lonely in the Winter (itch.io)",
         "platforms": "PC, Itch.io, DRM-Free",
