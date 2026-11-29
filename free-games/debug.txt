@@ -1,26 +1,13 @@
-HTTP 200, uzunluk 1087669, stilsiz 963719
-giveaway içeren etiket: 16
-   etiket: <div _ngcontent-gogcom-store-c856394590="" id="giveaway" data-sid="5fc1d634-cb15-4288-a390-3d4da7d981b6" selenium-id="giveawaySection">
-   etiket: <div _ngcontent-gogcom-store-c856394590="" customcolors="" class="giveaway">
-   etiket: <a _ngcontent-gogcom-store-c856394590="" class="giveaway__overlay-link" href="https://www.gog.com/en/game/dead_age_2" selenium-id="giveawayOverlayLink">
-   etiket: <div _ngcontent-gogcom-store-c856394590="" class="giveaway__image" selenium-id="giveawayImage">
-   etiket: <picture _ngcontent-gogcom-store-c3722161160="" class="giveaway__image">
-   etiket: <source _ngcontent-gogcom-store-c3722161160="" srcset="https://images.gog-statics.com/11df9d69f6815d8fdd74ab99f316ea31a3c9cb86e7d564eee661db1ce9a591e1_giveaway_465w.webp, https://images.gog-statics.com/11df9d69f6815d8fdd74ab99f316ea31a3c9cb86e7d564eee661db1ce9
-   etiket: <source _ngcontent-gogcom-store-c3722161160="" srcset="https://images.gog-statics.com/11df9d69f6815d8fdd74ab99f316ea31a3c9cb86e7d564eee661db1ce9a591e1_giveaway_465w.jpg, https://images.gog-statics.com/11df9d69f6815d8fdd74ab99f316ea31a3c9cb86e7d564eee661db1ce9a
-   etiket: <source _ngcontent-gogcom-store-c3722161160="" srcset="https://images.gog-statics.com/11df9d69f6815d8fdd74ab99f316ea31a3c9cb86e7d564eee661db1ce9a591e1_giveaway_943x418.webp, https://images.gog-statics.com/11df9d69f6815d8fdd74ab99f316ea31a3c9cb86e7d564eee661db1
+başlangıç 447165
+bölüm uzunluğu 3864
+sınıf adları: giveaway giveaway__overlay-link giveaway__image giveaway__content giveaway__content--loading giveaway__loader
+selenium-id değerleri: giveawaySection giveawayOverlayLink giveawayImage giveawayLoading
 
---- ilk etiketten sonraki 2500 karakter (ham):
-<div _ngcontent-gogcom-store-c856394590="" id="giveaway" data-sid="5fc1d634-cb15-4288-a390-3d4da7d981b6" selenium-id="giveawaySection"><div _ngcontent-gogcom-store-c856394590="" customcolors="" class="giveaway"><a _ngcontent-gogcom-store-c856394590="" class="giveaway__overlay-link" href="https://www.gog.com/en/game/dead_age_2" selenium-id="giveawayOverlayLink"></a><div _ngcontent-gogcom-store-c856394590="" class="giveaway__image" selenium-id="giveawayImage"><store-picture _ngcontent-gogcom-store-c856394590="" _nghost-gogcom-store-c3722161160=""><picture _ngcontent-gogcom-store-c3722161160="" class="giveaway__image"><source _ngcontent-gogcom-store-c3722161160="" srcset="https://images.gog-statics.com/11df9d69f6815d8fdd74ab99f316ea31a3c9cb86e7d564eee661db1ce9a591e1_giveaway_465w.webp, https://images.gog-statics.com/11df9d69f6815d8fdd74ab99f316ea31a3c9cb86e7d564eee661db1ce9a591e1_giveaway_465w_2x.webp 2x" type="image/webp" media="(min-width:1024px)"><source _ngcontent-gogcom-store-c3722161160="" srcset="https://images.gog-statics.com/11df9d69f6815d8fdd74ab99f316ea31a3c9cb86e7d564eee661db1ce9a591e1_giveaway_465w.jpg, https://images.gog-statics.com/11df9d69f6815d8fdd74ab99f316ea31a3c9cb86e7d564eee661db1ce9a591e1_giveaway_465w_2x.jpg 2x" type="image/jpeg" media="(min-width:1024px)"><!----><!----><source _ngcontent-gogcom-store-c3722161160="" srcset="https://images.gog-statics.com/11df9d69f6815d8fdd74ab99f316ea31a3c9cb86e7d564eee661db1ce9a591e1_giveaway_943x418.webp, https://images.gog-statics.com/11df9d69f6815d8fdd74ab99f316ea31a3c9cb86e7d564eee661db1ce9a591e1_giveaway_943x418_2x.webp 2x" type="image/webp" media="(min-width:600px)"><source _ngcontent-gogcom-store-c3722161160="" srcset="https://images.gog-statics.com/11df9d69f6815d8fdd74ab99f316ea31a3c9cb86e7d564eee661db1ce9a591e1_giveaway_943x418.jpg, https://images.gog-statics.com/11df9d69f6815d8fdd74ab99f316ea31a3c9cb86e7d564eee661db1ce9a591e1_giveaway_943x418_2x.jpg 2x" type="image/jpeg" media="(min-width:600px)"><!----><!----><source _ngcontent-gogcom-store-c3722161160="" srcset="https://images.gog-statics.com/11df9d69f6815d8fdd74ab99f316ea31a3c9cb86e7d564eee661db1ce9a591e1_giveaway_567x333.webp, https://images.gog-statics.com/11df9d69f6815d8fdd74ab99f316ea31a3c9cb86e7d564eee661db1ce9a591e1_giveaway_567x333_2x.webp 2x" type="image/webp" media="(min-width:414px)"><source _ngcontent-gogcom-store-c3722161160="" srcset="https://images.gog-statics.com/11df9d69f6815d8fdd74ab99f316ea31a3c9cb86e7d564eee661db1ce9a591
+--- resim ve script çıkarılmış ham HTML (ilk 2800):
+id="giveaway" data-sid="5fc1d634-cb15-4288-a390-3d4da7d981b6" selenium-id="giveawaySection"><div customcolors="" class="giveaway"><a class="giveaway__overlay-link" href="https://www.gog.com/en/game/dead_age_2" selenium-id="giveawayOverlayLink"></a><div class="giveaway__image" selenium-id="giveawayImage"><store-picture> <!----><!----><!----></store-picture></div><div class="giveaway__content giveaway__content--loading"><div class="giveaway__loader" selenium-id="giveawayLoading"></div><!----><!----><!----><!----></div></div><!----><!----></div><!----><!----><!----><!----></giveaway><!----><!----><!----><products-section>
 
---- aynı bölgenin metni:
-Check out new additions to GOG Preservation Program <source _ngcontent-gogcom-store-c3722161160="" srcset="https://images
+--- düz metin:
+id="giveaway" data-sid="5fc1d634-cb15-4288-a390-3d4da7d981b6" selenium-id="giveawaySection">
 
-/game/ bağlantı sayısı: 56 (ilk 10): https://www.gog.com/en/game/the_blood_of_dawnwalker | https://www.gog.com/en/game/control_resonant | https://www.gog.com/en/game/the_witcher_3_wild_hunt_game_of_the_year_edition | https://www.gog.com/en/game/cyberpunk_2077_ultimate_edition | https://www.gog.com/en/game/doom_eternal_deluxe_edition | https://www.gog.com/en/game/silent_hill_f | https://www.gog.com/en/game/heroes_of_might_and_magic_3_complete_edition | https://www.gog.com/en/game/gothic_1_remake | https://www.gog.com/en/game/dragon_age_origins | https://www.gog.com/en/game/baldurs_gate_dark_alliance_ii
-
-"giveaway" geçen metin parçaları:
-    giveaway _nghost-gogcom-store-c856394590="">
-    giveaway" data-sid="5fc1d634-cb15-4288-a390-3d4da7d981b6" selenium-id="giveawaySection">
-    giveaway">
-    giveaway__overlay-link" href="https://www.gog.com/en/game/dead_age_2" selenium-id="giveawayOverlayLink">
-    giveaway__image" selenium-id="giveawayImage">
-    giveaway__image">
+--- bölümdeki tüm bağlantılar: https://www.gog.com/en/game/dead_age_2
+--- img alt: Dead Age 2 giveaway
