@@ -59,6 +59,7 @@ async function getEpic() {
 // ---------- Steam (kalıcı ücretsiz: %100 indirimli oyunlar) ----------
 // Free-to-play oyunlar ve "hafta sonu ücretsiz" denemeleri bu listeye girmez; sadece hesaba kalıcı eklenenler.
 const decode = (t) => t
+  .replace(/&#(\d+);/g, (_, n) => String.fromCodePoint(Number(n))).replace(/&#x([0-9a-f]+);/gi, (_, n) => String.fromCodePoint(parseInt(n, 16)))
   .replace(/&amp;/g, '&').replace(/&quot;/g, '"').replace(/&#x27;|&#39;/g, "'")
   .replace(/&lt;/g, '<').replace(/&gt;/g, '>').replace(/<[^>]+>/g, '').replace(/\s+/g, ' ').trim();
 
@@ -122,8 +123,31 @@ async function getGog() {
     const first = data.products[0];
     throw new Error(`GOG ürünleri ayrıştırılamadı (alanlar: ${Object.keys(first).join(',')}; fiyat: ${JSON.stringify(first.price)?.slice(0, 120)})`);
   }
+  // Giveaway: ana sayfa okunamazsa katalog sonuçları yine de döner.
+  const giveaways = await getGogGiveaway().catch((e) => { console.warn(`UYARI GOG giveaway: ${e.message}`); return []; });
+  for (const g of giveaways) {
+    if (!items.some((i) => i.url?.includes(g.slug))) items.push({ id: g.id, title: g.title, url: g.url }); // katalogda zaten varsa tekrarlama
+  }
   items.sort((a, b) => a.title.localeCompare(b.title));
   return { key: items.map((i) => i.id).sort().join('|'), items };
+}
+
+// GOG giveaway'leri katalogda indirim olarak görünmez; ana sayfadaki giveaway bölümünde durur.
+// Bölümün içeriği (zamanlayıcı, düğme) tarayıcıda yüklenir, ama oyunun bağlantısı ve görsel adı sunucudan gelir.
+async function getGogGiveaway() {
+  const res = await fetch('https://www.gog.com/en', { headers: { 'user-agent': UA, 'accept-language': 'en-US,en;q=0.9' } });
+  if (!res.ok) throw new Error(`GOG ana sayfası hata verdi: HTTP ${res.status}`);
+  const html = (await res.text()).replace(/<style[\s\S]*?<\/style>/g, '');
+  const start = html.indexOf('selenium-id="giveawaySection"');
+  if (start < 0) return []; // şu an giveaway yok
+  const end = html.indexOf('</giveaway>', start);
+  const section = html.slice(start, end > 0 ? end : start + 8000);
+  const link = section.match(/class="giveaway__overlay-link"[^>]*href="([^"]+)"/)?.[1] ?? section.match(/href="(https:\/\/www\.gog\.com\/[^"]*\/game\/[^"]+)"/)?.[1];
+  if (!link) throw new Error('GOG giveaway bölümü var ama oyun bağlantısı okunamadı.');
+  const slug = (link.split('/game/')[1] ?? '').split(/[?#]/)[0];
+  const alt = decode(section.match(/alt="([^"]*)"/)?.[1] ?? '').replace(/\s+giveaway$/i, '').trim();
+  const name = alt || slug.split('_').filter(Boolean).map((w) => w[0].toUpperCase() + w.slice(1)).join(' ');
+  return [{ id: `giveaway:${slug}`, title: `${name} (giveaway)`, url: link, slug }];
 }
 
 // ---------- LootScraper (Prime Gaming, Humble, App Store, Play Store, Fab, Epic mobil) ----------
@@ -213,6 +237,37 @@ async function getGamerPower(knownTitles) {
     });
   }
   return { items };
+}
+
+// ---------- Play Store (9to5Toys günlük Google Play fırsatları) ----------
+// Google Play'in resmi bir fiyat düşüşü listesi yok; 9to5Toys her gün ücretsiz olanları <strong>FREE</strong> (Reg. $5) olarak listeler.
+// Yayını her çalıştırmada okur, yazıyı sadece yeni bir yazı çıkınca çeker.
+const PLAY_FEED = 'https://9to5toys.com/guides/android/feed/';
+
+async function getPlay(prev) {
+  const res = await fetch(PLAY_FEED, { headers: { 'user-agent': UA, accept: 'application/rss+xml, application/xml, text/xml, */*' } });
+  if (!res.ok) throw new Error(`9to5Toys yayını hata verdi: HTTP ${res.status}`);
+  const xml = await res.text();
+  const latest = [...xml.matchAll(/<item>([\s\S]*?)<\/item>/g)]
+    .map((m) => ({ link: (m[1].match(/<link>([^<]+)<\/link>/)?.[1] ?? '').trim(), date: Date.parse(m[1].match(/<pubDate>([^<]+)</)?.[1] ?? '') }))
+    .filter((x) => /google-play-deals/i.test(x.link) && Number.isFinite(x.date))
+    .sort((a, b) => b.date - a.date)[0];
+  if (!latest) throw new Error('9to5Toys yayınında Google Play fırsatları yazısı bulunamadı.');
+  if (prev?.post === latest.link && Array.isArray(prev.items)) return prev; // aynı yazı, tekrar çekme
+
+  const r = await fetch(latest.link, { headers: { 'user-agent': UA, 'accept-language': 'en-US,en;q=0.9' } });
+  if (!r.ok) throw new Error(`9to5Toys yazısı hata verdi: HTTP ${r.status}`);
+  const html = await r.text();
+  const items = [];
+  const re = /<p[^>]*>([^<]*?)(?:<br\s*\/?>\s*)+<a\b[^>]*href="https:\/\/play\.google\.com\/store\/apps\/details\?id=([\w.]+)[^"]*"[^>]*>\s*<strong>\s*FREE\s*<\/strong>\s*(?:\(\s*Reg\.?\s*([^)]*?)\s*\))?/gi;
+  for (const m of html.matchAll(re)) {
+    const title = decode(m[1]);
+    if (!title || items.some((i) => i.id === m[2])) continue;
+    items.push({ id: m[2], title, url: `https://play.google.com/store/apps/details?id=${m[2]}`, reg: m[3] ? decode(m[3]) : null });
+  }
+  if (!items.length && /<strong>\s*FREE/i.test(html)) throw new Error('9to5Toys yazısındaki ücretsiz uygulamalar ayrıştırılamadı (sayfa yapısı değişmiş olabilir).');
+  const seen = [...new Set([...items.map((i) => i.id), ...(prev?.seen ?? [])])].slice(0, 800);
+  return { post: latest.link, postDate: new Date(latest.date).toISOString().slice(0, 10), items, seen };
 }
 
 // ---------- Legion Gaming Community (Game Key Drops) ----------
@@ -344,6 +399,7 @@ try {
 const previousEpicKey = previous.epic?.key ?? previous.key ?? null; // eski dosya biçimiyle uyumlu
 const previousSteamIds = new Set((previous.steam?.items ?? []).map((i) => i.id));
 const previousGogIds = new Set((previous.gog?.items ?? []).map((i) => i.id));
+const previousPlay = previous.play ?? null;
 const previousGpIds = new Set((previous.gamerpower?.items ?? []).map((i) => i.id));
 const previousLootSeen = new Set(previous.lootscraper?.seen ?? []);
 const previousLegionUrls = new Set((previous.legion?.events ?? []).map((e) => e.url));
@@ -359,6 +415,7 @@ const gp = await getGamerPower([
   ...(epic?.current ?? []).map((i) => i.title), ...(steam?.items ?? []).map((i) => i.title),
   ...(gog?.items ?? []).map((i) => i.title), ...(loot?.items ?? []).map((i) => i.title),
 ]).catch((e) => { errors.push(`GamerPower: ${e.message}`); return null; });
+const play = await getPlay(previousPlay).catch((e) => { errors.push(`Play: ${e.message}`); return null; });
 let legionDebug = '';
 const legion = await getLegion().catch((e) => { errors.push(`Legion: ${e.message}`); legionDebug = e.debug ?? ''; return null; });
 errors.forEach((e) => console.warn(`UYARI ${e}`));
@@ -387,7 +444,7 @@ const lines = [
     ? (steam.items.length ? steam.items.map((i) => `- [${i.title}](${i.url})`) : ['- Şu an kalıcı ücretsiz oyun görünmüyor.'])
     : [`- Veri alınamadı (${errors.find((e) => e.startsWith('Steam:')) ?? 'bilinmeyen hata'}).`]),
   '',
-  '## GOG — bedava (indirimle)',
+  '## GOG — bedava (giveaway ve %100 indirim)',
   '',
   ...(gog
     ? (gog.items.length ? gog.items.map((i) => `- [${i.title}](${i.url})`) : ['- Şu an bedava oyun görünmüyor.'])
@@ -411,6 +468,16 @@ const lines = [
   '',
   `Veri: [GamerPower](${GP_URL})`,
   '',
+  '## Play Store — ücretsiz uygulama ve oyunlar (%100 indirim)',
+  '',
+  ...(play
+    ? (play.items.length
+      ? play.items.slice(0, 60).map((i) => `- [${i.title}](${i.url})${i.reg ? ` — normalde ${i.reg}` : ''}`)
+      : ['- Şu an listede ücretsiz uygulama görünmüyor.'])
+    : [`- Veri alınamadı (${errors.find((e) => e.startsWith('Play:')) ?? 'bilinmeyen hata'}).`]),
+  '',
+  `Kaynak: [9to5Toys günlük Google Play fırsatları](${play?.post ?? 'https://9to5toys.com/guides/android/'})${play?.postDate ? `, ${play.postDate}` : ''}. Süre dolmuş olabilir, almadan önce Play Store'da fiyatı kontrol et.`,
+  '',
   '## Legion Gaming Community — Game Key Drops',
   '',
   ...(legion
@@ -431,6 +498,7 @@ await writeFile(`${OUT_DIR}/latest.json`, JSON.stringify({
   gog: gog ?? previous.gog ?? null,
   lootscraper: loot ? { seen: [...new Set([...loot.allIds, ...previousLootSeen])].slice(0, 600), items: loot.items } : previous.lootscraper ?? null,
   gamerpower: gp ? { items: gp.items } : previous.gamerpower ?? null,
+  play: play ?? previous.play ?? null,
   legion: legion ? { events: legion.events, reminded: [...previousLegionReminded] } : previous.legion ?? null,
   fabReminder: previousFabReminder,
 }, null, 2) + '\n');
@@ -478,7 +546,7 @@ if (newGog.length) {
     plain: [
       ...newGog.map((i) => `• ${i.title}\n  ${i.url}`),
       '',
-      'Hesabına eklemek için sayfada sepete ekleyip ücretsiz satın al. Süre sınırlı olabilir.',
+      'Hesabına eklemek için GOG ana sayfasındaki giveaway bölümünden ya da oyunun sayfasından ücretsiz al. Süre sınırlı olabilir.',
     ].join('\n'),
     links: newGog.map((i) => ({ label: i.title, url: i.url })),
   });
@@ -521,6 +589,31 @@ if (gp) {
       });
     } else {
       console.log('GamerPower: bildirim gerekmiyor.');
+    }
+  }
+}
+
+// Play Store: ilk çalıştırmada mevcut listeyi sessizce kaydet, sonra sadece yeni ücretsiz olanları bildir.
+if (play) {
+  if (!previousPlay) {
+    console.log(`Play Store: ilk çalıştırma, ${play.items.length} mevcut uygulama sessizce kaydedildi.`);
+  } else {
+    const seenBefore = new Set(previousPlay.seen ?? []);
+    const fresh = play.items.filter((i) => !seenBefore.has(i.id));
+    if (fresh.length) {
+      const shown = fresh.slice(0, 8);
+      await notify({
+        title: `Play Store'da ücretsiz: ${shown.map((i) => i.title).join(', ')}`.slice(0, 200),
+        plain: [
+          ...shown.map((i) => `• ${i.title}${i.reg ? ` (normalde ${i.reg})` : ''}\n  ${i.url}`),
+          ...(fresh.length > shown.length ? [`... ve ${fresh.length - shown.length} tane daha (liste: free-games/latest.md)`] : []),
+          '',
+          'Süre dolmuş olabilir; almadan önce Play Store\'da fiyatın "Yükle" olduğuna bak. Kaynak: 9to5Toys',
+        ].join('\n'),
+        links: shown.map((i) => ({ label: i.title, url: i.url })),
+      });
+    } else {
+      console.log('Play Store: bildirim gerekmiyor.');
     }
   }
 }
