@@ -1,24 +1,35 @@
-FEED https://9to5toys.com/feed/ HTTP 200 öğe=50 googleplay=1 ilk=https://9to5toys.com/2026/11/13/todays-highlight-google-play-deals-49/ Fri, 13 Nov 2026 18:07:08 +0000
-FEED https://9to5toys.com/?s=google+play+deals&feed=rss2 HTTP 200 öğe=50 googleplay=8 ilk=https://9to5toys.com/2026/11/04/todays-highlight-google-play-deals-43/ Wed, 04 Nov 2026 18:31:36 +0000
-FEED https://9to5toys.com/tag/google-play-deals/feed/ HTTP 404 öğe=0 googleplay=0 ilk=- 
-FEED https://9to5toys.com/guides/android/feed/ HTTP 200 öğe=50 googleplay=8 ilk=https://9to5toys.com/2026/11/13/todays-highlight-google-play-deals-49/ Fri, 13 Nov 2026 18:07:08 +0000
-FEED https://9to5toys.com/guides/apps/feed/ HTTP 200 öğe=47 googleplay=8 ilk=https://9to5toys.com/2026/11/13/todays-highlight-google-play-deals-49/ Fri, 13 Nov 2026 18:07:08 +0000
 
-MAKALE https://9to5toys.com/2026/11/13/todays-highlight-google-play-deals-49/ (yayından)
-HTTP 200 uzunluk 147580
-play bağlantısı: 35 benzersiz: 35
+GOG [mevcut sorgu (indirimli + fiyat 0)] HTTP 200 productCount=0 dönen=0 alanlar=pages,currentlyShownProductCount,productCount,products,dreamlistGames,filters,searchAlgo
 
---- bağlantı #1 çevresi:
- x" aria-hidden="true" class="wp-block-spacer"></div> <div class="wp-block-media-text" style="grid-template-columns:20% auto"><figure class="wp-block-media-text__media"><img decoding="async" src="https://play-lh.googleusercontent.com/CMgcE5Xz3-zTVg6SfSCmYDYealDT5YwmV7ozYHnflB4VLwobwaGWeVd3vfxYKKgM_QC7iHjCefY8MnKWu2bi=s512" alt="War of Blood - Sandbox Sim"/></figure><div class="wp-block-media-text__content"> <p class="wp-block-paragraph">War of Blood &#8211; Sandbox Sim<br><br><a href="https://play.google.com/store/apps/details?id=com.GorillaGamesStuido.FantasyWar"><strong>FREE</strong> (Reg. $5)</a></p> </div></div> <div class="wp-block-media-text" style="grid-template-columns:20% auto"><figure class="wp-block-media-text__media"><img decoding="async" src="https://play-lh.googleusercontent.com/xDoC8Ch2w-COQD7g0qqeLYJC3sNR9m0OJqswGNXqUDi9g0LacSnrANX2jaRBkg02KVqWjtOAuAKXOD7r_gKe5Q=s512" alt="Echoes of Vatheria"/></figure><div class="wp-block-media-text__content"> <p class="wp-block-p
+GOG [indirimli, en ucuzdan] HTTP 200 productCount=5731 dönen=48 alanlar=pages,currentlyShownProductCount,productCount,products,dreamlistGames,filters,searchAlgo
+   ürün alanları: id,slug,features,screenshots,userPreferredLanguage,releaseDate,storeReleaseDate,productType,title,coverHorizontal,coverVertical,logo,galaxyBackgroundImage,developers,publishers,operatingSystems,price,productState,genres,tags,reviewsRating,reviewsCount,editions,ratings,storeLink 
+   ilk ürün fiyat: {"final":"$0.19","base":"$0.99","discount":"-81%","finalMoney":{"amount":"0.19","currency":"USD","discount":"0.80"},"baseMoney":{"amount":"0.99","currency":"USD"}}
+   - 1207664263 | The Samaritan Paradox | "$0.19" | base "$0.99" | indirim -81%
+   - 1254210921 | The Black Within | "$0.25" | base "$4.99" | indirim -95%
+   - 1455120451 | Valhalla Hills: Two-Horned Helmet Edition Upgrade | "$0.29" | base "$2.99" | indirim -90%
+   - 1133833550 | Alien Earth | "$0.35" | base "$3.59" | indirim -90%
+   - 1127783092 | Hentai Jigsaw Puzzle | "$0.35" | base "$1.49" | indirim -77%
+   - 1191986305 | Pizza Connection | "$0.35" | base "$3.59" | indirim -90%
+   - 1175067557 | Pizza Connection 2 | "$0.35" | base "$3.59" | indirim -90%
+   - 1207667133 | Anomaly Korea | "$0.39" | base "$2.99" | indirim -87%
+   - 1207667143 | Anomaly Warzone Earth Mobile Campaign | "$0.39" | base "$2.99" | indirim -87%
+   - 1207661723 | Journey of a Roach | "$0.39" | base "$3.99" | indirim -90%
 
---- bağlantı #2 çevresi:
- sStuido.FantasyWar"><strong>FREE</strong> (Reg. $5)</a></p> </div></div> <div class="wp-block-media-text" style="grid-template-columns:20% auto"><figure class="wp-block-media-text__media"><img decoding="async" src="https://play-lh.googleusercontent.com/xDoC8Ch2w-COQD7g0qqeLYJC3sNR9m0OJqswGNXqUDi9g0LacSnrANX2jaRBkg02KVqWjtOAuAKXOD7r_gKe5Q=s512" alt="Echoes of Vatheria"/></figure><div class="wp-block-media-text__content"> <p class="wp-block-paragraph">Echoes of Vatheria<br><br><a href="https://play.google.com/store/apps/details?id=com.blindsidedgames.echoesofvasteria"><strong>FREE</strong> (Reg. $2)</a></p> </div></div> <div class="wp-block-media-text" style="grid-template-columns:20% auto"><figure class="wp-block-media-text__media"><img decoding="async" src="https://play-lh.googleusercontent.com/wQpcqR_TXBzoqj9c5FF54ZyKaO53gERGYPcTX4UYW1_AdJf3PbqtE0HSwnYIyAzCBChrI1p7LPgI7jXD5D-Pew=s512" alt="Forgotten Memories"/></figure><div class="wp-block-media-text__content"> <p class="wp-bloc
+GOG [fiyat 0 (indirimsiz dahil)] HTTP 200 productCount=439 dönen=48 alanlar=pages,currentlyShownProductCount,productCount,products,dreamlistGames,filters,searchAlgo
+   ürün alanları: id,slug,features,screenshots,userPreferredLanguage,releaseDate,storeReleaseDate,productType,title,coverHorizontal,coverVertical,logo,galaxyBackgroundImage,developers,publishers,operatingSystems,price,productState,genres,tags,reviewsRating,reviewsCount,editions,ratings,storeLink 
+   ilk ürün fiyat: {"final":"$0.00","base":"$0.00","discount":null,"finalMoney":{"amount":"0.00","currency":"USD","discount":"0.00"},"baseMoney":{"amount":"0.00","currency":"USD"}}
+   - 1749944763 | Office Party Tech Demo | "$0.00" | base "$0.00" | indirim ?
+   - 1688102341 | Secret Files: Tunguska - Remastered Demo | "$0.00" | base "$0.00" | indirim ?
+   - 1899459325 | Mothville: The City of Hidden Things Demo | "$0.00" | base "$0.00" | indirim ?
+   - 1944263720 | PARALLAXIS Demo | "$0.00" | base "$0.00" | indirim ?
+   - 1746915002 | Rustwater Demo | "$0.00" | base "$0.00" | indirim ?
+   - 1570934743 | Glasshouse Demo | "$0.00" | base "$0.00" | indirim ?
+   - 1682691070 | COP BASTARD Demo | "$0.00" | base "$0.00" | indirim ?
+   - 2052407773 | Painkiller RTX | "$0.00" | base "$0.00" | indirim ?
+   - 2063973557 | Black Flower Demo | "$0.00" | base "$0.00" | indirim ?
+   - 1261915717 | Dice Crawler Demo | "$0.00" | base "$0.00" | indirim ?
 
---- bağlantı #3 çevresi:
- s.echoesofvasteria"><strong>FREE</strong> (Reg. $2)</a></p> </div></div> <div class="wp-block-media-text" style="grid-template-columns:20% auto"><figure class="wp-block-media-text__media"><img decoding="async" src="https://play-lh.googleusercontent.com/wQpcqR_TXBzoqj9c5FF54ZyKaO53gERGYPcTX4UYW1_AdJf3PbqtE0HSwnYIyAzCBChrI1p7LPgI7jXD5D-Pew=s512" alt="Forgotten Memories"/></figure><div class="wp-block-media-text__content"> <p class="wp-block-paragraph">Forgotten Memories<br><br><a href="https://play.google.com/store/apps/details?id=com.psychoseinteractive.forgottenmemories"><strong>FREE</strong> (Reg. $5)</a></p> </div></div> <div class="wp-block-media-text" style="grid-template-columns:20% auto"><figure class="wp-block-media-text__media"><img decoding="async" src="https://play-lh.googleusercontent.com/MST779SfOOxeYO8RLW4CYe3IOwzVn9nWtt_47w9QZdMXUMME7rhXfNVpDGFEip7xvnGoHPk_dFqZQz8tu34d8Q=s512" alt="Half Slice"/></figure><div class="wp-block-media-text__content"> <p class="wp-block-p
-
---- FREE çevresi:
- Play-collage-508a5e.webp?w=1500&amp;quality=82&amp;strip=all&amp;ssl=1 1500w" decoding="async" fetchpriority="high" /> <div class="product-deal-tag"><span class="product-deal-tag__savings-amount">Reg. $1+</span><span class="product-deal-tag__separator">/</span><span class="product-deal-tag__price">FREE+</span></div></figure> <p class="wp-block-paragraph">The <a href="https://link.amazon/B03S02eaC">early Black Friday sales</a> are in full swing at <a href="https://link.amazon/B03S02eaC">Amazon<
-
---- FREE çevresi:
- wobwaGWeVd3vfxYKKgM_QC7iHjCefY8MnKWu2bi=s512" alt="War of Blood - Sandbox Sim"/></figure><div class="wp-block-media-text__content"> <p class="wp-block-paragraph">War of Blood &#8211; Sandbox Sim<br><br><a href="https://play.google.com/store/apps/details?id=com.GorillaGamesStuido.FantasyWar"><strong>FREE</strong> (Reg. $5)</a></p> </div></div> <div class="wp-block-media-text" style="grid-template-columns:20% auto"><figure class="wp-block-media-text__media"><img decoding="async" src="https://pl
+GOG ana sayfa HTTP 200, uzunluk 1087669, "giveaway" geçen yer: 101
+   ... {0%{transform:rotate(0)}to{transform:rotate(1turn)}}@keyframes _ngcontent-gogcom-store-c856394590_blink{0%,to{background-color:var(--c-dots-loader-opacity)}20%{background-color:var(--c-dots-loader)}}.giveaway[_ngcontent-gogcom-store-c856394590]{position:relative;display:flex;flex-direction:column;margin:40px 0;overflow:hidden;text-decoration:none;background-color:var(--c-giveaway-background);border-radius:3px}.giveaway__overlay-link[_ngcontent-go
+   ... or:var(--c-dots-loader)}}.giveaway[_ngcontent-gogcom-store-c856394590]{position:relative;display:flex;flex-direction:column;margin:40px 0;overflow:hidden;text-decoration:none;background-color:var(--c-giveaway-background);border-radius:3px}.giveaway__overlay-link[_ngcontent-gogcom-store-c856394590]{position:absolute;top:0;right:0;bottom:0;left:0;z-index:1}.giveaway__image[_ngcontent-gogcom-store-c856394590]{position:relative;flex-basis:100%;width:
+   ... ntent-gogcom-store-c856394590]{position:relative;display:flex;flex-direction:column;margin:40px 0;overflow:hidden;text-decoration:none;background-color:var(--c-giveaway-background);border-radius:3px}.giveaway__overlay-link[_ngcontent-gogcom-store-c856394590]{position:absolute;top:0;right:0;bottom:0;left:0;z-index:1}.giveaway__image[_ngcontent-gogcom-store-c856394590]{position:relative;flex-basis:100%;width:100%;max-height:333px;overflow:hidden}.g
