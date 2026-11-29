@@ -1,35 +1,26 @@
+HTTP 200, uzunluk 1087669, stilsiz 963719
+giveaway içeren etiket: 16
+   etiket: <div _ngcontent-gogcom-store-c856394590="" id="giveaway" data-sid="5fc1d634-cb15-4288-a390-3d4da7d981b6" selenium-id="giveawaySection">
+   etiket: <div _ngcontent-gogcom-store-c856394590="" customcolors="" class="giveaway">
+   etiket: <a _ngcontent-gogcom-store-c856394590="" class="giveaway__overlay-link" href="https://www.gog.com/en/game/dead_age_2" selenium-id="giveawayOverlayLink">
+   etiket: <div _ngcontent-gogcom-store-c856394590="" class="giveaway__image" selenium-id="giveawayImage">
+   etiket: <picture _ngcontent-gogcom-store-c3722161160="" class="giveaway__image">
+   etiket: <source _ngcontent-gogcom-store-c3722161160="" srcset="https://images.gog-statics.com/11df9d69f6815d8fdd74ab99f316ea31a3c9cb86e7d564eee661db1ce9a591e1_giveaway_465w.webp, https://images.gog-statics.com/11df9d69f6815d8fdd74ab99f316ea31a3c9cb86e7d564eee661db1ce9
+   etiket: <source _ngcontent-gogcom-store-c3722161160="" srcset="https://images.gog-statics.com/11df9d69f6815d8fdd74ab99f316ea31a3c9cb86e7d564eee661db1ce9a591e1_giveaway_465w.jpg, https://images.gog-statics.com/11df9d69f6815d8fdd74ab99f316ea31a3c9cb86e7d564eee661db1ce9a
+   etiket: <source _ngcontent-gogcom-store-c3722161160="" srcset="https://images.gog-statics.com/11df9d69f6815d8fdd74ab99f316ea31a3c9cb86e7d564eee661db1ce9a591e1_giveaway_943x418.webp, https://images.gog-statics.com/11df9d69f6815d8fdd74ab99f316ea31a3c9cb86e7d564eee661db1
 
-GOG [mevcut sorgu (indirimli + fiyat 0)] HTTP 200 productCount=0 dönen=0 alanlar=pages,currentlyShownProductCount,productCount,products,dreamlistGames,filters,searchAlgo
+--- ilk etiketten sonraki 2500 karakter (ham):
+<div _ngcontent-gogcom-store-c856394590="" id="giveaway" data-sid="5fc1d634-cb15-4288-a390-3d4da7d981b6" selenium-id="giveawaySection"><div _ngcontent-gogcom-store-c856394590="" customcolors="" class="giveaway"><a _ngcontent-gogcom-store-c856394590="" class="giveaway__overlay-link" href="https://www.gog.com/en/game/dead_age_2" selenium-id="giveawayOverlayLink"></a><div _ngcontent-gogcom-store-c856394590="" class="giveaway__image" selenium-id="giveawayImage"><store-picture _ngcontent-gogcom-store-c856394590="" _nghost-gogcom-store-c3722161160=""><picture _ngcontent-gogcom-store-c3722161160="" class="giveaway__image"><source _ngcontent-gogcom-store-c3722161160="" srcset="https://images.gog-statics.com/11df9d69f6815d8fdd74ab99f316ea31a3c9cb86e7d564eee661db1ce9a591e1_giveaway_465w.webp, https://images.gog-statics.com/11df9d69f6815d8fdd74ab99f316ea31a3c9cb86e7d564eee661db1ce9a591e1_giveaway_465w_2x.webp 2x" type="image/webp" media="(min-width:1024px)"><source _ngcontent-gogcom-store-c3722161160="" srcset="https://images.gog-statics.com/11df9d69f6815d8fdd74ab99f316ea31a3c9cb86e7d564eee661db1ce9a591e1_giveaway_465w.jpg, https://images.gog-statics.com/11df9d69f6815d8fdd74ab99f316ea31a3c9cb86e7d564eee661db1ce9a591e1_giveaway_465w_2x.jpg 2x" type="image/jpeg" media="(min-width:1024px)"><!----><!----><source _ngcontent-gogcom-store-c3722161160="" srcset="https://images.gog-statics.com/11df9d69f6815d8fdd74ab99f316ea31a3c9cb86e7d564eee661db1ce9a591e1_giveaway_943x418.webp, https://images.gog-statics.com/11df9d69f6815d8fdd74ab99f316ea31a3c9cb86e7d564eee661db1ce9a591e1_giveaway_943x418_2x.webp 2x" type="image/webp" media="(min-width:600px)"><source _ngcontent-gogcom-store-c3722161160="" srcset="https://images.gog-statics.com/11df9d69f6815d8fdd74ab99f316ea31a3c9cb86e7d564eee661db1ce9a591e1_giveaway_943x418.jpg, https://images.gog-statics.com/11df9d69f6815d8fdd74ab99f316ea31a3c9cb86e7d564eee661db1ce9a591e1_giveaway_943x418_2x.jpg 2x" type="image/jpeg" media="(min-width:600px)"><!----><!----><source _ngcontent-gogcom-store-c3722161160="" srcset="https://images.gog-statics.com/11df9d69f6815d8fdd74ab99f316ea31a3c9cb86e7d564eee661db1ce9a591e1_giveaway_567x333.webp, https://images.gog-statics.com/11df9d69f6815d8fdd74ab99f316ea31a3c9cb86e7d564eee661db1ce9a591e1_giveaway_567x333_2x.webp 2x" type="image/webp" media="(min-width:414px)"><source _ngcontent-gogcom-store-c3722161160="" srcset="https://images.gog-statics.com/11df9d69f6815d8fdd74ab99f316ea31a3c9cb86e7d564eee661db1ce9a591
 
-GOG [indirimli, en ucuzdan] HTTP 200 productCount=5731 dönen=48 alanlar=pages,currentlyShownProductCount,productCount,products,dreamlistGames,filters,searchAlgo
-   ürün alanları: id,slug,features,screenshots,userPreferredLanguage,releaseDate,storeReleaseDate,productType,title,coverHorizontal,coverVertical,logo,galaxyBackgroundImage,developers,publishers,operatingSystems,price,productState,genres,tags,reviewsRating,reviewsCount,editions,ratings,storeLink 
-   ilk ürün fiyat: {"final":"$0.19","base":"$0.99","discount":"-81%","finalMoney":{"amount":"0.19","currency":"USD","discount":"0.80"},"baseMoney":{"amount":"0.99","currency":"USD"}}
-   - 1207664263 | The Samaritan Paradox | "$0.19" | base "$0.99" | indirim -81%
-   - 1254210921 | The Black Within | "$0.25" | base "$4.99" | indirim -95%
-   - 1455120451 | Valhalla Hills: Two-Horned Helmet Edition Upgrade | "$0.29" | base "$2.99" | indirim -90%
-   - 1133833550 | Alien Earth | "$0.35" | base "$3.59" | indirim -90%
-   - 1127783092 | Hentai Jigsaw Puzzle | "$0.35" | base "$1.49" | indirim -77%
-   - 1191986305 | Pizza Connection | "$0.35" | base "$3.59" | indirim -90%
-   - 1175067557 | Pizza Connection 2 | "$0.35" | base "$3.59" | indirim -90%
-   - 1207667133 | Anomaly Korea | "$0.39" | base "$2.99" | indirim -87%
-   - 1207667143 | Anomaly Warzone Earth Mobile Campaign | "$0.39" | base "$2.99" | indirim -87%
-   - 1207661723 | Journey of a Roach | "$0.39" | base "$3.99" | indirim -90%
+--- aynı bölgenin metni:
+Check out new additions to GOG Preservation Program <source _ngcontent-gogcom-store-c3722161160="" srcset="https://images
 
-GOG [fiyat 0 (indirimsiz dahil)] HTTP 200 productCount=439 dönen=48 alanlar=pages,currentlyShownProductCount,productCount,products,dreamlistGames,filters,searchAlgo
-   ürün alanları: id,slug,features,screenshots,userPreferredLanguage,releaseDate,storeReleaseDate,productType,title,coverHorizontal,coverVertical,logo,galaxyBackgroundImage,developers,publishers,operatingSystems,price,productState,genres,tags,reviewsRating,reviewsCount,editions,ratings,storeLink 
-   ilk ürün fiyat: {"final":"$0.00","base":"$0.00","discount":null,"finalMoney":{"amount":"0.00","currency":"USD","discount":"0.00"},"baseMoney":{"amount":"0.00","currency":"USD"}}
-   - 1749944763 | Office Party Tech Demo | "$0.00" | base "$0.00" | indirim ?
-   - 1688102341 | Secret Files: Tunguska - Remastered Demo | "$0.00" | base "$0.00" | indirim ?
-   - 1899459325 | Mothville: The City of Hidden Things Demo | "$0.00" | base "$0.00" | indirim ?
-   - 1944263720 | PARALLAXIS Demo | "$0.00" | base "$0.00" | indirim ?
-   - 1746915002 | Rustwater Demo | "$0.00" | base "$0.00" | indirim ?
-   - 1570934743 | Glasshouse Demo | "$0.00" | base "$0.00" | indirim ?
-   - 1682691070 | COP BASTARD Demo | "$0.00" | base "$0.00" | indirim ?
-   - 2052407773 | Painkiller RTX | "$0.00" | base "$0.00" | indirim ?
-   - 2063973557 | Black Flower Demo | "$0.00" | base "$0.00" | indirim ?
-   - 1261915717 | Dice Crawler Demo | "$0.00" | base "$0.00" | indirim ?
+/game/ bağlantı sayısı: 56 (ilk 10): https://www.gog.com/en/game/the_blood_of_dawnwalker | https://www.gog.com/en/game/control_resonant | https://www.gog.com/en/game/the_witcher_3_wild_hunt_game_of_the_year_edition | https://www.gog.com/en/game/cyberpunk_2077_ultimate_edition | https://www.gog.com/en/game/doom_eternal_deluxe_edition | https://www.gog.com/en/game/silent_hill_f | https://www.gog.com/en/game/heroes_of_might_and_magic_3_complete_edition | https://www.gog.com/en/game/gothic_1_remake | https://www.gog.com/en/game/dragon_age_origins | https://www.gog.com/en/game/baldurs_gate_dark_alliance_ii
 
-GOG ana sayfa HTTP 200, uzunluk 1087669, "giveaway" geçen yer: 101
-   ... {0%{transform:rotate(0)}to{transform:rotate(1turn)}}@keyframes _ngcontent-gogcom-store-c856394590_blink{0%,to{background-color:var(--c-dots-loader-opacity)}20%{background-color:var(--c-dots-loader)}}.giveaway[_ngcontent-gogcom-store-c856394590]{position:relative;display:flex;flex-direction:column;margin:40px 0;overflow:hidden;text-decoration:none;background-color:var(--c-giveaway-background);border-radius:3px}.giveaway__overlay-link[_ngcontent-go
-   ... or:var(--c-dots-loader)}}.giveaway[_ngcontent-gogcom-store-c856394590]{position:relative;display:flex;flex-direction:column;margin:40px 0;overflow:hidden;text-decoration:none;background-color:var(--c-giveaway-background);border-radius:3px}.giveaway__overlay-link[_ngcontent-gogcom-store-c856394590]{position:absolute;top:0;right:0;bottom:0;left:0;z-index:1}.giveaway__image[_ngcontent-gogcom-store-c856394590]{position:relative;flex-basis:100%;width:
-   ... ntent-gogcom-store-c856394590]{position:relative;display:flex;flex-direction:column;margin:40px 0;overflow:hidden;text-decoration:none;background-color:var(--c-giveaway-background);border-radius:3px}.giveaway__overlay-link[_ngcontent-gogcom-store-c856394590]{position:absolute;top:0;right:0;bottom:0;left:0;z-index:1}.giveaway__image[_ngcontent-gogcom-store-c856394590]{position:relative;flex-basis:100%;width:100%;max-height:333px;overflow:hidden}.g
+"giveaway" geçen metin parçaları:
+    giveaway _nghost-gogcom-store-c856394590="">
+    giveaway" data-sid="5fc1d634-cb15-4288-a390-3d4da7d981b6" selenium-id="giveawaySection">
+    giveaway">
+    giveaway__overlay-link" href="https://www.gog.com/en/game/dead_age_2" selenium-id="giveawayOverlayLink">
+    giveaway__image" selenium-id="giveawayImage">
+    giveaway__image">
