@@ -30,27 +30,23 @@
     "items": []
   },
   "gog": {
-    "key": "giveaway:dead_age_2",
-    "items": [
-      {
-        "id": "giveaway:dead_age_2",
-        "title": "Dead Age 2 (giveaway)",
-        "url": "https://www.gog.com/en/game/dead_age_2"
-      }
-    ]
+    "key": "",
+    "items": []
   },
   "lootscraper": {
     "seen": [
-      "https://feed.eikowagenknecht.com/lootscraper/10943",
       "https://feed.eikowagenknecht.com/lootscraper/10961",
       "https://feed.eikowagenknecht.com/lootscraper/10971",
       "https://feed.eikowagenknecht.com/lootscraper/11003",
       "https://feed.eikowagenknecht.com/lootscraper/11004",
       "https://feed.eikowagenknecht.com/lootscraper/11021",
       "https://feed.eikowagenknecht.com/lootscraper/11022",
+      "https://feed.eikowagenknecht.com/lootscraper/11028",
+      "https://feed.eikowagenknecht.com/lootscraper/11030",
       "https://feed.eikowagenknecht.com/lootscraper/11034",
       "https://feed.eikowagenknecht.com/lootscraper/11035",
       "https://feed.eikowagenknecht.com/lootscraper/11036",
+      "https://feed.eikowagenknecht.com/lootscraper/11037",
       "https://feed.eikowagenknecht.com/lootscraper/11042",
       "https://feed.eikowagenknecht.com/lootscraper/11043",
       "https://feed.eikowagenknecht.com/lootscraper/11044",
@@ -68,6 +64,8 @@
       "https://feed.eikowagenknecht.com/lootscraper/11064",
       "https://feed.eikowagenknecht.com/lootscraper/11065",
       "https://feed.eikowagenknecht.com/lootscraper/11066",
+      "https://feed.eikowagenknecht.com/lootscraper/11068",
+      "https://feed.eikowagenknecht.com/lootscraper/10943",
       "https://feed.eikowagenknecht.com/lootscraper/11067"
     ],
     "items": [
@@ -288,16 +286,6 @@
         "worth": null,
         "endsAt": null,
         "url": "https://www.gamerpower.com/open/reverse-1999-bonus-pack-key-giveaway"
-      },
-      {
-        "id": "2478",
-        "title": "Boots Quest DX (itch.io)",
-        "platforms": "PC, Itch.io",
-        "type": "Oyun",
-        "key": false,
-        "worth": "$9.99",
-        "endsAt": "2026-11-30 23:59:59",
-        "url": "https://www.gamerpower.com/open/boots-quest-dx-itch-io-giveaway"
       },
       {
         "id": "3716",
@@ -862,38 +850,68 @@
     ]
   },
   "play": {
-    "post": "https://9to5toys.com/2026/11/25/today-google-play-deals-app-deals-stardew-valley/",
-    "postDate": "2026-11-25",
+    "post": "https://9to5toys.com/2026/11/30/todays-google-play-deals-android-cyber-monday/",
+    "postDate": "2026-11-30",
     "items": [
       {
-        "id": "com.pgstudio.survival",
-        "title": "Live or Die: Zombie Survival",
-        "url": "https://play.google.com/store/apps/details?id=com.pgstudio.survival",
-        "reg": "$1"
+        "id": "at.auton.splashsurvivors",
+        "title": "Splash Survivors",
+        "url": "https://play.google.com/store/apps/details?id=at.auton.splashsurvivors",
+        "reg": "$5"
       },
       {
-        "id": "com.zitga.empire.warriors.td.tower.defense",
-        "title": "Empire Warrior: Tower Defense",
-        "url": "https://play.google.com/store/apps/details?id=com.zitga.empire.warriors.td.tower.defense",
-        "reg": "$1"
+        "id": "com.jvnconsultancy.wordseekerminimal",
+        "title": "Word Seeker Minimal",
+        "url": "https://play.google.com/store/apps/details?id=com.jvnconsultancy.wordseekerminimal",
+        "reg": "$3"
       },
       {
-        "id": "alarm.clock.calendar.reminder.pro",
-        "title": "Reminder Pro",
-        "url": "https://play.google.com/store/apps/details?id=alarm.clock.calendar.reminder.pro",
-        "reg": "$3.75"
+        "id": "com.CerberusSoftwareAustralia.farlight",
+        "title": "Vaultpact: Tower Defense",
+        "url": "https://play.google.com/store/apps/details?id=com.CerberusSoftwareAustralia.farlight",
+        "reg": "$3"
       },
       {
-        "id": "com.pgstudio.siepro",
-        "title": "Survival Island: EVO 2 PRO",
-        "url": "https://play.google.com/store/apps/details?id=com.pgstudio.siepro",
-        "reg": "$1"
+        "id": "com.terriblevikinggames.justgooutside",
+        "title": "Just Go Outside",
+        "url": "https://play.google.com/store/apps/details?id=com.terriblevikinggames.justgooutside",
+        "reg": "$5"
       },
       {
-        "id": "com.divmob.epicheroeswar.en.freemium",
-        "title": "Epic Heroes War Premium",
-        "url": "https://play.google.com/store/apps/details?id=com.divmob.epicheroeswar.en.freemium",
+        "id": "com.CerberusSoftwareAustralia.farlightearthguard",
+        "title": "Vaultpact: Earthguard",
+        "url": "https://play.google.com/store/apps/details?id=com.CerberusSoftwareAustralia.farlightearthguard",
+        "reg": "$2"
+      },
+      {
+        "id": "com.aulright.onemb",
+        "title": "1 MB Shooter",
+        "url": "https://play.google.com/store/apps/details?id=com.aulright.onemb",
         "reg": "$0.50"
+      },
+      {
+        "id": "com.imcrazy.ds2",
+        "title": "Dungeon Shooter : Dark Temple",
+        "url": "https://play.google.com/store/apps/details?id=com.imcrazy.ds2",
+        "reg": "$3"
+      },
+      {
+        "id": "com.pixelstar.GrowHerosVIP",
+        "title": "Grow Heroes VIP : Idle Rpg",
+        "url": "https://play.google.com/store/apps/details?id=com.pixelstar.GrowHerosVIP",
+        "reg": "$2"
+      },
+      {
+        "id": "com.TheLonelyDeveloper.TheLonelyHacker",
+        "title": "The Lonely Hacker",
+        "url": "https://play.google.com/store/apps/details?id=com.TheLonelyDeveloper.TheLonelyHacker",
+        "reg": "$3"
+      },
+      {
+        "id": "it.rortos.realflightsimulator",
+        "title": "RFS – Real Flight Simulator",
+        "url": "https://play.google.com/store/apps/details?id=it.rortos.realflightsimulator",
+        "reg": "$1"
       },
       {
         "id": "com.zitga.ninja.stickman.legends.shadow.wars",
@@ -902,121 +920,57 @@
         "reg": "$2"
       },
       {
-        "id": "com.QuanticBit.MonsterSiegeTactics",
-        "title": "Monster Siege Tactics: RPG",
-        "url": "https://play.google.com/store/apps/details?id=com.QuanticBit.MonsterSiegeTactics",
-        "reg": "$13"
-      },
-      {
-        "id": "brownmonster.app.game.rushrally3",
-        "title": "Rush Rally 3",
-        "url": "https://play.google.com/store/apps/details?id=brownmonster.app.game.rushrally3",
-        "reg": "$3.25"
-      },
-      {
-        "id": "com.zabob.weaponwar",
-        "title": "WeaponWar",
-        "url": "https://play.google.com/store/apps/details?id=com.zabob.weaponwar",
+        "id": "com.zitga.empire.warriors.td.tower.defense",
+        "title": "Empire Warrior: Tower Defense",
+        "url": "https://play.google.com/store/apps/details?id=com.zitga.empire.warriors.td.tower.defense",
         "reg": "$1"
       },
       {
-        "id": "com.gdx.dh.game.asvp",
-        "title": "Legendary Hero: VIP",
-        "url": "https://play.google.com/store/apps/details?id=com.gdx.dh.game.asvp",
+        "id": "com.redantz.game.za3p",
+        "title": "Zombie Age 3 Premium: Survival",
+        "url": "https://play.google.com/store/apps/details?id=com.redantz.game.za3p",
         "reg": "$1"
       },
       {
-        "id": "com.moontm.Dungeon999F",
-        "title": "Dungeon999",
-        "url": "https://play.google.com/store/apps/details?id=com.moontm.Dungeon999F",
-        "reg": "$1"
-      },
-      {
-        "id": "com.zitga.ninja.stickman.legends",
-        "title": "Stickman Legends Offline Games",
-        "url": "https://play.google.com/store/apps/details?id=com.zitga.ninja.stickman.legends",
-        "reg": "$2"
-      },
-      {
-        "id": "com.xeno.launcher",
-        "title": "Xeno — The DIY Launcher",
-        "url": "https://play.google.com/store/apps/details?id=com.xeno.launcher",
-        "reg": "$1"
-      },
-      {
-        "id": "chillio.cleaning.app",
-        "title": "Chillio Cleaning App",
-        "url": "https://play.google.com/store/apps/details?id=chillio.cleaning.app",
-        "reg": "$10"
-      },
-      {
-        "id": "com.bhavesh.nevertrust",
-        "title": "Level Come Again : Troll Game",
-        "url": "https://play.google.com/store/apps/details?id=com.bhavesh.nevertrust",
+        "id": "com.nfg.space.survival.alien.rpg.spaceship.survivor.no.man.s.sky.pro",
+        "title": "Space Survival: Mars RPG Pro",
+        "url": "https://play.google.com/store/apps/details?id=com.nfg.space.survival.alien.rpg.spaceship.survivor.no.man.s.sky.pro",
         "reg": "$0.50"
       },
       {
-        "id": "com.zabob.monstertrainvip",
-        "title": "DungeonMon!",
-        "url": "https://play.google.com/store/apps/details?id=com.zabob.monstertrainvip",
+        "id": "com.bigshotgames.hero_managervip",
+        "title": "Extreme Job Hero’s Manager VIP",
+        "url": "https://play.google.com/store/apps/details?id=com.bigshotgames.hero_managervip",
         "reg": "$1"
       },
       {
-        "id": "com.zabob.infinitydungeon2",
-        "title": "Infinity Dungeon 2",
-        "url": "https://play.google.com/store/apps/details?id=com.zabob.infinitydungeon2",
-        "reg": "$1"
-      },
-      {
-        "id": "com.sir.rustwagon",
-        "title": "Rustwagon: Rusty Time Machine",
-        "url": "https://play.google.com/store/apps/details?id=com.sir.rustwagon",
-        "reg": "$1"
-      },
-      {
-        "id": "com.pgstudio.survivalpro",
-        "title": "Live or Die 1: Survival Pro",
-        "url": "https://play.google.com/store/apps/details?id=com.pgstudio.survivalpro",
-        "reg": "$1"
-      },
-      {
-        "id": "com.gemjem.rpg.pixel.dungeon.roguelike.fantasy.idle.adventure.dragon",
-        "title": "The Dark RPG: 2D Roguelike Pro",
-        "url": "https://play.google.com/store/apps/details?id=com.gemjem.rpg.pixel.dungeon.roguelike.fantasy.idle.adventure.dragon",
-        "reg": "$0.50"
-      },
-      {
-        "id": "com.catlab.blacksmithvip",
-        "title": "Warriors’ Market Mayhem VIP :",
-        "url": "https://play.google.com/store/apps/details?id=com.catlab.blacksmithvip",
-        "reg": "$1"
-      },
-      {
-        "id": "com.eggamesstudios.chickenvsall",
-        "title": "Chicken vs ALL",
-        "url": "https://play.google.com/store/apps/details?id=com.eggamesstudios.chickenvsall",
-        "reg": "$0.75"
-      },
-      {
-        "id": "com.tapuniverse.blendphotos",
-        "title": "Blend Photos – Photo Blender",
-        "url": "https://play.google.com/store/apps/details?id=com.tapuniverse.blendphotos",
-        "reg": "$3"
-      },
-      {
-        "id": "com.fintaroflow.app",
-        "title": "FintaroFlow",
-        "url": "https://play.google.com/store/apps/details?id=com.fintaroflow.app",
-        "reg": "$6"
+        "id": "com.edzondm.foxbit",
+        "title": "Foxbit Icon Pack",
+        "url": "https://play.google.com/store/apps/details?id=com.edzondm.foxbit",
+        "reg": "$4"
       }
     ],
     "seen": [
-      "com.pgstudio.survival",
+      "at.auton.splashsurvivors",
+      "com.jvnconsultancy.wordseekerminimal",
+      "com.CerberusSoftwareAustralia.farlight",
+      "com.terriblevikinggames.justgooutside",
+      "com.CerberusSoftwareAustralia.farlightearthguard",
+      "com.aulright.onemb",
+      "com.imcrazy.ds2",
+      "com.pixelstar.GrowHerosVIP",
+      "com.TheLonelyDeveloper.TheLonelyHacker",
+      "it.rortos.realflightsimulator",
+      "com.zitga.ninja.stickman.legends.shadow.wars",
       "com.zitga.empire.warriors.td.tower.defense",
+      "com.redantz.game.za3p",
+      "com.nfg.space.survival.alien.rpg.spaceship.survivor.no.man.s.sky.pro",
+      "com.bigshotgames.hero_managervip",
+      "com.edzondm.foxbit",
+      "com.pgstudio.survival",
       "alarm.clock.calendar.reminder.pro",
       "com.pgstudio.siepro",
       "com.divmob.epicheroeswar.en.freemium",
-      "com.zitga.ninja.stickman.legends.shadow.wars",
       "com.QuanticBit.MonsterSiegeTactics",
       "brownmonster.app.game.rushrally3",
       "com.zabob.weaponwar",

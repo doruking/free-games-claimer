@@ -1,6 +1,6 @@
 # Ücretsiz oyunlar ve içerikler
 
-Son kontrol: 30 Kasım 2026 03:37 (İstanbul saati)
+Son kontrol: 1 Aralık 2026 02:55 (İstanbul saati)
 
 ## Epic Games Store — şu an ücretsiz
 
@@ -17,7 +17,7 @@ Son kontrol: 30 Kasım 2026 03:37 (İstanbul saati)
 
 ## GOG — bedava (giveaway ve %100 indirim)
 
-- [Dead Age 2 (giveaway)](https://www.gog.com/en/game/dead_age_2)
+- Şu an bedava oyun görünmüyor.
 
 ## Diğer platformlar (Prime Gaming, Humble, Fab, Epic mobil) — son 7 gün
 
@@ -48,7 +48,6 @@ Kaynak: [LootScraper](https://github.com/eikowagenknecht/lootscraper)
 - [Battle Ram (IndieGala)](https://www.gamerpower.com/open/battle-ram-pc-giveaway) — PC, DRM-Free — değeri $29.99
 - [Leaper (IndieGala)](https://www.gamerpower.com/open/leaper-pc-giveaway) — PC, DRM-Free — değeri $4.99
 - [Reverse: 1999 Bonus Pack](https://www.gamerpower.com/open/reverse-1999-bonus-pack-key-giveaway) — PC, Android, iOS — DLC — anahtar/kod
-- [Boots Quest DX (itch.io)](https://www.gamerpower.com/open/boots-quest-dx-itch-io-giveaway) — PC, Itch.io — değeri $9.99 — son: 2026-11-30 23:59:59
 - [Dwarven Realms (Steam)](https://www.gamerpower.com/open/dwarven-realms-steam-key-giveaway) — PC, Steam — anahtar/kod — değeri $9.99
 - [Tim-Tim 2: The Almighty Gnome (itch.io)](https://www.gamerpower.com/open/tim-tim-2-the-almighty-gnome-itch-io-giveaway) — PC — değeri $3.99 — son: 2026-12-02 23:59:01
 - [Crystal Saga Nova: Free Gift Pack Keys](https://www.gamerpower.com/open/crystal-saga-nova-free-gift-pack-keys) — PC — DLC — son: 2028-01-01 23:59:00
@@ -69,37 +68,30 @@ Kaynak: [LootScraper](https://github.com/eikowagenknecht/lootscraper)
 - [Vampire Master Gift Pack Codes](https://www.gamerpower.com/open/vampire-master-gift-pack-codes-giveaway) — PC — DLC
 - [Arena Breakout: Infinite Koen Pack](https://www.gamerpower.com/open/arena-breakout-infinite-koen-pack-key-giveaway) — PC — DLC — anahtar/kod
 - [Sharknado VR (Rift)](https://www.gamerpower.com/open/sharknado-vr-rift-giveaway) — VR — değeri $1.99
+- [Magic: The Gathering Arena Sliver Overlord Sleeve](https://www.gamerpower.com/open/magic-the-gathering-arena-sliver-overlord-sleeve-key-giveaway) — PC — DLC — anahtar/kod
 
 Veri: [GamerPower](https://www.gamerpower.com)
 
 ## Play Store — ücretsiz uygulama ve oyunlar (%100 indirim)
 
-- [Live or Die: Zombie Survival](https://play.google.com/store/apps/details?id=com.pgstudio.survival) — normalde $1
-- [Empire Warrior: Tower Defense](https://play.google.com/store/apps/details?id=com.zitga.empire.warriors.td.tower.defense) — normalde $1
-- [Reminder Pro](https://play.google.com/store/apps/details?id=alarm.clock.calendar.reminder.pro) — normalde $3.75
-- [Survival Island: EVO 2 PRO](https://play.google.com/store/apps/details?id=com.pgstudio.siepro) — normalde $1
-- [Epic Heroes War Premium](https://play.google.com/store/apps/details?id=com.divmob.epicheroeswar.en.freemium) — normalde $0.50
+- [Splash Survivors](https://play.google.com/store/apps/details?id=at.auton.splashsurvivors) — normalde $5
+- [Word Seeker Minimal](https://play.google.com/store/apps/details?id=com.jvnconsultancy.wordseekerminimal) — normalde $3
+- [Vaultpact: Tower Defense](https://play.google.com/store/apps/details?id=com.CerberusSoftwareAustralia.farlight) — normalde $3
+- [Just Go Outside](https://play.google.com/store/apps/details?id=com.terriblevikinggames.justgooutside) — normalde $5
+- [Vaultpact: Earthguard](https://play.google.com/store/apps/details?id=com.CerberusSoftwareAustralia.farlightearthguard) — normalde $2
+- [1 MB Shooter](https://play.google.com/store/apps/details?id=com.aulright.onemb) — normalde $0.50
+- [Dungeon Shooter : Dark Temple](https://play.google.com/store/apps/details?id=com.imcrazy.ds2) — normalde $3
+- [Grow Heroes VIP : Idle Rpg](https://play.google.com/store/apps/details?id=com.pixelstar.GrowHerosVIP) — normalde $2
+- [The Lonely Hacker](https://play.google.com/store/apps/details?id=com.TheLonelyDeveloper.TheLonelyHacker) — normalde $3
+- [RFS – Real Flight Simulator](https://play.google.com/store/apps/details?id=it.rortos.realflightsimulator) — normalde $1
 - [Stickman Legends Offline Games](https://play.google.com/store/apps/details?id=com.zitga.ninja.stickman.legends.shadow.wars) — normalde $2
-- [Monster Siege Tactics: RPG](https://play.google.com/store/apps/details?id=com.QuanticBit.MonsterSiegeTactics) — normalde $13
-- [Rush Rally 3](https://play.google.com/store/apps/details?id=brownmonster.app.game.rushrally3) — normalde $3.25
-- [WeaponWar](https://play.google.com/store/apps/details?id=com.zabob.weaponwar) — normalde $1
-- [Legendary Hero: VIP](https://play.google.com/store/apps/details?id=com.gdx.dh.game.asvp) — normalde $1
-- [Dungeon999](https://play.google.com/store/apps/details?id=com.moontm.Dungeon999F) — normalde $1
-- [Stickman Legends Offline Games](https://play.google.com/store/apps/details?id=com.zitga.ninja.stickman.legends) — normalde $2
-- [Xeno — The DIY Launcher](https://play.google.com/store/apps/details?id=com.xeno.launcher) — normalde $1
-- [Chillio Cleaning App](https://play.google.com/store/apps/details?id=chillio.cleaning.app) — normalde $10
-- [Level Come Again : Troll Game](https://play.google.com/store/apps/details?id=com.bhavesh.nevertrust) — normalde $0.50
-- [DungeonMon!](https://play.google.com/store/apps/details?id=com.zabob.monstertrainvip) — normalde $1
-- [Infinity Dungeon 2](https://play.google.com/store/apps/details?id=com.zabob.infinitydungeon2) — normalde $1
-- [Rustwagon: Rusty Time Machine](https://play.google.com/store/apps/details?id=com.sir.rustwagon) — normalde $1
-- [Live or Die 1: Survival Pro](https://play.google.com/store/apps/details?id=com.pgstudio.survivalpro) — normalde $1
-- [The Dark RPG: 2D Roguelike Pro](https://play.google.com/store/apps/details?id=com.gemjem.rpg.pixel.dungeon.roguelike.fantasy.idle.adventure.dragon) — normalde $0.50
-- [Warriors’ Market Mayhem VIP :](https://play.google.com/store/apps/details?id=com.catlab.blacksmithvip) — normalde $1
-- [Chicken vs ALL](https://play.google.com/store/apps/details?id=com.eggamesstudios.chickenvsall) — normalde $0.75
-- [Blend Photos – Photo Blender](https://play.google.com/store/apps/details?id=com.tapuniverse.blendphotos) — normalde $3
-- [FintaroFlow](https://play.google.com/store/apps/details?id=com.fintaroflow.app) — normalde $6
+- [Empire Warrior: Tower Defense](https://play.google.com/store/apps/details?id=com.zitga.empire.warriors.td.tower.defense) — normalde $1
+- [Zombie Age 3 Premium: Survival](https://play.google.com/store/apps/details?id=com.redantz.game.za3p) — normalde $1
+- [Space Survival: Mars RPG Pro](https://play.google.com/store/apps/details?id=com.nfg.space.survival.alien.rpg.spaceship.survivor.no.man.s.sky.pro) — normalde $0.50
+- [Extreme Job Hero’s Manager VIP](https://play.google.com/store/apps/details?id=com.bigshotgames.hero_managervip) — normalde $1
+- [Foxbit Icon Pack](https://play.google.com/store/apps/details?id=com.edzondm.foxbit) — normalde $4
 
-Kaynak: [9to5Toys günlük Google Play fırsatları](https://9to5toys.com/2026/11/25/today-google-play-deals-app-deals-stardew-valley/), 2026-11-25. Süre dolmuş olabilir, almadan önce Play Store'da fiyatı kontrol et.
+Kaynak: [9to5Toys günlük Google Play fırsatları](https://9to5toys.com/2026/11/30/todays-google-play-deals-android-cyber-monday/), 2026-11-30. Süre dolmuş olabilir, almadan önce Play Store'da fiyatı kontrol et.
 
 ## Legion Gaming Community — Game Key Drops
 
