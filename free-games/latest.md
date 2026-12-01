@@ -1,6 +1,6 @@
 # Ücretsiz oyunlar ve içerikler
 
-Son kontrol: 1 Aralık 2026 02:55 (İstanbul saati)
+Son kontrol: 1 Aralık 2026 21:29 (İstanbul saati)
 
 ## Epic Games Store — şu an ücretsiz
 
@@ -21,6 +21,9 @@ Son kontrol: 1 Aralık 2026 02:55 (İstanbul saati)
 
 ## Diğer platformlar (Prime Gaming, Humble, Fab, Epic mobil) — son 7 gün
 
+- Fab: [Modular Subway Tunnels](https://www.fab.com/listings/99cf1f16-23a4-4a61-9e66-bd86ccfa44c2)
+- Fab: [Toy Maker's Workshop Environment](https://www.fab.com/listings/c8189b81-15f5-466a-b70d-e0958b0f6209)
+- Fab: [NPC Eyes Sight System PRO – Accurate NPC Vision with Light, Shadow, Body Points](https://www.fab.com/listings/6b54716a-dd21-414d-b78f-384068de14b7)
 - Epic Games: [A Tiny Sticker Tale (Android)](https://store.epicgames.com/en-US/p/a-tiny-sticker-tale-android-7c58b7) — son: 2026-12-03 16:00
 - Epic Games: [A Tiny Sticker Tale (iOS)](https://store.epicgames.com/en-US/p/a-tiny-sticker-tale-ios-3aad92) — son: 2026-12-03 16:00
 - Amazon Prime: [Arcadia Fallen](https://luna.amazon.com/claims/arcadia-fallen-aga/dp/amzn1.pg.item.5e2bfe23-c415-4cce-8634-ab6aa1ed76ae?g=s&ingress=amzn&ref_=SM_ArcadiaFallen_S01_FGWP_CRWN) — son: 2026-12-28 00:00
