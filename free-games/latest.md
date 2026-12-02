@@ -1,6 +1,6 @@
 # Ücretsiz oyunlar ve içerikler
 
-Son kontrol: 1 Aralık 2026 21:29 (İstanbul saati)
+Son kontrol: 2 Aralık 2026 18:16 (İstanbul saati)
 
 ## Epic Games Store — şu an ücretsiz
 
@@ -17,7 +17,7 @@ Son kontrol: 1 Aralık 2026 21:29 (İstanbul saati)
 
 ## GOG — bedava (giveaway ve %100 indirim)
 
-- Şu an bedava oyun görünmüyor.
+- [Overclocked: A History of Violence (giveaway)](https://www.gog.com/en/game/overclocked_a_history_of_violence)
 
 ## Diğer platformlar (Prime Gaming, Humble, Fab, Epic mobil) — son 7 gün
 
@@ -26,7 +26,6 @@ Son kontrol: 1 Aralık 2026 21:29 (İstanbul saati)
 - Fab: [NPC Eyes Sight System PRO – Accurate NPC Vision with Light, Shadow, Body Points](https://www.fab.com/listings/6b54716a-dd21-414d-b78f-384068de14b7)
 - Epic Games: [A Tiny Sticker Tale (Android)](https://store.epicgames.com/en-US/p/a-tiny-sticker-tale-android-7c58b7) — son: 2026-12-03 16:00
 - Epic Games: [A Tiny Sticker Tale (iOS)](https://store.epicgames.com/en-US/p/a-tiny-sticker-tale-ios-3aad92) — son: 2026-12-03 16:00
-- Amazon Prime: [Arcadia Fallen](https://luna.amazon.com/claims/arcadia-fallen-aga/dp/amzn1.pg.item.5e2bfe23-c415-4cce-8634-ab6aa1ed76ae?g=s&ingress=amzn&ref_=SM_ArcadiaFallen_S01_FGWP_CRWN) — son: 2026-12-28 00:00
 
 Kaynak: [LootScraper](https://github.com/eikowagenknecht/lootscraper)
 
@@ -77,24 +76,13 @@ Veri: [GamerPower](https://www.gamerpower.com)
 
 ## Play Store — ücretsiz uygulama ve oyunlar (%100 indirim)
 
-- [Splash Survivors](https://play.google.com/store/apps/details?id=at.auton.splashsurvivors) — normalde $5
-- [Word Seeker Minimal](https://play.google.com/store/apps/details?id=com.jvnconsultancy.wordseekerminimal) — normalde $3
-- [Vaultpact: Tower Defense](https://play.google.com/store/apps/details?id=com.CerberusSoftwareAustralia.farlight) — normalde $3
-- [Just Go Outside](https://play.google.com/store/apps/details?id=com.terriblevikinggames.justgooutside) — normalde $5
-- [Vaultpact: Earthguard](https://play.google.com/store/apps/details?id=com.CerberusSoftwareAustralia.farlightearthguard) — normalde $2
-- [1 MB Shooter](https://play.google.com/store/apps/details?id=com.aulright.onemb) — normalde $0.50
-- [Dungeon Shooter : Dark Temple](https://play.google.com/store/apps/details?id=com.imcrazy.ds2) — normalde $3
-- [Grow Heroes VIP : Idle Rpg](https://play.google.com/store/apps/details?id=com.pixelstar.GrowHerosVIP) — normalde $2
-- [The Lonely Hacker](https://play.google.com/store/apps/details?id=com.TheLonelyDeveloper.TheLonelyHacker) — normalde $3
-- [RFS – Real Flight Simulator](https://play.google.com/store/apps/details?id=it.rortos.realflightsimulator) — normalde $1
-- [Stickman Legends Offline Games](https://play.google.com/store/apps/details?id=com.zitga.ninja.stickman.legends.shadow.wars) — normalde $2
-- [Empire Warrior: Tower Defense](https://play.google.com/store/apps/details?id=com.zitga.empire.warriors.td.tower.defense) — normalde $1
-- [Zombie Age 3 Premium: Survival](https://play.google.com/store/apps/details?id=com.redantz.game.za3p) — normalde $1
-- [Space Survival: Mars RPG Pro](https://play.google.com/store/apps/details?id=com.nfg.space.survival.alien.rpg.spaceship.survivor.no.man.s.sky.pro) — normalde $0.50
-- [Extreme Job Hero’s Manager VIP](https://play.google.com/store/apps/details?id=com.bigshotgames.hero_managervip) — normalde $1
-- [Foxbit Icon Pack](https://play.google.com/store/apps/details?id=com.edzondm.foxbit) — normalde $4
+- [Animated Launcher: Home Screen](https://play.google.com/store/apps/details?id=chat.dialex.launcher) — normalde $2
+- [Paperland Live Wallpaper](https://play.google.com/store/apps/details?id=com.appslab.paperland.wallpaper) — normalde $1
+- [Quick Pin: Notification Notes](https://play.google.com/store/apps/details?id=com.light.quickpin) — normalde $1
+- [Avalar: Shadow War Premium](https://play.google.com/store/apps/details?id=com.avalar.athree.epl.gp) — normalde $1
+- [Train Simulator: metro 3D Pro](https://play.google.com/store/apps/details?id=com.notfoundgames.subway.pro) — normalde $1
 
-Kaynak: [9to5Toys günlük Google Play fırsatları](https://9to5toys.com/2026/11/30/todays-google-play-deals-android-cyber-monday/), 2026-11-30. Süre dolmuş olabilir, almadan önce Play Store'da fiyatı kontrol et.
+Kaynak: [9to5Toys günlük Google Play fırsatları](https://9to5toys.com/2026/12/01/todays-highlight-google-play-deals-55/), 2026-12-01. Süre dolmuş olabilir, almadan önce Play Store'da fiyatı kontrol et.
 
 ## Legion Gaming Community — Game Key Drops
 

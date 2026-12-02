@@ -30,23 +30,25 @@
     "items": []
   },
   "gog": {
-    "key": "",
-    "items": []
+    "key": "giveaway:overclocked_a_history_of_violence",
+    "items": [
+      {
+        "id": "giveaway:overclocked_a_history_of_violence",
+        "title": "Overclocked: A History of Violence (giveaway)",
+        "url": "https://www.gog.com/en/game/overclocked_a_history_of_violence"
+      }
+    ]
   },
   "lootscraper": {
     "seen": [
       "https://feed.eikowagenknecht.com/lootscraper/10961",
       "https://feed.eikowagenknecht.com/lootscraper/10971",
-      "https://feed.eikowagenknecht.com/lootscraper/11003",
-      "https://feed.eikowagenknecht.com/lootscraper/11004",
       "https://feed.eikowagenknecht.com/lootscraper/11016",
       "https://feed.eikowagenknecht.com/lootscraper/11021",
       "https://feed.eikowagenknecht.com/lootscraper/11022",
-      "https://feed.eikowagenknecht.com/lootscraper/11030",
+      "https://feed.eikowagenknecht.com/lootscraper/11023",
       "https://feed.eikowagenknecht.com/lootscraper/11034",
       "https://feed.eikowagenknecht.com/lootscraper/11035",
-      "https://feed.eikowagenknecht.com/lootscraper/11036",
-      "https://feed.eikowagenknecht.com/lootscraper/11045",
       "https://feed.eikowagenknecht.com/lootscraper/11046",
       "https://feed.eikowagenknecht.com/lootscraper/11050",
       "https://feed.eikowagenknecht.com/lootscraper/11051",
@@ -64,6 +66,15 @@
       "https://feed.eikowagenknecht.com/lootscraper/11069",
       "https://feed.eikowagenknecht.com/lootscraper/11070",
       "https://feed.eikowagenknecht.com/lootscraper/11071",
+      "https://feed.eikowagenknecht.com/lootscraper/11072",
+      "https://feed.eikowagenknecht.com/lootscraper/11073",
+      "https://feed.eikowagenknecht.com/lootscraper/11074",
+      "https://feed.eikowagenknecht.com/lootscraper/11075",
+      "https://feed.eikowagenknecht.com/lootscraper/11003",
+      "https://feed.eikowagenknecht.com/lootscraper/11004",
+      "https://feed.eikowagenknecht.com/lootscraper/11030",
+      "https://feed.eikowagenknecht.com/lootscraper/11036",
+      "https://feed.eikowagenknecht.com/lootscraper/11045",
       "https://feed.eikowagenknecht.com/lootscraper/11028",
       "https://feed.eikowagenknecht.com/lootscraper/11037",
       "https://feed.eikowagenknecht.com/lootscraper/11042",
@@ -112,14 +123,6 @@
         "url": "https://store.epicgames.com/en-US/p/a-tiny-sticker-tale-ios-3aad92",
         "published": "2026-11-26T16:15:15.322Z",
         "note": "son: 2026-12-03 16:00"
-      },
-      {
-        "id": "https://feed.eikowagenknecht.com/lootscraper/11060",
-        "source": "Amazon Prime",
-        "title": "Arcadia Fallen",
-        "url": "https://luna.amazon.com/claims/arcadia-fallen-aga/dp/amzn1.pg.item.5e2bfe23-c415-4cce-8634-ab6aa1ed76ae?g=s&ingress=amzn&ref_=SM_ArcadiaFallen_S01_FGWP_CRWN",
-        "published": "2026-11-24T19:00:34.587Z",
-        "note": "son: 2026-12-28 00:00"
       }
     ]
   },
@@ -878,107 +881,46 @@
     ]
   },
   "play": {
-    "post": "https://9to5toys.com/2026/11/30/todays-google-play-deals-android-cyber-monday/",
-    "postDate": "2026-11-30",
+    "post": "https://9to5toys.com/2026/12/01/todays-highlight-google-play-deals-55/",
+    "postDate": "2026-12-01",
     "items": [
       {
-        "id": "at.auton.splashsurvivors",
-        "title": "Splash Survivors",
-        "url": "https://play.google.com/store/apps/details?id=at.auton.splashsurvivors",
-        "reg": "$5"
-      },
-      {
-        "id": "com.jvnconsultancy.wordseekerminimal",
-        "title": "Word Seeker Minimal",
-        "url": "https://play.google.com/store/apps/details?id=com.jvnconsultancy.wordseekerminimal",
-        "reg": "$3"
-      },
-      {
-        "id": "com.CerberusSoftwareAustralia.farlight",
-        "title": "Vaultpact: Tower Defense",
-        "url": "https://play.google.com/store/apps/details?id=com.CerberusSoftwareAustralia.farlight",
-        "reg": "$3"
-      },
-      {
-        "id": "com.terriblevikinggames.justgooutside",
-        "title": "Just Go Outside",
-        "url": "https://play.google.com/store/apps/details?id=com.terriblevikinggames.justgooutside",
-        "reg": "$5"
-      },
-      {
-        "id": "com.CerberusSoftwareAustralia.farlightearthguard",
-        "title": "Vaultpact: Earthguard",
-        "url": "https://play.google.com/store/apps/details?id=com.CerberusSoftwareAustralia.farlightearthguard",
+        "id": "chat.dialex.launcher",
+        "title": "Animated Launcher: Home Screen",
+        "url": "https://play.google.com/store/apps/details?id=chat.dialex.launcher",
         "reg": "$2"
       },
       {
-        "id": "com.aulright.onemb",
-        "title": "1 MB Shooter",
-        "url": "https://play.google.com/store/apps/details?id=com.aulright.onemb",
-        "reg": "$0.50"
-      },
-      {
-        "id": "com.imcrazy.ds2",
-        "title": "Dungeon Shooter : Dark Temple",
-        "url": "https://play.google.com/store/apps/details?id=com.imcrazy.ds2",
-        "reg": "$3"
-      },
-      {
-        "id": "com.pixelstar.GrowHerosVIP",
-        "title": "Grow Heroes VIP : Idle Rpg",
-        "url": "https://play.google.com/store/apps/details?id=com.pixelstar.GrowHerosVIP",
-        "reg": "$2"
-      },
-      {
-        "id": "com.TheLonelyDeveloper.TheLonelyHacker",
-        "title": "The Lonely Hacker",
-        "url": "https://play.google.com/store/apps/details?id=com.TheLonelyDeveloper.TheLonelyHacker",
-        "reg": "$3"
-      },
-      {
-        "id": "it.rortos.realflightsimulator",
-        "title": "RFS – Real Flight Simulator",
-        "url": "https://play.google.com/store/apps/details?id=it.rortos.realflightsimulator",
+        "id": "com.appslab.paperland.wallpaper",
+        "title": "Paperland Live Wallpaper",
+        "url": "https://play.google.com/store/apps/details?id=com.appslab.paperland.wallpaper",
         "reg": "$1"
       },
       {
-        "id": "com.zitga.ninja.stickman.legends.shadow.wars",
-        "title": "Stickman Legends Offline Games",
-        "url": "https://play.google.com/store/apps/details?id=com.zitga.ninja.stickman.legends.shadow.wars",
-        "reg": "$2"
-      },
-      {
-        "id": "com.zitga.empire.warriors.td.tower.defense",
-        "title": "Empire Warrior: Tower Defense",
-        "url": "https://play.google.com/store/apps/details?id=com.zitga.empire.warriors.td.tower.defense",
+        "id": "com.light.quickpin",
+        "title": "Quick Pin: Notification Notes",
+        "url": "https://play.google.com/store/apps/details?id=com.light.quickpin",
         "reg": "$1"
       },
       {
-        "id": "com.redantz.game.za3p",
-        "title": "Zombie Age 3 Premium: Survival",
-        "url": "https://play.google.com/store/apps/details?id=com.redantz.game.za3p",
+        "id": "com.avalar.athree.epl.gp",
+        "title": "Avalar: Shadow War Premium",
+        "url": "https://play.google.com/store/apps/details?id=com.avalar.athree.epl.gp",
         "reg": "$1"
       },
       {
-        "id": "com.nfg.space.survival.alien.rpg.spaceship.survivor.no.man.s.sky.pro",
-        "title": "Space Survival: Mars RPG Pro",
-        "url": "https://play.google.com/store/apps/details?id=com.nfg.space.survival.alien.rpg.spaceship.survivor.no.man.s.sky.pro",
-        "reg": "$0.50"
-      },
-      {
-        "id": "com.bigshotgames.hero_managervip",
-        "title": "Extreme Job Hero’s Manager VIP",
-        "url": "https://play.google.com/store/apps/details?id=com.bigshotgames.hero_managervip",
+        "id": "com.notfoundgames.subway.pro",
+        "title": "Train Simulator: metro 3D Pro",
+        "url": "https://play.google.com/store/apps/details?id=com.notfoundgames.subway.pro",
         "reg": "$1"
-      },
-      {
-        "id": "com.edzondm.foxbit",
-        "title": "Foxbit Icon Pack",
-        "url": "https://play.google.com/store/apps/details?id=com.edzondm.foxbit",
-        "reg": "$4"
       }
     ],
     "seen": [
+      "chat.dialex.launcher",
+      "com.appslab.paperland.wallpaper",
+      "com.light.quickpin",
+      "com.avalar.athree.epl.gp",
+      "com.notfoundgames.subway.pro",
       "at.auton.splashsurvivors",
       "com.jvnconsultancy.wordseekerminimal",
       "com.CerberusSoftwareAustralia.farlight",
@@ -1032,7 +974,9 @@
         "date": "2026-12-16"
       }
     ],
-    "reminded": []
+    "reminded": [
+      "https://gaming.lenovo.com/fallout-new-vegas-key-drops@2026-12-02"
+    ]
   },
   "fabReminder": null
 }
