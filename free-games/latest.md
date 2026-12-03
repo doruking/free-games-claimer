@@ -1,15 +1,14 @@
 # Ücretsiz oyunlar ve içerikler
 
-Son kontrol: 2 Aralık 2026 18:16 (İstanbul saati)
+Son kontrol: 3 Aralık 2026 20:24 (İstanbul saati)
 
 ## Epic Games Store — şu an ücretsiz
 
-- [Bread and Fred](https://store.epicgames.com/tr/p/bread-and-fred-1db362) — 3 Aralık 2026 19:00 tarihine kadar
-- [Firestone – Idle Clicker Online RPG](https://store.epicgames.com/tr/p/firestone-online-idle-rpg-bfd04b) — 3 Aralık 2026 19:00 tarihine kadar
+- [Strange Antiquities](https://store.epicgames.com/tr/p/strange-antiquities-e37660) — 10 Aralık 2026 19:00 tarihine kadar
 
 ## Epic Games Store — sıradaki
 
-- Strange Antiquities — 3 Aralık 2026 19:00 tarihinde başlıyor
+- Mystery Game 1 - Holiday Sale 2026 — 10 Aralık 2026 19:00 tarihinde başlıyor
 
 ## Steam — kalıcı ücretsiz (%100 indirim)
 
@@ -21,23 +20,22 @@ Son kontrol: 2 Aralık 2026 18:16 (İstanbul saati)
 
 ## Diğer platformlar (Prime Gaming, Humble, Fab, Epic mobil) — son 7 gün
 
+- Epic Games: [Hidden around the World (iOS)](https://store.epicgames.com/en-US/p/hidden-around-the-world-ios-4d0b8c) — son: 2026-12-10 16:00
+- Epic Games: [Hidden around the World (Android)](https://store.epicgames.com/en-US/p/hidden-around-the-world-android-11f5f3) — son: 2026-12-10 16:00
 - Fab: [Modular Subway Tunnels](https://www.fab.com/listings/99cf1f16-23a4-4a61-9e66-bd86ccfa44c2)
 - Fab: [Toy Maker's Workshop Environment](https://www.fab.com/listings/c8189b81-15f5-466a-b70d-e0958b0f6209)
 - Fab: [NPC Eyes Sight System PRO – Accurate NPC Vision with Light, Shadow, Body Points](https://www.fab.com/listings/6b54716a-dd21-414d-b78f-384068de14b7)
-- Epic Games: [A Tiny Sticker Tale (Android)](https://store.epicgames.com/en-US/p/a-tiny-sticker-tale-android-7c58b7) — son: 2026-12-03 16:00
-- Epic Games: [A Tiny Sticker Tale (iOS)](https://store.epicgames.com/en-US/p/a-tiny-sticker-tale-ios-3aad92) — son: 2026-12-03 16:00
 
 Kaynak: [LootScraper](https://github.com/eikowagenknecht/lootscraper)
 
 ## Diğer çekilişler (Steam anahtarları, Itch.io, IndieGala, Android/iOS...)
 
-- [OUTBREAK BREAKER (itch.io)](https://www.gamerpower.com/open/outbreak-breaker-itch-io-giveaway) — PC, Itch.io, DRM-Free — değeri $3.99 — son: 2026-12-02 23:59:00
+- [World of Warships: Holiday Pack](https://www.gamerpower.com/open/world-of-warships-holiday-pack-giveaway) — PC — DLC — son: 2026-12-31 23:59:00
 - [The Sims 4: Free Maker Packs](https://www.gamerpower.com/open/the-sims-4-free-maker-packs) — PC, Playstation 4, Xbox One — DLC — son: 2026-12-14 23:59:00
 - [Lonely in the Winter (itch.io)](https://www.gamerpower.com/open/lonely-in-the-winter-itch-io-giveaway) — PC, Itch.io, DRM-Free — değeri $2.99 — son: 2026-12-06 23:59:00
 - [Ba Bị (itch.io)](https://www.gamerpower.com/open/n-a) — PC, Itch.io — değeri $4.99 — son: 2026-12-04 23:59:00
 - [Rulebound (itch.io)](https://www.gamerpower.com/open/rulebound-itch-io-giveaway) — PC, Itch.io — değeri $6.99 — son: 2026-12-31 23:59:00
 - [Mysterious House (IndieGala)](https://www.gamerpower.com/open/mysterious-house-pc-giveaway) — PC, DRM-Free — değeri $0.99
-- [World of Warships: Black Friday](https://www.gamerpower.com/open/world-of-warships-black-friday-giveaway) — PC — DLC — son: 2026-12-04 23:59:00
 - [Kettlebell: Inferno Hotel Afterimage Effect](https://www.gamerpower.com/open/kettlebell-inferno-hotel-afterimage-effect-key-giveaway) — PC — DLC — anahtar/kod
 - [Dead by Daylight 100k Bloodpoints](https://www.gamerpower.com/open/dead-by-daylight-100k-bloodpoints-key-giveaway) — PC — DLC — anahtar/kod — son: 2026-12-31 23:59:59
 - [My Darkest Witch (IndieGala)](https://www.gamerpower.com/open/my-darkest-witch-pc-giveaway) — PC, DRM-Free — değeri $4.99
@@ -51,7 +49,6 @@ Kaynak: [LootScraper](https://github.com/eikowagenknecht/lootscraper)
 - [Leaper (IndieGala)](https://www.gamerpower.com/open/leaper-pc-giveaway) — PC, DRM-Free — değeri $4.99
 - [Reverse: 1999 Bonus Pack](https://www.gamerpower.com/open/reverse-1999-bonus-pack-key-giveaway) — PC, Android, iOS — DLC — anahtar/kod
 - [Dwarven Realms (Steam)](https://www.gamerpower.com/open/dwarven-realms-steam-key-giveaway) — PC, Steam — anahtar/kod — değeri $9.99
-- [Tim-Tim 2: The Almighty Gnome (itch.io)](https://www.gamerpower.com/open/tim-tim-2-the-almighty-gnome-itch-io-giveaway) — PC — değeri $3.99 — son: 2026-12-02 23:59:01
 - [Crystal Saga Nova: Free Gift Pack Keys](https://www.gamerpower.com/open/crystal-saga-nova-free-gift-pack-keys) — PC — DLC — son: 2028-01-01 23:59:00
 - [Neverwinter: Cape of the Noble North](https://www.gamerpower.com/open/neverwinter-cape-of-the-noble-north-key-giveaway) — PC — DLC — anahtar/kod
 - [007 First Light: Ops Radiant Outfit](https://www.gamerpower.com/open/007-first-light-ops-radiant-outfit-key-giveaway) — PC, Playstation 5, Xbox Series X|S, Nintendo Switch — DLC — anahtar/kod — son: 2027-05-27 23:59:00
@@ -71,23 +68,33 @@ Kaynak: [LootScraper](https://github.com/eikowagenknecht/lootscraper)
 - [Arena Breakout: Infinite Koen Pack](https://www.gamerpower.com/open/arena-breakout-infinite-koen-pack-key-giveaway) — PC — DLC — anahtar/kod
 - [Sharknado VR (Rift)](https://www.gamerpower.com/open/sharknado-vr-rift-giveaway) — VR — değeri $1.99
 - [Magic: The Gathering Arena Sliver Overlord Sleeve](https://www.gamerpower.com/open/magic-the-gathering-arena-sliver-overlord-sleeve-key-giveaway) — PC — DLC — anahtar/kod
+- [ScreenPlay CCG: Box Office Bundle](https://www.gamerpower.com/open/screenplay-ccg-box-office-bundle-key-giveaway) — PC — DLC — anahtar/kod
+- [World of Tanks - Invite/Bonus Code](https://www.gamerpower.com/open/world-of-tanks-invite-bonus-code-giveaway) — PC — DLC
 
 Veri: [GamerPower](https://www.gamerpower.com)
 
 ## Play Store — ücretsiz uygulama ve oyunlar (%100 indirim)
 
+- [CURSED ARSENAL](https://play.google.com/store/apps/details?id=com.workuniverse.cursedarsenal) — normalde $3.75
+- [FrontlineGrid](https://play.google.com/store/apps/details?id=com.thunderingsky.frontlinegrid) — normalde $1
+- [Blastik](https://play.google.com/store/apps/details?id=com.gametribe.blastik) — normalde $1
+- [Dungeon Merge!](https://play.google.com/store/apps/details?id=com.brilbox.dungeonmerge) — normalde $0.50
+- [Frontline Zero: Modern War RTS](https://play.google.com/store/apps/details?id=com.games556.frontlinezero) — normalde $5
+- [Star Blaster: Offline Premium](https://play.google.com/store/apps/details?id=com.starblaster.athree.epl.gp) — normalde $1
+- [Barnard’s Star](https://play.google.com/store/apps/details?id=games.pollywog.barnardsstar) — normalde $4
+- [Survival Island: Evolve Pro](https://play.google.com/store/apps/details?id=com.pgstudio.survival.evo.pro) — normalde $0.50
+- [Eco inc. Save the Earth](https://play.google.com/store/apps/details?id=com.gamefirst.savetheearth) — normalde $1
 - [Animated Launcher: Home Screen](https://play.google.com/store/apps/details?id=chat.dialex.launcher) — normalde $2
 - [Paperland Live Wallpaper](https://play.google.com/store/apps/details?id=com.appslab.paperland.wallpaper) — normalde $1
 - [Quick Pin: Notification Notes](https://play.google.com/store/apps/details?id=com.light.quickpin) — normalde $1
 - [Avalar: Shadow War Premium](https://play.google.com/store/apps/details?id=com.avalar.athree.epl.gp) — normalde $1
 - [Train Simulator: metro 3D Pro](https://play.google.com/store/apps/details?id=com.notfoundgames.subway.pro) — normalde $1
 
-Kaynak: [9to5Toys günlük Google Play fırsatları](https://9to5toys.com/2026/12/01/todays-highlight-google-play-deals-55/), 2026-12-01. Süre dolmuş olabilir, almadan önce Play Store'da fiyatı kontrol et.
+Kaynak: [9to5Toys günlük Google Play fırsatları](https://9to5toys.com/2026/12/02/todays-highlight-google-play-deals-56/), 2026-12-02. Süre dolmuş olabilir, almadan önce Play Store'da fiyatı kontrol et.
 
 ## Legion Gaming Community — Game Key Drops
 
-- [Fallout: New Vegas Key Drops](https://gaming.lenovo.com/fallout-new-vegas-key-drops) — 2026-12-02
-- [Slowly Sliding Ducks](https://gaming.lenovo.com/game-key-drops/post/coming-soon-slowly-sliding-ducks---game-key-drops-5KyRTjHjgaezSfd) — 2026-12-16
+- [Slowly Sliding Ducks Key Drops](https://gaming.lenovo.com/slowly-sliding-ducks-key-drops) — 2026-12-16
 
 ## Fab
 

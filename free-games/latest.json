@@ -1,27 +1,21 @@
 {
   "epic": {
-    "key": "0623017cf9f341efbe07557f46beb4e8@2026-12-03T16:00:00.000Z|f0a333114190492c84a9decd2bb43875@2026-12-03T16:00:00.000Z",
+    "key": "72bd05148adb4e2cacb8b2efaa4c0297@2026-12-10T16:00:00.000Z",
     "current": [
-      {
-        "id": "f0a333114190492c84a9decd2bb43875",
-        "title": "Bread and Fred",
-        "url": "https://store.epicgames.com/tr/p/bread-and-fred-1db362",
-        "endsAt": "2026-12-03T16:00:00.000Z"
-      },
-      {
-        "id": "0623017cf9f341efbe07557f46beb4e8",
-        "title": "Firestone – Idle Clicker Online RPG",
-        "url": "https://store.epicgames.com/tr/p/firestone-online-idle-rpg-bfd04b",
-        "endsAt": "2026-12-03T16:00:00.000Z"
-      }
-    ],
-    "upcoming": [
       {
         "id": "72bd05148adb4e2cacb8b2efaa4c0297",
         "title": "Strange Antiquities",
         "url": "https://store.epicgames.com/tr/p/strange-antiquities-e37660",
-        "startsAt": "2026-12-03T16:00:00.000Z",
         "endsAt": "2026-12-10T16:00:00.000Z"
+      }
+    ],
+    "upcoming": [
+      {
+        "id": "641526672f1141f68b0c0d2ae293e523",
+        "title": "Mystery Game 1 - Holiday Sale 2026",
+        "url": "https://store.epicgames.com/tr/free-games",
+        "startsAt": "2026-12-10T16:00:00.000Z",
+        "endsAt": "2026-12-17T16:00:00.000Z"
       }
     ]
   },
@@ -43,13 +37,13 @@
     "seen": [
       "https://feed.eikowagenknecht.com/lootscraper/10961",
       "https://feed.eikowagenknecht.com/lootscraper/10971",
+      "https://feed.eikowagenknecht.com/lootscraper/10976",
       "https://feed.eikowagenknecht.com/lootscraper/11016",
       "https://feed.eikowagenknecht.com/lootscraper/11021",
       "https://feed.eikowagenknecht.com/lootscraper/11022",
       "https://feed.eikowagenknecht.com/lootscraper/11023",
       "https://feed.eikowagenknecht.com/lootscraper/11034",
       "https://feed.eikowagenknecht.com/lootscraper/11035",
-      "https://feed.eikowagenknecht.com/lootscraper/11046",
       "https://feed.eikowagenknecht.com/lootscraper/11050",
       "https://feed.eikowagenknecht.com/lootscraper/11051",
       "https://feed.eikowagenknecht.com/lootscraper/11056",
@@ -57,10 +51,6 @@
       "https://feed.eikowagenknecht.com/lootscraper/11059",
       "https://feed.eikowagenknecht.com/lootscraper/11060",
       "https://feed.eikowagenknecht.com/lootscraper/11061",
-      "https://feed.eikowagenknecht.com/lootscraper/11062",
-      "https://feed.eikowagenknecht.com/lootscraper/11063",
-      "https://feed.eikowagenknecht.com/lootscraper/11064",
-      "https://feed.eikowagenknecht.com/lootscraper/11065",
       "https://feed.eikowagenknecht.com/lootscraper/11066",
       "https://feed.eikowagenknecht.com/lootscraper/11068",
       "https://feed.eikowagenknecht.com/lootscraper/11069",
@@ -70,6 +60,15 @@
       "https://feed.eikowagenknecht.com/lootscraper/11073",
       "https://feed.eikowagenknecht.com/lootscraper/11074",
       "https://feed.eikowagenknecht.com/lootscraper/11075",
+      "https://feed.eikowagenknecht.com/lootscraper/11076",
+      "https://feed.eikowagenknecht.com/lootscraper/11077",
+      "https://feed.eikowagenknecht.com/lootscraper/11078",
+      "https://feed.eikowagenknecht.com/lootscraper/11079",
+      "https://feed.eikowagenknecht.com/lootscraper/11046",
+      "https://feed.eikowagenknecht.com/lootscraper/11062",
+      "https://feed.eikowagenknecht.com/lootscraper/11063",
+      "https://feed.eikowagenknecht.com/lootscraper/11064",
+      "https://feed.eikowagenknecht.com/lootscraper/11065",
       "https://feed.eikowagenknecht.com/lootscraper/11003",
       "https://feed.eikowagenknecht.com/lootscraper/11004",
       "https://feed.eikowagenknecht.com/lootscraper/11030",
@@ -84,6 +83,22 @@
       "https://feed.eikowagenknecht.com/lootscraper/11067"
     ],
     "items": [
+      {
+        "id": "https://feed.eikowagenknecht.com/lootscraper/11079",
+        "source": "Epic Games",
+        "title": "Hidden around the World (iOS)",
+        "url": "https://store.epicgames.com/en-US/p/hidden-around-the-world-ios-4d0b8c",
+        "published": "2026-12-03T16:15:57.825Z",
+        "note": "son: 2026-12-10 16:00"
+      },
+      {
+        "id": "https://feed.eikowagenknecht.com/lootscraper/11078",
+        "source": "Epic Games",
+        "title": "Hidden around the World (Android)",
+        "url": "https://store.epicgames.com/en-US/p/hidden-around-the-world-android-11f5f3",
+        "published": "2026-12-03T16:15:09.721Z",
+        "note": "son: 2026-12-10 16:00"
+      },
       {
         "id": "https://feed.eikowagenknecht.com/lootscraper/11071",
         "source": "Fab",
@@ -107,36 +122,20 @@
         "url": "https://www.fab.com/listings/6b54716a-dd21-414d-b78f-384068de14b7",
         "published": "2026-12-01T15:15:08.082Z",
         "note": ""
-      },
-      {
-        "id": "https://feed.eikowagenknecht.com/lootscraper/11065",
-        "source": "Epic Games",
-        "title": "A Tiny Sticker Tale (Android)",
-        "url": "https://store.epicgames.com/en-US/p/a-tiny-sticker-tale-android-7c58b7",
-        "published": "2026-11-26T16:35:06.583Z",
-        "note": "son: 2026-12-03 16:00"
-      },
-      {
-        "id": "https://feed.eikowagenknecht.com/lootscraper/11064",
-        "source": "Epic Games",
-        "title": "A Tiny Sticker Tale (iOS)",
-        "url": "https://store.epicgames.com/en-US/p/a-tiny-sticker-tale-ios-3aad92",
-        "published": "2026-11-26T16:15:15.322Z",
-        "note": "son: 2026-12-03 16:00"
       }
     ]
   },
   "gamerpower": {
     "items": [
       {
-        "id": "3865",
-        "title": "OUTBREAK BREAKER (itch.io)",
-        "platforms": "PC, Itch.io, DRM-Free",
-        "type": "Oyun",
+        "id": "3871",
+        "title": "World of Warships: Holiday Pack",
+        "platforms": "PC",
+        "type": "DLC",
         "key": false,
-        "worth": "$3.99",
-        "endsAt": "2026-12-02 23:59:00",
-        "url": "https://www.gamerpower.com/open/outbreak-breaker-itch-io-giveaway"
+        "worth": null,
+        "endsAt": "2026-12-31 23:59:00",
+        "url": "https://www.gamerpower.com/open/world-of-warships-holiday-pack-giveaway"
       },
       {
         "id": "3864",
@@ -187,16 +186,6 @@
         "worth": "$0.99",
         "endsAt": null,
         "url": "https://www.gamerpower.com/open/mysterious-house-pc-giveaway"
-      },
-      {
-        "id": "3855",
-        "title": "World of Warships: Black Friday",
-        "platforms": "PC",
-        "type": "DLC",
-        "key": false,
-        "worth": null,
-        "endsAt": "2026-12-04 23:59:00",
-        "url": "https://www.gamerpower.com/open/world-of-warships-black-friday-giveaway"
       },
       {
         "id": "3849",
@@ -327,16 +316,6 @@
         "worth": "$9.99",
         "endsAt": null,
         "url": "https://www.gamerpower.com/open/dwarven-realms-steam-key-giveaway"
-      },
-      {
-        "id": "2109",
-        "title": "Tim-Tim 2: The Almighty Gnome (itch.io)",
-        "platforms": "PC",
-        "type": "Oyun",
-        "key": false,
-        "worth": "$3.99",
-        "endsAt": "2026-12-02 23:59:01",
-        "url": "https://www.gamerpower.com/open/tim-tim-2-the-almighty-gnome-itch-io-giveaway"
       },
       {
         "id": "3691",
@@ -881,9 +860,63 @@
     ]
   },
   "play": {
-    "post": "https://9to5toys.com/2026/12/01/todays-highlight-google-play-deals-55/",
-    "postDate": "2026-12-01",
+    "post": "https://9to5toys.com/2026/12/02/todays-highlight-google-play-deals-56/",
+    "postDate": "2026-12-02",
     "items": [
+      {
+        "id": "com.workuniverse.cursedarsenal",
+        "title": "CURSED ARSENAL",
+        "url": "https://play.google.com/store/apps/details?id=com.workuniverse.cursedarsenal",
+        "reg": "$3.75"
+      },
+      {
+        "id": "com.thunderingsky.frontlinegrid",
+        "title": "FrontlineGrid",
+        "url": "https://play.google.com/store/apps/details?id=com.thunderingsky.frontlinegrid",
+        "reg": "$1"
+      },
+      {
+        "id": "com.gametribe.blastik",
+        "title": "Blastik",
+        "url": "https://play.google.com/store/apps/details?id=com.gametribe.blastik",
+        "reg": "$1"
+      },
+      {
+        "id": "com.brilbox.dungeonmerge",
+        "title": "Dungeon Merge!",
+        "url": "https://play.google.com/store/apps/details?id=com.brilbox.dungeonmerge",
+        "reg": "$0.50"
+      },
+      {
+        "id": "com.games556.frontlinezero",
+        "title": "Frontline Zero: Modern War RTS",
+        "url": "https://play.google.com/store/apps/details?id=com.games556.frontlinezero",
+        "reg": "$5"
+      },
+      {
+        "id": "com.starblaster.athree.epl.gp",
+        "title": "Star Blaster: Offline Premium",
+        "url": "https://play.google.com/store/apps/details?id=com.starblaster.athree.epl.gp",
+        "reg": "$1"
+      },
+      {
+        "id": "games.pollywog.barnardsstar",
+        "title": "Barnard’s Star",
+        "url": "https://play.google.com/store/apps/details?id=games.pollywog.barnardsstar",
+        "reg": "$4"
+      },
+      {
+        "id": "com.pgstudio.survival.evo.pro",
+        "title": "Survival Island: Evolve Pro",
+        "url": "https://play.google.com/store/apps/details?id=com.pgstudio.survival.evo.pro",
+        "reg": "$0.50"
+      },
+      {
+        "id": "com.gamefirst.savetheearth",
+        "title": "Eco inc. Save the Earth",
+        "url": "https://play.google.com/store/apps/details?id=com.gamefirst.savetheearth",
+        "reg": "$1"
+      },
       {
         "id": "chat.dialex.launcher",
         "title": "Animated Launcher: Home Screen",
@@ -916,6 +949,15 @@
       }
     ],
     "seen": [
+      "com.workuniverse.cursedarsenal",
+      "com.thunderingsky.frontlinegrid",
+      "com.gametribe.blastik",
+      "com.brilbox.dungeonmerge",
+      "com.games556.frontlinezero",
+      "com.starblaster.athree.epl.gp",
+      "games.pollywog.barnardsstar",
+      "com.pgstudio.survival.evo.pro",
+      "com.gamefirst.savetheearth",
       "chat.dialex.launcher",
       "com.appslab.paperland.wallpaper",
       "com.light.quickpin",
@@ -964,13 +1006,8 @@
   "legion": {
     "events": [
       {
-        "title": "Fallout: New Vegas Key Drops",
-        "url": "https://gaming.lenovo.com/fallout-new-vegas-key-drops",
-        "date": "2026-12-02"
-      },
-      {
-        "title": "Slowly Sliding Ducks",
-        "url": "https://gaming.lenovo.com/game-key-drops/post/coming-soon-slowly-sliding-ducks---game-key-drops-5KyRTjHjgaezSfd",
+        "title": "Slowly Sliding Ducks Key Drops",
+        "url": "https://gaming.lenovo.com/slowly-sliding-ducks-key-drops",
         "date": "2026-12-16"
       }
     ],
