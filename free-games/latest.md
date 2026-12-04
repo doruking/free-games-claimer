@@ -1,6 +1,6 @@
 # Ücretsiz oyunlar ve içerikler
 
-Son kontrol: 3 Aralık 2026 20:24 (İstanbul saati)
+Son kontrol: 4 Aralık 2026 12:13 (İstanbul saati)
 
 ## Epic Games Store — şu an ücretsiz
 
@@ -20,6 +20,8 @@ Son kontrol: 3 Aralık 2026 20:24 (İstanbul saati)
 
 ## Diğer platformlar (Prime Gaming, Humble, Fab, Epic mobil) — son 7 gün
 
+- Amazon Prime: [Bloodshed](https://luna.amazon.com/claims/bloodshed-epic/dp/amzn1.pg.item.8082fced-7c83-4d27-a959-3e9cea09feed?g=s&ingress=amzn&ref_=SM_Bloodshed_S01_FGWP_CRWN) — son: 2027-01-06 00:00
+- Amazon Prime: [Warhammer 40,000: Space Marine: Master Crafted Edition](https://luna.amazon.com/claims/warhammer-40000-space-marine-master-crafted-edition-epic/dp/amzn1.pg.item.9b981c9b-719c-4b12-b52e-d7c47ceeabab?g=s&ingress=amzn&ref_=SM_Warhammer40000SpaceMarineMasterCraftedEdition_S01_FGWP_CRWN) — son: 2027-01-06 00:00
 - Epic Games: [Hidden around the World (iOS)](https://store.epicgames.com/en-US/p/hidden-around-the-world-ios-4d0b8c) — son: 2026-12-10 16:00
 - Epic Games: [Hidden around the World (Android)](https://store.epicgames.com/en-US/p/hidden-around-the-world-android-11f5f3) — son: 2026-12-10 16:00
 - Fab: [Modular Subway Tunnels](https://www.fab.com/listings/99cf1f16-23a4-4a61-9e66-bd86ccfa44c2)
@@ -30,12 +32,14 @@ Kaynak: [LootScraper](https://github.com/eikowagenknecht/lootscraper)
 
 ## Diğer çekilişler (Steam anahtarları, Itch.io, IndieGala, Android/iOS...)
 
+- [Die Young (IndieGala)](https://www.gamerpower.com/open/die-young) — PC, DRM-Free — değeri $19.99
 - [World of Warships: Holiday Pack](https://www.gamerpower.com/open/world-of-warships-holiday-pack-giveaway) — PC — DLC — son: 2026-12-31 23:59:00
 - [The Sims 4: Free Maker Packs](https://www.gamerpower.com/open/the-sims-4-free-maker-packs) — PC, Playstation 4, Xbox One — DLC — son: 2026-12-14 23:59:00
 - [Lonely in the Winter (itch.io)](https://www.gamerpower.com/open/lonely-in-the-winter-itch-io-giveaway) — PC, Itch.io, DRM-Free — değeri $2.99 — son: 2026-12-06 23:59:00
 - [Ba Bị (itch.io)](https://www.gamerpower.com/open/n-a) — PC, Itch.io — değeri $4.99 — son: 2026-12-04 23:59:00
 - [Rulebound (itch.io)](https://www.gamerpower.com/open/rulebound-itch-io-giveaway) — PC, Itch.io — değeri $6.99 — son: 2026-12-31 23:59:00
 - [Mysterious House (IndieGala)](https://www.gamerpower.com/open/mysterious-house-pc-giveaway) — PC, DRM-Free — değeri $0.99
+- [World of Warships: Black Friday](https://www.gamerpower.com/open/world-of-warships-black-friday-giveaway) — PC — DLC — son: 2026-12-04 23:59:00
 - [Kettlebell: Inferno Hotel Afterimage Effect](https://www.gamerpower.com/open/kettlebell-inferno-hotel-afterimage-effect-key-giveaway) — PC — DLC — anahtar/kod
 - [Dead by Daylight 100k Bloodpoints](https://www.gamerpower.com/open/dead-by-daylight-100k-bloodpoints-key-giveaway) — PC — DLC — anahtar/kod — son: 2026-12-31 23:59:59
 - [My Darkest Witch (IndieGala)](https://www.gamerpower.com/open/my-darkest-witch-pc-giveaway) — PC, DRM-Free — değeri $4.99
@@ -68,13 +72,16 @@ Kaynak: [LootScraper](https://github.com/eikowagenknecht/lootscraper)
 - [Arena Breakout: Infinite Koen Pack](https://www.gamerpower.com/open/arena-breakout-infinite-koen-pack-key-giveaway) — PC — DLC — anahtar/kod
 - [Sharknado VR (Rift)](https://www.gamerpower.com/open/sharknado-vr-rift-giveaway) — VR — değeri $1.99
 - [Magic: The Gathering Arena Sliver Overlord Sleeve](https://www.gamerpower.com/open/magic-the-gathering-arena-sliver-overlord-sleeve-key-giveaway) — PC — DLC — anahtar/kod
-- [ScreenPlay CCG: Box Office Bundle](https://www.gamerpower.com/open/screenplay-ccg-box-office-bundle-key-giveaway) — PC — DLC — anahtar/kod
-- [World of Tanks - Invite/Bonus Code](https://www.gamerpower.com/open/world-of-tanks-invite-bonus-code-giveaway) — PC — DLC
 
 Veri: [GamerPower](https://www.gamerpower.com)
 
 ## Play Store — ücretsiz uygulama ve oyunlar (%100 indirim)
 
+- [War Robots Multiplayer Battles](https://play.google.com/store/apps/details?id=com.pixonic.wwr) — normalde $1
+- [Stop Santa: Tower Defense](https://play.google.com/store/apps/details?id=com.TacoTruckGames.StopSanta) — normalde $1
+- [Truco Argento](https://play.google.com/store/apps/details?id=com.smilesmaker.trucoargento) — normalde $1
+- [Pencil Hero](https://play.google.com/store/apps/details?id=com.novavet) — normalde $3
+- [mySolar – Build your Planets](https://play.google.com/store/apps/details?id=com.unknownprojectx.mysolar.r) — normalde $17
 - [CURSED ARSENAL](https://play.google.com/store/apps/details?id=com.workuniverse.cursedarsenal) — normalde $3.75
 - [FrontlineGrid](https://play.google.com/store/apps/details?id=com.thunderingsky.frontlinegrid) — normalde $1
 - [Blastik](https://play.google.com/store/apps/details?id=com.gametribe.blastik) — normalde $1
@@ -90,7 +97,7 @@ Veri: [GamerPower](https://www.gamerpower.com)
 - [Avalar: Shadow War Premium](https://play.google.com/store/apps/details?id=com.avalar.athree.epl.gp) — normalde $1
 - [Train Simulator: metro 3D Pro](https://play.google.com/store/apps/details?id=com.notfoundgames.subway.pro) — normalde $1
 
-Kaynak: [9to5Toys günlük Google Play fırsatları](https://9to5toys.com/2026/12/02/todays-highlight-google-play-deals-56/), 2026-12-02. Süre dolmuş olabilir, almadan önce Play Store'da fiyatı kontrol et.
+Kaynak: [9to5Toys günlük Google Play fırsatları](https://9to5toys.com/2026/12/03/todays-highlight-google-play-deals-57/), 2026-12-03. Süre dolmuş olabilir, almadan önce Play Store'da fiyatı kontrol et.
 
 ## Legion Gaming Community — Game Key Drops
 

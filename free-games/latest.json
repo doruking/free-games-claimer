@@ -64,6 +64,9 @@
       "https://feed.eikowagenknecht.com/lootscraper/11077",
       "https://feed.eikowagenknecht.com/lootscraper/11078",
       "https://feed.eikowagenknecht.com/lootscraper/11079",
+      "https://feed.eikowagenknecht.com/lootscraper/11080",
+      "https://feed.eikowagenknecht.com/lootscraper/11081",
+      "https://feed.eikowagenknecht.com/lootscraper/11082",
       "https://feed.eikowagenknecht.com/lootscraper/11046",
       "https://feed.eikowagenknecht.com/lootscraper/11062",
       "https://feed.eikowagenknecht.com/lootscraper/11063",
@@ -83,6 +86,22 @@
       "https://feed.eikowagenknecht.com/lootscraper/11067"
     ],
     "items": [
+      {
+        "id": "https://feed.eikowagenknecht.com/lootscraper/11081",
+        "source": "Amazon Prime",
+        "title": "Bloodshed",
+        "url": "https://luna.amazon.com/claims/bloodshed-epic/dp/amzn1.pg.item.8082fced-7c83-4d27-a959-3e9cea09feed?g=s&ingress=amzn&ref_=SM_Bloodshed_S01_FGWP_CRWN",
+        "published": "2026-12-03T18:00:51.558Z",
+        "note": "son: 2027-01-06 00:00"
+      },
+      {
+        "id": "https://feed.eikowagenknecht.com/lootscraper/11080",
+        "source": "Amazon Prime",
+        "title": "Warhammer 40,000: Space Marine: Master Crafted Edition",
+        "url": "https://luna.amazon.com/claims/warhammer-40000-space-marine-master-crafted-edition-epic/dp/amzn1.pg.item.9b981c9b-719c-4b12-b52e-d7c47ceeabab?g=s&ingress=amzn&ref_=SM_Warhammer40000SpaceMarineMasterCraftedEdition_S01_FGWP_CRWN",
+        "published": "2026-12-03T18:00:49.242Z",
+        "note": "son: 2027-01-06 00:00"
+      },
       {
         "id": "https://feed.eikowagenknecht.com/lootscraper/11079",
         "source": "Epic Games",
@@ -127,6 +146,16 @@
   },
   "gamerpower": {
     "items": [
+      {
+        "id": "1294",
+        "title": "Die Young (IndieGala)",
+        "platforms": "PC, DRM-Free",
+        "type": "Oyun",
+        "key": false,
+        "worth": "$19.99",
+        "endsAt": null,
+        "url": "https://www.gamerpower.com/open/die-young"
+      },
       {
         "id": "3871",
         "title": "World of Warships: Holiday Pack",
@@ -186,6 +215,16 @@
         "worth": "$0.99",
         "endsAt": null,
         "url": "https://www.gamerpower.com/open/mysterious-house-pc-giveaway"
+      },
+      {
+        "id": "3855",
+        "title": "World of Warships: Black Friday",
+        "platforms": "PC",
+        "type": "DLC",
+        "key": false,
+        "worth": null,
+        "endsAt": "2026-12-04 23:59:00",
+        "url": "https://www.gamerpower.com/open/world-of-warships-black-friday-giveaway"
       },
       {
         "id": "3849",
@@ -860,9 +899,39 @@
     ]
   },
   "play": {
-    "post": "https://9to5toys.com/2026/12/02/todays-highlight-google-play-deals-56/",
-    "postDate": "2026-12-02",
+    "post": "https://9to5toys.com/2026/12/03/todays-highlight-google-play-deals-57/",
+    "postDate": "2026-12-03",
     "items": [
+      {
+        "id": "com.pixonic.wwr",
+        "title": "War Robots Multiplayer Battles",
+        "url": "https://play.google.com/store/apps/details?id=com.pixonic.wwr",
+        "reg": "$1"
+      },
+      {
+        "id": "com.TacoTruckGames.StopSanta",
+        "title": "Stop Santa: Tower Defense",
+        "url": "https://play.google.com/store/apps/details?id=com.TacoTruckGames.StopSanta",
+        "reg": "$1"
+      },
+      {
+        "id": "com.smilesmaker.trucoargento",
+        "title": "Truco Argento",
+        "url": "https://play.google.com/store/apps/details?id=com.smilesmaker.trucoargento",
+        "reg": "$1"
+      },
+      {
+        "id": "com.novavet",
+        "title": "Pencil Hero",
+        "url": "https://play.google.com/store/apps/details?id=com.novavet",
+        "reg": "$3"
+      },
+      {
+        "id": "com.unknownprojectx.mysolar.r",
+        "title": "mySolar – Build your Planets",
+        "url": "https://play.google.com/store/apps/details?id=com.unknownprojectx.mysolar.r",
+        "reg": "$17"
+      },
       {
         "id": "com.workuniverse.cursedarsenal",
         "title": "CURSED ARSENAL",
@@ -949,6 +1018,11 @@
       }
     ],
     "seen": [
+      "com.pixonic.wwr",
+      "com.TacoTruckGames.StopSanta",
+      "com.smilesmaker.trucoargento",
+      "com.novavet",
+      "com.unknownprojectx.mysolar.r",
       "com.workuniverse.cursedarsenal",
       "com.thunderingsky.frontlinegrid",
       "com.gametribe.blastik",
