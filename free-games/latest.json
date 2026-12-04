@@ -37,7 +37,6 @@
     "seen": [
       "https://feed.eikowagenknecht.com/lootscraper/10961",
       "https://feed.eikowagenknecht.com/lootscraper/10971",
-      "https://feed.eikowagenknecht.com/lootscraper/10976",
       "https://feed.eikowagenknecht.com/lootscraper/11016",
       "https://feed.eikowagenknecht.com/lootscraper/11021",
       "https://feed.eikowagenknecht.com/lootscraper/11022",
@@ -67,6 +66,11 @@
       "https://feed.eikowagenknecht.com/lootscraper/11080",
       "https://feed.eikowagenknecht.com/lootscraper/11081",
       "https://feed.eikowagenknecht.com/lootscraper/11082",
+      "https://feed.eikowagenknecht.com/lootscraper/11083",
+      "https://feed.eikowagenknecht.com/lootscraper/11084",
+      "https://feed.eikowagenknecht.com/lootscraper/11085",
+      "https://feed.eikowagenknecht.com/lootscraper/11086",
+      "https://feed.eikowagenknecht.com/lootscraper/10976",
       "https://feed.eikowagenknecht.com/lootscraper/11046",
       "https://feed.eikowagenknecht.com/lootscraper/11062",
       "https://feed.eikowagenknecht.com/lootscraper/11063",
@@ -1080,9 +1084,19 @@
   "legion": {
     "events": [
       {
-        "title": "Slowly Sliding Ducks Key Drops",
-        "url": "https://gaming.lenovo.com/slowly-sliding-ducks-key-drops",
-        "date": "2026-12-16"
+        "title": "Evoland Key Drops",
+        "url": "https://gaming.lenovo.com/evoland-key-drops",
+        "date": null
+      },
+      {
+        "title": "Evoland Game Key Drop FXUl5myX1ZfcJkJ",
+        "url": "https://gaming.lenovo.com/game-key-drops/post/evoland---game-key-drop-FXUl5myX1ZfcJkJ",
+        "date": "2026-12-09"
+      },
+      {
+        "title": "Mystery Game Key Drop M8KkxDPIqdlf6mV",
+        "url": "https://gaming.lenovo.com/game-key-drops/post/mystery---game-key-drop-m8KkxDPIqdlf6mV",
+        "date": "2026-12-23"
       }
     ],
     "reminded": [
