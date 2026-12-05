@@ -1,6 +1,6 @@
 # Ücretsiz oyunlar ve içerikler
 
-Son kontrol: 4 Aralık 2026 21:13 (İstanbul saati)
+Son kontrol: 5 Aralık 2026 04:09 (İstanbul saati)
 
 ## Epic Games Store — şu an ücretsiz
 
@@ -77,6 +77,12 @@ Veri: [GamerPower](https://www.gamerpower.com)
 
 ## Play Store — ücretsiz uygulama ve oyunlar (%100 indirim)
 
+- [Lunarette: Lunar Calendar](https://play.google.com/store/apps/details?id=azun.lunarette.app) — normalde $2
+- [Bubble Gum – Lines Icon Pack](https://play.google.com/store/apps/details?id=com.panotogomo.lbbubblegum) — normalde $1
+- [Earth – Lines Icon Pack](https://play.google.com/store/apps/details?id=com.panotogomo.lbearth) — normalde $1
+- [Watermelon – Lines Icon Pack](https://play.google.com/store/apps/details?id=com.panotogomo.lbwatermelon) — normalde $1
+- [Yellowdiant – Icon Pack](https://play.google.com/store/apps/details?id=com.panotogomo.bdyellow) — normalde $1.50
+- [Empire Warrior: Tower Defense](https://play.google.com/store/apps/details?id=com.zitga.empire.warriors.td) — normalde $1
 - [War Robots Multiplayer Battles](https://play.google.com/store/apps/details?id=com.pixonic.wwr) — normalde $1
 - [Stop Santa: Tower Defense](https://play.google.com/store/apps/details?id=com.TacoTruckGames.StopSanta) — normalde $1
 - [Truco Argento](https://play.google.com/store/apps/details?id=com.smilesmaker.trucoargento) — normalde $1
@@ -88,16 +94,8 @@ Veri: [GamerPower](https://www.gamerpower.com)
 - [Dungeon Merge!](https://play.google.com/store/apps/details?id=com.brilbox.dungeonmerge) — normalde $0.50
 - [Frontline Zero: Modern War RTS](https://play.google.com/store/apps/details?id=com.games556.frontlinezero) — normalde $5
 - [Star Blaster: Offline Premium](https://play.google.com/store/apps/details?id=com.starblaster.athree.epl.gp) — normalde $1
-- [Barnard’s Star](https://play.google.com/store/apps/details?id=games.pollywog.barnardsstar) — normalde $4
-- [Survival Island: Evolve Pro](https://play.google.com/store/apps/details?id=com.pgstudio.survival.evo.pro) — normalde $0.50
-- [Eco inc. Save the Earth](https://play.google.com/store/apps/details?id=com.gamefirst.savetheearth) — normalde $1
-- [Animated Launcher: Home Screen](https://play.google.com/store/apps/details?id=chat.dialex.launcher) — normalde $2
-- [Paperland Live Wallpaper](https://play.google.com/store/apps/details?id=com.appslab.paperland.wallpaper) — normalde $1
-- [Quick Pin: Notification Notes](https://play.google.com/store/apps/details?id=com.light.quickpin) — normalde $1
-- [Avalar: Shadow War Premium](https://play.google.com/store/apps/details?id=com.avalar.athree.epl.gp) — normalde $1
-- [Train Simulator: metro 3D Pro](https://play.google.com/store/apps/details?id=com.notfoundgames.subway.pro) — normalde $1
 
-Kaynak: [9to5Toys günlük Google Play fırsatları](https://9to5toys.com/2026/12/03/todays-highlight-google-play-deals-57/), 2026-12-03. Süre dolmuş olabilir, almadan önce Play Store'da fiyatı kontrol et.
+Kaynak: [9to5Toys günlük Google Play fırsatları](https://9to5toys.com/2026/12/04/todays-highlight-google-play-deals-58/), 2026-12-04. Süre dolmuş olabilir, almadan önce Play Store'da fiyatı kontrol et.
 
 ## Legion Gaming Community — Game Key Drops
 

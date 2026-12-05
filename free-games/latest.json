@@ -903,9 +903,45 @@
     ]
   },
   "play": {
-    "post": "https://9to5toys.com/2026/12/03/todays-highlight-google-play-deals-57/",
-    "postDate": "2026-12-03",
+    "post": "https://9to5toys.com/2026/12/04/todays-highlight-google-play-deals-58/",
+    "postDate": "2026-12-04",
     "items": [
+      {
+        "id": "azun.lunarette.app",
+        "title": "Lunarette: Lunar Calendar",
+        "url": "https://play.google.com/store/apps/details?id=azun.lunarette.app",
+        "reg": "$2"
+      },
+      {
+        "id": "com.panotogomo.lbbubblegum",
+        "title": "Bubble Gum – Lines Icon Pack",
+        "url": "https://play.google.com/store/apps/details?id=com.panotogomo.lbbubblegum",
+        "reg": "$1"
+      },
+      {
+        "id": "com.panotogomo.lbearth",
+        "title": "Earth – Lines Icon Pack",
+        "url": "https://play.google.com/store/apps/details?id=com.panotogomo.lbearth",
+        "reg": "$1"
+      },
+      {
+        "id": "com.panotogomo.lbwatermelon",
+        "title": "Watermelon – Lines Icon Pack",
+        "url": "https://play.google.com/store/apps/details?id=com.panotogomo.lbwatermelon",
+        "reg": "$1"
+      },
+      {
+        "id": "com.panotogomo.bdyellow",
+        "title": "Yellowdiant – Icon Pack",
+        "url": "https://play.google.com/store/apps/details?id=com.panotogomo.bdyellow",
+        "reg": "$1.50"
+      },
+      {
+        "id": "com.zitga.empire.warriors.td",
+        "title": "Empire Warrior: Tower Defense",
+        "url": "https://play.google.com/store/apps/details?id=com.zitga.empire.warriors.td",
+        "reg": "$1"
+      },
       {
         "id": "com.pixonic.wwr",
         "title": "War Robots Multiplayer Battles",
@@ -971,57 +1007,15 @@
         "title": "Star Blaster: Offline Premium",
         "url": "https://play.google.com/store/apps/details?id=com.starblaster.athree.epl.gp",
         "reg": "$1"
-      },
-      {
-        "id": "games.pollywog.barnardsstar",
-        "title": "Barnard’s Star",
-        "url": "https://play.google.com/store/apps/details?id=games.pollywog.barnardsstar",
-        "reg": "$4"
-      },
-      {
-        "id": "com.pgstudio.survival.evo.pro",
-        "title": "Survival Island: Evolve Pro",
-        "url": "https://play.google.com/store/apps/details?id=com.pgstudio.survival.evo.pro",
-        "reg": "$0.50"
-      },
-      {
-        "id": "com.gamefirst.savetheearth",
-        "title": "Eco inc. Save the Earth",
-        "url": "https://play.google.com/store/apps/details?id=com.gamefirst.savetheearth",
-        "reg": "$1"
-      },
-      {
-        "id": "chat.dialex.launcher",
-        "title": "Animated Launcher: Home Screen",
-        "url": "https://play.google.com/store/apps/details?id=chat.dialex.launcher",
-        "reg": "$2"
-      },
-      {
-        "id": "com.appslab.paperland.wallpaper",
-        "title": "Paperland Live Wallpaper",
-        "url": "https://play.google.com/store/apps/details?id=com.appslab.paperland.wallpaper",
-        "reg": "$1"
-      },
-      {
-        "id": "com.light.quickpin",
-        "title": "Quick Pin: Notification Notes",
-        "url": "https://play.google.com/store/apps/details?id=com.light.quickpin",
-        "reg": "$1"
-      },
-      {
-        "id": "com.avalar.athree.epl.gp",
-        "title": "Avalar: Shadow War Premium",
-        "url": "https://play.google.com/store/apps/details?id=com.avalar.athree.epl.gp",
-        "reg": "$1"
-      },
-      {
-        "id": "com.notfoundgames.subway.pro",
-        "title": "Train Simulator: metro 3D Pro",
-        "url": "https://play.google.com/store/apps/details?id=com.notfoundgames.subway.pro",
-        "reg": "$1"
       }
     ],
     "seen": [
+      "azun.lunarette.app",
+      "com.panotogomo.lbbubblegum",
+      "com.panotogomo.lbearth",
+      "com.panotogomo.lbwatermelon",
+      "com.panotogomo.bdyellow",
+      "com.zitga.empire.warriors.td",
       "com.pixonic.wwr",
       "com.TacoTruckGames.StopSanta",
       "com.smilesmaker.trucoargento",
