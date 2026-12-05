@@ -1,6 +1,6 @@
 # Ücretsiz oyunlar ve içerikler
 
-Son kontrol: 5 Aralık 2026 04:09 (İstanbul saati)
+Son kontrol: 5 Aralık 2026 21:51 (İstanbul saati)
 
 ## Epic Games Store — şu an ücretsiz
 
@@ -16,7 +16,7 @@ Son kontrol: 5 Aralık 2026 04:09 (İstanbul saati)
 
 ## GOG — bedava (giveaway ve %100 indirim)
 
-- [Overclocked: A History of Violence (giveaway)](https://www.gog.com/en/game/overclocked_a_history_of_violence)
+- Şu an bedava oyun görünmüyor.
 
 ## Diğer platformlar (Prime Gaming, Humble, Fab, Epic mobil) — son 7 gün
 
