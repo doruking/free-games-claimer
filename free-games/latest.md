@@ -1,6 +1,6 @@
 # Ücretsiz oyunlar ve içerikler
 
-Son kontrol: 6 Aralık 2026 12:48 (İstanbul saati)
+Son kontrol: 6 Aralık 2026 21:28 (İstanbul saati)
 
 ## Epic Games Store — şu an ücretsiz
 
@@ -35,7 +35,6 @@ Kaynak: [LootScraper](https://github.com/eikowagenknecht/lootscraper)
 - [Die Young (IndieGala)](https://www.gamerpower.com/open/die-young) — PC, DRM-Free — değeri $19.99
 - [World of Warships: Holiday Pack](https://www.gamerpower.com/open/world-of-warships-holiday-pack-giveaway) — PC — DLC — son: 2026-12-31 23:59:00
 - [The Sims 4: Free Maker Packs](https://www.gamerpower.com/open/the-sims-4-free-maker-packs) — PC, Playstation 4, Xbox One — DLC — son: 2026-12-14 23:59:00
-- [Lonely in the Winter (itch.io)](https://www.gamerpower.com/open/lonely-in-the-winter-itch-io-giveaway) — PC, Itch.io, DRM-Free — değeri $2.99 — son: 2026-12-06 23:59:00
 - [Rulebound (itch.io)](https://www.gamerpower.com/open/rulebound-itch-io-giveaway) — PC, Itch.io — değeri $6.99 — son: 2026-12-31 23:59:00
 - [Mysterious House (IndieGala)](https://www.gamerpower.com/open/mysterious-house-pc-giveaway) — PC, DRM-Free — değeri $0.99
 - [Kettlebell: Inferno Hotel Afterimage Effect](https://www.gamerpower.com/open/kettlebell-inferno-hotel-afterimage-effect-key-giveaway) — PC — DLC — anahtar/kod
@@ -72,6 +71,7 @@ Kaynak: [LootScraper](https://github.com/eikowagenknecht/lootscraper)
 - [ScreenPlay CCG: Box Office Bundle](https://www.gamerpower.com/open/screenplay-ccg-box-office-bundle-key-giveaway) — PC — DLC — anahtar/kod
 - [World of Tanks - Invite/Bonus Code](https://www.gamerpower.com/open/world-of-tanks-invite-bonus-code-giveaway) — PC — DLC
 - [The Elder Scrolls Online: Experience Scroll](https://www.gamerpower.com/open/the-elder-scrolls-online-experience-scroll-key-giveaway) — PC, Playstation 5, Xbox Series X|S, Playstation 4, Xbox One — DLC — anahtar/kod
+- [Homeworld 3 Emblem](https://www.gamerpower.com/open/homeworld-3-emblem-key-giveaway) — PC — DLC — anahtar/kod
 
 Veri: [GamerPower](https://www.gamerpower.com)
 
