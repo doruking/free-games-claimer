@@ -1,6 +1,6 @@
 # Ücretsiz oyunlar ve içerikler
 
-Son kontrol: 5 Aralık 2026 21:51 (İstanbul saati)
+Son kontrol: 6 Aralık 2026 12:48 (İstanbul saati)
 
 ## Epic Games Store — şu an ücretsiz
 
@@ -36,10 +36,8 @@ Kaynak: [LootScraper](https://github.com/eikowagenknecht/lootscraper)
 - [World of Warships: Holiday Pack](https://www.gamerpower.com/open/world-of-warships-holiday-pack-giveaway) — PC — DLC — son: 2026-12-31 23:59:00
 - [The Sims 4: Free Maker Packs](https://www.gamerpower.com/open/the-sims-4-free-maker-packs) — PC, Playstation 4, Xbox One — DLC — son: 2026-12-14 23:59:00
 - [Lonely in the Winter (itch.io)](https://www.gamerpower.com/open/lonely-in-the-winter-itch-io-giveaway) — PC, Itch.io, DRM-Free — değeri $2.99 — son: 2026-12-06 23:59:00
-- [Ba Bị (itch.io)](https://www.gamerpower.com/open/n-a) — PC, Itch.io — değeri $4.99 — son: 2026-12-04 23:59:00
 - [Rulebound (itch.io)](https://www.gamerpower.com/open/rulebound-itch-io-giveaway) — PC, Itch.io — değeri $6.99 — son: 2026-12-31 23:59:00
 - [Mysterious House (IndieGala)](https://www.gamerpower.com/open/mysterious-house-pc-giveaway) — PC, DRM-Free — değeri $0.99
-- [World of Warships: Black Friday](https://www.gamerpower.com/open/world-of-warships-black-friday-giveaway) — PC — DLC — son: 2026-12-04 23:59:00
 - [Kettlebell: Inferno Hotel Afterimage Effect](https://www.gamerpower.com/open/kettlebell-inferno-hotel-afterimage-effect-key-giveaway) — PC — DLC — anahtar/kod
 - [Dead by Daylight 100k Bloodpoints](https://www.gamerpower.com/open/dead-by-daylight-100k-bloodpoints-key-giveaway) — PC — DLC — anahtar/kod — son: 2026-12-31 23:59:59
 - [My Darkest Witch (IndieGala)](https://www.gamerpower.com/open/my-darkest-witch-pc-giveaway) — PC, DRM-Free — değeri $4.99
@@ -48,7 +46,6 @@ Kaynak: [LootScraper](https://github.com/eikowagenknecht/lootscraper)
 - [The Witcher 3: Wild Hunt Remastered - Scarlet Crest Armor](https://www.gamerpower.com/open/the-witcher-3-wild-hunt-remastered-scarlet-crest-armor-giveaway) — PC, Playstation 5, Xbox Series X|S, Nintendo Switch — DLC
 - [Best Plumber (IndieGala)](https://www.gamerpower.com/open/best-plumber-pc-giveaway) — PC, DRM-Free — değeri $29.99
 - [Warframe Igaro Syandana and Ice Colour Picker Pack](https://www.gamerpower.com/open/warframe-igaro-syandana-and-ice-colour-picker-pack-key-giveaway) — PC, Playstation 5, Xbox Series X|S, Playstation 4, Xbox One, Android, iOS — DLC — anahtar/kod
-- [Aniimo Gift Pack](https://www.gamerpower.com/open/aniimo-gift-pack-key-giveaway) — PC, Playstation 5, Xbox Series X|S, Android, iOS — DLC — anahtar/kod — son: 2026-10-30 23:59:00
 - [Battle Ram (IndieGala)](https://www.gamerpower.com/open/battle-ram-pc-giveaway) — PC, DRM-Free — değeri $29.99
 - [Leaper (IndieGala)](https://www.gamerpower.com/open/leaper-pc-giveaway) — PC, DRM-Free — değeri $4.99
 - [Reverse: 1999 Bonus Pack](https://www.gamerpower.com/open/reverse-1999-bonus-pack-key-giveaway) — PC, Android, iOS — DLC — anahtar/kod
@@ -72,6 +69,9 @@ Kaynak: [LootScraper](https://github.com/eikowagenknecht/lootscraper)
 - [Arena Breakout: Infinite Koen Pack](https://www.gamerpower.com/open/arena-breakout-infinite-koen-pack-key-giveaway) — PC — DLC — anahtar/kod
 - [Sharknado VR (Rift)](https://www.gamerpower.com/open/sharknado-vr-rift-giveaway) — VR — değeri $1.99
 - [Magic: The Gathering Arena Sliver Overlord Sleeve](https://www.gamerpower.com/open/magic-the-gathering-arena-sliver-overlord-sleeve-key-giveaway) — PC — DLC — anahtar/kod
+- [ScreenPlay CCG: Box Office Bundle](https://www.gamerpower.com/open/screenplay-ccg-box-office-bundle-key-giveaway) — PC — DLC — anahtar/kod
+- [World of Tanks - Invite/Bonus Code](https://www.gamerpower.com/open/world-of-tanks-invite-bonus-code-giveaway) — PC — DLC
+- [The Elder Scrolls Online: Experience Scroll](https://www.gamerpower.com/open/the-elder-scrolls-online-experience-scroll-key-giveaway) — PC, Playstation 5, Xbox Series X|S, Playstation 4, Xbox One — DLC — anahtar/kod
 
 Veri: [GamerPower](https://www.gamerpower.com)
 
