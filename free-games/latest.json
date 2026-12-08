@@ -39,11 +39,7 @@
       "https://feed.eikowagenknecht.com/lootscraper/11035",
       "https://feed.eikowagenknecht.com/lootscraper/11050",
       "https://feed.eikowagenknecht.com/lootscraper/11051",
-      "https://feed.eikowagenknecht.com/lootscraper/11056",
-      "https://feed.eikowagenknecht.com/lootscraper/11058",
-      "https://feed.eikowagenknecht.com/lootscraper/11059",
       "https://feed.eikowagenknecht.com/lootscraper/11060",
-      "https://feed.eikowagenknecht.com/lootscraper/11061",
       "https://feed.eikowagenknecht.com/lootscraper/11066",
       "https://feed.eikowagenknecht.com/lootscraper/11068",
       "https://feed.eikowagenknecht.com/lootscraper/11069",
@@ -64,6 +60,11 @@
       "https://feed.eikowagenknecht.com/lootscraper/11084",
       "https://feed.eikowagenknecht.com/lootscraper/11085",
       "https://feed.eikowagenknecht.com/lootscraper/11086",
+      "https://feed.eikowagenknecht.com/lootscraper/11087",
+      "https://feed.eikowagenknecht.com/lootscraper/11056",
+      "https://feed.eikowagenknecht.com/lootscraper/11058",
+      "https://feed.eikowagenknecht.com/lootscraper/11059",
+      "https://feed.eikowagenknecht.com/lootscraper/11061",
       "https://feed.eikowagenknecht.com/lootscraper/10976",
       "https://feed.eikowagenknecht.com/lootscraper/11046",
       "https://feed.eikowagenknecht.com/lootscraper/11062",
@@ -295,16 +296,6 @@
         "url": "https://www.gamerpower.com/open/leaper-pc-giveaway"
       },
       {
-        "id": "3728",
-        "title": "Reverse: 1999 Bonus Pack",
-        "platforms": "PC, Android, iOS",
-        "type": "DLC",
-        "key": true,
-        "worth": null,
-        "endsAt": null,
-        "url": "https://www.gamerpower.com/open/reverse-1999-bonus-pack-key-giveaway"
-      },
-      {
         "id": "3716",
         "title": "Dwarven Realms (Steam)",
         "platforms": "PC, Steam",
@@ -353,16 +344,6 @@
         "worth": null,
         "endsAt": null,
         "url": "https://www.gamerpower.com/open/without-a-hitch-ufo-hat-key-giveaway"
-      },
-      {
-        "id": "1920",
-        "title": "Genshin Impact: New Primogems Codes",
-        "platforms": "PC, Playstation 5, Playstation 4",
-        "type": "DLC",
-        "key": false,
-        "worth": null,
-        "endsAt": null,
-        "url": "https://www.gamerpower.com/open/genshin-impact-new-primogems-codes"
       },
       {
         "id": "3592",
@@ -1032,19 +1013,14 @@
   "legion": {
     "events": [
       {
-        "title": "Evoland Key Drops",
-        "url": "https://gaming.lenovo.com/evoland-key-drops",
-        "date": null
-      },
-      {
-        "title": "Evoland Game Key Drop FXUl5myX1ZfcJkJ",
-        "url": "https://gaming.lenovo.com/game-key-drops/post/evoland---game-key-drop-FXUl5myX1ZfcJkJ",
-        "date": "2026-12-09"
-      },
-      {
-        "title": "Mystery Game Key Drop M8KkxDPIqdlf6mV",
+        "title": "Mystery Key Drop",
         "url": "https://gaming.lenovo.com/game-key-drops/post/mystery---game-key-drop-m8KkxDPIqdlf6mV",
         "date": "2026-12-23"
+      },
+      {
+        "title": "Evoland 2",
+        "url": "https://gaming.lenovo.com/evoland-2-key-drops",
+        "date": "2026-12-30"
       }
     ],
     "reminded": [

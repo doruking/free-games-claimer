@@ -1,6 +1,6 @@
 # Ücretsiz oyunlar ve içerikler
 
-Son kontrol: 6 Aralık 2026 21:28 (İstanbul saati)
+Son kontrol: 8 Aralık 2026 03:16 (İstanbul saati)
 
 ## Epic Games Store — şu an ücretsiz
 
@@ -47,13 +47,11 @@ Kaynak: [LootScraper](https://github.com/eikowagenknecht/lootscraper)
 - [Warframe Igaro Syandana and Ice Colour Picker Pack](https://www.gamerpower.com/open/warframe-igaro-syandana-and-ice-colour-picker-pack-key-giveaway) — PC, Playstation 5, Xbox Series X|S, Playstation 4, Xbox One, Android, iOS — DLC — anahtar/kod
 - [Battle Ram (IndieGala)](https://www.gamerpower.com/open/battle-ram-pc-giveaway) — PC, DRM-Free — değeri $29.99
 - [Leaper (IndieGala)](https://www.gamerpower.com/open/leaper-pc-giveaway) — PC, DRM-Free — değeri $4.99
-- [Reverse: 1999 Bonus Pack](https://www.gamerpower.com/open/reverse-1999-bonus-pack-key-giveaway) — PC, Android, iOS — DLC — anahtar/kod
 - [Dwarven Realms (Steam)](https://www.gamerpower.com/open/dwarven-realms-steam-key-giveaway) — PC, Steam — anahtar/kod — değeri $9.99
 - [Crystal Saga Nova: Free Gift Pack Keys](https://www.gamerpower.com/open/crystal-saga-nova-free-gift-pack-keys) — PC — DLC — son: 2028-01-01 23:59:00
 - [Neverwinter: Cape of the Noble North](https://www.gamerpower.com/open/neverwinter-cape-of-the-noble-north-key-giveaway) — PC — DLC — anahtar/kod
 - [007 First Light: Ops Radiant Outfit](https://www.gamerpower.com/open/007-first-light-ops-radiant-outfit-key-giveaway) — PC, Playstation 5, Xbox Series X|S, Nintendo Switch — DLC — anahtar/kod — son: 2027-05-27 23:59:00
 - [Without a Hitch UFO Hat](https://www.gamerpower.com/open/without-a-hitch-ufo-hat-key-giveaway) — PC — DLC — anahtar/kod
-- [Genshin Impact: New Primogems Codes](https://www.gamerpower.com/open/genshin-impact-new-primogems-codes) — PC, Playstation 5, Playstation 4 — DLC
 - [Arknights: Endfield Gift Pack](https://www.gamerpower.com/open/arknights-endfield-gift-pack-key-giveaway) — PC, Playstation 5, Android, iOS — DLC — anahtar/kod
 - [Super Animal Royale Bundle](https://www.gamerpower.com/open/super-animal-royale-bundle-key-giveaway) — PC — DLC — anahtar/kod
 - [Idle Champions Lae'zel](https://www.gamerpower.com/open/idle-champions-lae-zel-key-giveaway) — PC, Playstation 5, Xbox Series X|S, Playstation 4, Xbox One, Android, iOS — DLC — anahtar/kod
@@ -72,6 +70,8 @@ Kaynak: [LootScraper](https://github.com/eikowagenknecht/lootscraper)
 - [World of Tanks - Invite/Bonus Code](https://www.gamerpower.com/open/world-of-tanks-invite-bonus-code-giveaway) — PC — DLC
 - [The Elder Scrolls Online: Experience Scroll](https://www.gamerpower.com/open/the-elder-scrolls-online-experience-scroll-key-giveaway) — PC, Playstation 5, Xbox Series X|S, Playstation 4, Xbox One — DLC — anahtar/kod
 - [Homeworld 3 Emblem](https://www.gamerpower.com/open/homeworld-3-emblem-key-giveaway) — PC — DLC — anahtar/kod
+- [The Elder Scrolls Online: Pyromancer's Quandary Emote](https://www.gamerpower.com/open/the-elder-scrolls-online-pyromancer-s-quandary-emote-key-giveaway) — PC, Playstation 5, Xbox Series X|S, Playstation 4, Xbox One — DLC — anahtar/kod
+- [Metaball Jersey](https://www.gamerpower.com/open/metaball-jersey-key-giveaway) — PC — DLC — anahtar/kod
 
 Veri: [GamerPower](https://www.gamerpower.com)
 
@@ -99,9 +99,8 @@ Kaynak: [9to5Toys günlük Google Play fırsatları](https://9to5toys.com/2026/1
 
 ## Legion Gaming Community — Game Key Drops
 
-- [Evoland Key Drops](https://gaming.lenovo.com/evoland-key-drops) — tarih okunamadı
-- [Evoland Game Key Drop FXUl5myX1ZfcJkJ](https://gaming.lenovo.com/game-key-drops/post/evoland---game-key-drop-FXUl5myX1ZfcJkJ) — 2026-12-09
-- [Mystery Game Key Drop M8KkxDPIqdlf6mV](https://gaming.lenovo.com/game-key-drops/post/mystery---game-key-drop-m8KkxDPIqdlf6mV) — 2026-12-23
+- [Mystery Key Drop](https://gaming.lenovo.com/game-key-drops/post/mystery---game-key-drop-m8KkxDPIqdlf6mV) — 2026-12-23
+- [Evoland 2](https://gaming.lenovo.com/evoland-2-key-drops) — 2026-12-30
 
 ## Fab
 
