@@ -1,6 +1,6 @@
 # Ücretsiz oyunlar ve içerikler
 
-Son kontrol: 8 Aralık 2026 03:16 (İstanbul saati)
+Son kontrol: 9 Aralık 2026 02:52 (İstanbul saati)
 
 ## Epic Games Store — şu an ücretsiz
 
@@ -24,15 +24,11 @@ Son kontrol: 8 Aralık 2026 03:16 (İstanbul saati)
 - Amazon Prime: [Warhammer 40,000: Space Marine: Master Crafted Edition](https://luna.amazon.com/claims/warhammer-40000-space-marine-master-crafted-edition-epic/dp/amzn1.pg.item.9b981c9b-719c-4b12-b52e-d7c47ceeabab?g=s&ingress=amzn&ref_=SM_Warhammer40000SpaceMarineMasterCraftedEdition_S01_FGWP_CRWN) — son: 2027-01-06 00:00
 - Epic Games: [Hidden around the World (iOS)](https://store.epicgames.com/en-US/p/hidden-around-the-world-ios-4d0b8c) — son: 2026-12-10 16:00
 - Epic Games: [Hidden around the World (Android)](https://store.epicgames.com/en-US/p/hidden-around-the-world-android-11f5f3) — son: 2026-12-10 16:00
-- Fab: [Modular Subway Tunnels](https://www.fab.com/listings/99cf1f16-23a4-4a61-9e66-bd86ccfa44c2)
-- Fab: [Toy Maker's Workshop Environment](https://www.fab.com/listings/c8189b81-15f5-466a-b70d-e0958b0f6209)
-- Fab: [NPC Eyes Sight System PRO – Accurate NPC Vision with Light, Shadow, Body Points](https://www.fab.com/listings/6b54716a-dd21-414d-b78f-384068de14b7)
 
 Kaynak: [LootScraper](https://github.com/eikowagenknecht/lootscraper)
 
 ## Diğer çekilişler (Steam anahtarları, Itch.io, IndieGala, Android/iOS...)
 
-- [Die Young (IndieGala)](https://www.gamerpower.com/open/die-young) — PC, DRM-Free — değeri $19.99
 - [World of Warships: Holiday Pack](https://www.gamerpower.com/open/world-of-warships-holiday-pack-giveaway) — PC — DLC — son: 2026-12-31 23:59:00
 - [The Sims 4: Free Maker Packs](https://www.gamerpower.com/open/the-sims-4-free-maker-packs) — PC, Playstation 4, Xbox One — DLC — son: 2026-12-14 23:59:00
 - [Rulebound (itch.io)](https://www.gamerpower.com/open/rulebound-itch-io-giveaway) — PC, Itch.io — değeri $6.99 — son: 2026-12-31 23:59:00
@@ -72,30 +68,31 @@ Kaynak: [LootScraper](https://github.com/eikowagenknecht/lootscraper)
 - [Homeworld 3 Emblem](https://www.gamerpower.com/open/homeworld-3-emblem-key-giveaway) — PC — DLC — anahtar/kod
 - [The Elder Scrolls Online: Pyromancer's Quandary Emote](https://www.gamerpower.com/open/the-elder-scrolls-online-pyromancer-s-quandary-emote-key-giveaway) — PC, Playstation 5, Xbox Series X|S, Playstation 4, Xbox One — DLC — anahtar/kod
 - [Metaball Jersey](https://www.gamerpower.com/open/metaball-jersey-key-giveaway) — PC — DLC — anahtar/kod
+- [Death or Glory Beginner's Champion Pack](https://www.gamerpower.com/open/death-or-glory-beginner-s-champion-pack-key-giveaway) — PC — DLC — anahtar/kod
 
 Veri: [GamerPower](https://www.gamerpower.com)
 
 ## Play Store — ücretsiz uygulama ve oyunlar (%100 indirim)
 
-- [Lunarette: Lunar Calendar](https://play.google.com/store/apps/details?id=azun.lunarette.app) — normalde $2
-- [Bubble Gum – Lines Icon Pack](https://play.google.com/store/apps/details?id=com.panotogomo.lbbubblegum) — normalde $1
-- [Earth – Lines Icon Pack](https://play.google.com/store/apps/details?id=com.panotogomo.lbearth) — normalde $1
-- [Watermelon – Lines Icon Pack](https://play.google.com/store/apps/details?id=com.panotogomo.lbwatermelon) — normalde $1
-- [Yellowdiant – Icon Pack](https://play.google.com/store/apps/details?id=com.panotogomo.bdyellow) — normalde $1.50
-- [Empire Warrior: Tower Defense](https://play.google.com/store/apps/details?id=com.zitga.empire.warriors.td) — normalde $1
-- [War Robots Multiplayer Battles](https://play.google.com/store/apps/details?id=com.pixonic.wwr) — normalde $1
-- [Stop Santa: Tower Defense](https://play.google.com/store/apps/details?id=com.TacoTruckGames.StopSanta) — normalde $1
-- [Truco Argento](https://play.google.com/store/apps/details?id=com.smilesmaker.trucoargento) — normalde $1
-- [Pencil Hero](https://play.google.com/store/apps/details?id=com.novavet) — normalde $3
-- [mySolar – Build your Planets](https://play.google.com/store/apps/details?id=com.unknownprojectx.mysolar.r) — normalde $17
-- [CURSED ARSENAL](https://play.google.com/store/apps/details?id=com.workuniverse.cursedarsenal) — normalde $3.75
-- [FrontlineGrid](https://play.google.com/store/apps/details?id=com.thunderingsky.frontlinegrid) — normalde $1
-- [Blastik](https://play.google.com/store/apps/details?id=com.gametribe.blastik) — normalde $1
-- [Dungeon Merge!](https://play.google.com/store/apps/details?id=com.brilbox.dungeonmerge) — normalde $0.50
-- [Frontline Zero: Modern War RTS](https://play.google.com/store/apps/details?id=com.games556.frontlinezero) — normalde $5
-- [Star Blaster: Offline Premium](https://play.google.com/store/apps/details?id=com.starblaster.athree.epl.gp) — normalde $1
+- [Core – Minimal Launcher](https://play.google.com/store/apps/details?id=com.cm.corelauncher) — normalde $4.50
+- [The Blue Eyed Kitty](https://play.google.com/store/apps/details?id=com.Gamerce.Mis) — normalde $9
+- [Drinking Game (“The Button”)](https://play.google.com/store/apps/details?id=com.awzumindustries.knappen) — normalde $1
+- [American Truck Simulator](https://play.google.com/store/apps/details?id=com.psl.real.bus.driver.passenger.transport.game) — normalde $3
+- [Live or Die: Survival Pro](https://play.google.com/store/apps/details?id=com.pgstudio.survivalpro) — normalde $1
+- [Cartoon Craft](https://play.google.com/store/apps/details?id=com.magmon.cartooncraft) — normalde $4.50
+- [Ryan World – Challenge](https://play.google.com/store/apps/details?id=com.jw.ryan.game.pro) — normalde $2.50
+- [Minesweeper Pro](https://play.google.com/store/apps/details?id=mindware.minegamespro) — normalde $1.50
+- [Empire Warrior: Tower Defense](https://play.google.com/store/apps/details?id=com.zitga.empire.warriors.td.tower.defense) — normalde $1
+- [Dungeon Corp. VIP (Idle RPG)](https://play.google.com/store/apps/details?id=com.bigshotgames.legendaryItemVip) — normalde $1
+- [Football Manager 27 Mobile](https://play.google.com/store/apps/details?id=com.netflix.NGP.FootballManagerMobile) — normalde $3
+- [Think & Tap!](https://play.google.com/store/apps/details?id=com.unknownprojectx.think.and.tap) — normalde $3
+- [Console Tank – 8Bit TV FC Game](https://play.google.com/store/apps/details?id=com.unknownprojectx.console.tank) — normalde $6
+- [Rogue Gambit: Chess Roguelike](https://play.google.com/store/apps/details?id=com.roguegambit.app) — normalde $2.25
+- [Sunset Kings](https://play.google.com/store/apps/details?id=com.infinityIT.ssk) — normalde $2
+- [Last Hero: Zombie Shooter Pro](https://play.google.com/store/apps/details?id=com.gemjam.last.hero.pro.top.down.zombie.waves.shooter.games.roguelike.apocalypse.archero) — normalde $0.50
+- [Zombie Age 3 Premium: Survival](https://play.google.com/store/apps/details?id=com.redantz.game.za3p) — normalde $1
 
-Kaynak: [9to5Toys günlük Google Play fırsatları](https://9to5toys.com/2026/12/04/todays-highlight-google-play-deals-58/), 2026-12-04. Süre dolmuş olabilir, almadan önce Play Store'da fiyatı kontrol et.
+Kaynak: [9to5Toys günlük Google Play fırsatları](https://9to5toys.com/2026/12/08/today-google-play-deals-grand-theft-auto-vice/), 2026-12-08. Süre dolmuş olabilir, almadan önce Play Store'da fiyatı kontrol et.
 
 ## Legion Gaming Community — Game Key Drops
 

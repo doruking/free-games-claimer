@@ -116,45 +116,11 @@
         "url": "https://store.epicgames.com/en-US/p/hidden-around-the-world-android-11f5f3",
         "published": "2026-12-03T16:15:09.721Z",
         "note": "son: 2026-12-10 16:00"
-      },
-      {
-        "id": "https://feed.eikowagenknecht.com/lootscraper/11071",
-        "source": "Fab",
-        "title": "Modular Subway Tunnels",
-        "url": "https://www.fab.com/listings/99cf1f16-23a4-4a61-9e66-bd86ccfa44c2",
-        "published": "2026-12-01T15:15:08.083Z",
-        "note": ""
-      },
-      {
-        "id": "https://feed.eikowagenknecht.com/lootscraper/11069",
-        "source": "Fab",
-        "title": "Toy Maker's Workshop Environment",
-        "url": "https://www.fab.com/listings/c8189b81-15f5-466a-b70d-e0958b0f6209",
-        "published": "2026-12-01T15:15:08.082Z",
-        "note": ""
-      },
-      {
-        "id": "https://feed.eikowagenknecht.com/lootscraper/11070",
-        "source": "Fab",
-        "title": "NPC Eyes Sight System PRO – Accurate NPC Vision with Light, Shadow, Body Points",
-        "url": "https://www.fab.com/listings/6b54716a-dd21-414d-b78f-384068de14b7",
-        "published": "2026-12-01T15:15:08.082Z",
-        "note": ""
       }
     ]
   },
   "gamerpower": {
     "items": [
-      {
-        "id": "1294",
-        "title": "Die Young (IndieGala)",
-        "platforms": "PC, DRM-Free",
-        "type": "Oyun",
-        "key": false,
-        "worth": "$19.99",
-        "endsAt": null,
-        "url": "https://www.gamerpower.com/open/die-young"
-      },
       {
         "id": "3871",
         "title": "World of Warships: Holiday Pack",
@@ -838,113 +804,130 @@
     ]
   },
   "play": {
-    "post": "https://9to5toys.com/2026/12/04/todays-highlight-google-play-deals-58/",
-    "postDate": "2026-12-04",
+    "post": "https://9to5toys.com/2026/12/08/today-google-play-deals-grand-theft-auto-vice/",
+    "postDate": "2026-12-08",
     "items": [
       {
-        "id": "azun.lunarette.app",
-        "title": "Lunarette: Lunar Calendar",
-        "url": "https://play.google.com/store/apps/details?id=azun.lunarette.app",
-        "reg": "$2"
+        "id": "com.cm.corelauncher",
+        "title": "Core – Minimal Launcher",
+        "url": "https://play.google.com/store/apps/details?id=com.cm.corelauncher",
+        "reg": "$4.50"
       },
       {
-        "id": "com.panotogomo.lbbubblegum",
-        "title": "Bubble Gum – Lines Icon Pack",
-        "url": "https://play.google.com/store/apps/details?id=com.panotogomo.lbbubblegum",
+        "id": "com.Gamerce.Mis",
+        "title": "The Blue Eyed Kitty",
+        "url": "https://play.google.com/store/apps/details?id=com.Gamerce.Mis",
+        "reg": "$9"
+      },
+      {
+        "id": "com.awzumindustries.knappen",
+        "title": "Drinking Game (“The Button”)",
+        "url": "https://play.google.com/store/apps/details?id=com.awzumindustries.knappen",
         "reg": "$1"
       },
       {
-        "id": "com.panotogomo.lbearth",
-        "title": "Earth – Lines Icon Pack",
-        "url": "https://play.google.com/store/apps/details?id=com.panotogomo.lbearth",
-        "reg": "$1"
-      },
-      {
-        "id": "com.panotogomo.lbwatermelon",
-        "title": "Watermelon – Lines Icon Pack",
-        "url": "https://play.google.com/store/apps/details?id=com.panotogomo.lbwatermelon",
-        "reg": "$1"
-      },
-      {
-        "id": "com.panotogomo.bdyellow",
-        "title": "Yellowdiant – Icon Pack",
-        "url": "https://play.google.com/store/apps/details?id=com.panotogomo.bdyellow",
-        "reg": "$1.50"
-      },
-      {
-        "id": "com.zitga.empire.warriors.td",
-        "title": "Empire Warrior: Tower Defense",
-        "url": "https://play.google.com/store/apps/details?id=com.zitga.empire.warriors.td",
-        "reg": "$1"
-      },
-      {
-        "id": "com.pixonic.wwr",
-        "title": "War Robots Multiplayer Battles",
-        "url": "https://play.google.com/store/apps/details?id=com.pixonic.wwr",
-        "reg": "$1"
-      },
-      {
-        "id": "com.TacoTruckGames.StopSanta",
-        "title": "Stop Santa: Tower Defense",
-        "url": "https://play.google.com/store/apps/details?id=com.TacoTruckGames.StopSanta",
-        "reg": "$1"
-      },
-      {
-        "id": "com.smilesmaker.trucoargento",
-        "title": "Truco Argento",
-        "url": "https://play.google.com/store/apps/details?id=com.smilesmaker.trucoargento",
-        "reg": "$1"
-      },
-      {
-        "id": "com.novavet",
-        "title": "Pencil Hero",
-        "url": "https://play.google.com/store/apps/details?id=com.novavet",
+        "id": "com.psl.real.bus.driver.passenger.transport.game",
+        "title": "American Truck Simulator",
+        "url": "https://play.google.com/store/apps/details?id=com.psl.real.bus.driver.passenger.transport.game",
         "reg": "$3"
       },
       {
-        "id": "com.unknownprojectx.mysolar.r",
-        "title": "mySolar – Build your Planets",
-        "url": "https://play.google.com/store/apps/details?id=com.unknownprojectx.mysolar.r",
-        "reg": "$17"
-      },
-      {
-        "id": "com.workuniverse.cursedarsenal",
-        "title": "CURSED ARSENAL",
-        "url": "https://play.google.com/store/apps/details?id=com.workuniverse.cursedarsenal",
-        "reg": "$3.75"
-      },
-      {
-        "id": "com.thunderingsky.frontlinegrid",
-        "title": "FrontlineGrid",
-        "url": "https://play.google.com/store/apps/details?id=com.thunderingsky.frontlinegrid",
+        "id": "com.pgstudio.survivalpro",
+        "title": "Live or Die: Survival Pro",
+        "url": "https://play.google.com/store/apps/details?id=com.pgstudio.survivalpro",
         "reg": "$1"
       },
       {
-        "id": "com.gametribe.blastik",
-        "title": "Blastik",
-        "url": "https://play.google.com/store/apps/details?id=com.gametribe.blastik",
+        "id": "com.magmon.cartooncraft",
+        "title": "Cartoon Craft",
+        "url": "https://play.google.com/store/apps/details?id=com.magmon.cartooncraft",
+        "reg": "$4.50"
+      },
+      {
+        "id": "com.jw.ryan.game.pro",
+        "title": "Ryan World – Challenge",
+        "url": "https://play.google.com/store/apps/details?id=com.jw.ryan.game.pro",
+        "reg": "$2.50"
+      },
+      {
+        "id": "mindware.minegamespro",
+        "title": "Minesweeper Pro",
+        "url": "https://play.google.com/store/apps/details?id=mindware.minegamespro",
+        "reg": "$1.50"
+      },
+      {
+        "id": "com.zitga.empire.warriors.td.tower.defense",
+        "title": "Empire Warrior: Tower Defense",
+        "url": "https://play.google.com/store/apps/details?id=com.zitga.empire.warriors.td.tower.defense",
         "reg": "$1"
       },
       {
-        "id": "com.brilbox.dungeonmerge",
-        "title": "Dungeon Merge!",
-        "url": "https://play.google.com/store/apps/details?id=com.brilbox.dungeonmerge",
+        "id": "com.bigshotgames.legendaryItemVip",
+        "title": "Dungeon Corp. VIP (Idle RPG)",
+        "url": "https://play.google.com/store/apps/details?id=com.bigshotgames.legendaryItemVip",
+        "reg": "$1"
+      },
+      {
+        "id": "com.netflix.NGP.FootballManagerMobile",
+        "title": "Football Manager 27 Mobile",
+        "url": "https://play.google.com/store/apps/details?id=com.netflix.NGP.FootballManagerMobile",
+        "reg": "$3"
+      },
+      {
+        "id": "com.unknownprojectx.think.and.tap",
+        "title": "Think & Tap!",
+        "url": "https://play.google.com/store/apps/details?id=com.unknownprojectx.think.and.tap",
+        "reg": "$3"
+      },
+      {
+        "id": "com.unknownprojectx.console.tank",
+        "title": "Console Tank – 8Bit TV FC Game",
+        "url": "https://play.google.com/store/apps/details?id=com.unknownprojectx.console.tank",
+        "reg": "$6"
+      },
+      {
+        "id": "com.roguegambit.app",
+        "title": "Rogue Gambit: Chess Roguelike",
+        "url": "https://play.google.com/store/apps/details?id=com.roguegambit.app",
+        "reg": "$2.25"
+      },
+      {
+        "id": "com.infinityIT.ssk",
+        "title": "Sunset Kings",
+        "url": "https://play.google.com/store/apps/details?id=com.infinityIT.ssk",
+        "reg": "$2"
+      },
+      {
+        "id": "com.gemjam.last.hero.pro.top.down.zombie.waves.shooter.games.roguelike.apocalypse.archero",
+        "title": "Last Hero: Zombie Shooter Pro",
+        "url": "https://play.google.com/store/apps/details?id=com.gemjam.last.hero.pro.top.down.zombie.waves.shooter.games.roguelike.apocalypse.archero",
         "reg": "$0.50"
       },
       {
-        "id": "com.games556.frontlinezero",
-        "title": "Frontline Zero: Modern War RTS",
-        "url": "https://play.google.com/store/apps/details?id=com.games556.frontlinezero",
-        "reg": "$5"
-      },
-      {
-        "id": "com.starblaster.athree.epl.gp",
-        "title": "Star Blaster: Offline Premium",
-        "url": "https://play.google.com/store/apps/details?id=com.starblaster.athree.epl.gp",
+        "id": "com.redantz.game.za3p",
+        "title": "Zombie Age 3 Premium: Survival",
+        "url": "https://play.google.com/store/apps/details?id=com.redantz.game.za3p",
         "reg": "$1"
       }
     ],
     "seen": [
+      "com.cm.corelauncher",
+      "com.Gamerce.Mis",
+      "com.awzumindustries.knappen",
+      "com.psl.real.bus.driver.passenger.transport.game",
+      "com.pgstudio.survivalpro",
+      "com.magmon.cartooncraft",
+      "com.jw.ryan.game.pro",
+      "mindware.minegamespro",
+      "com.zitga.empire.warriors.td.tower.defense",
+      "com.bigshotgames.legendaryItemVip",
+      "com.netflix.NGP.FootballManagerMobile",
+      "com.unknownprojectx.think.and.tap",
+      "com.unknownprojectx.console.tank",
+      "com.roguegambit.app",
+      "com.infinityIT.ssk",
+      "com.gemjam.last.hero.pro.top.down.zombie.waves.shooter.games.roguelike.apocalypse.archero",
+      "com.redantz.game.za3p",
       "azun.lunarette.app",
       "com.panotogomo.lbbubblegum",
       "com.panotogomo.lbearth",
@@ -981,8 +964,6 @@
       "com.TheLonelyDeveloper.TheLonelyHacker",
       "it.rortos.realflightsimulator",
       "com.zitga.ninja.stickman.legends.shadow.wars",
-      "com.zitga.empire.warriors.td.tower.defense",
-      "com.redantz.game.za3p",
       "com.nfg.space.survival.alien.rpg.spaceship.survivor.no.man.s.sky.pro",
       "com.bigshotgames.hero_managervip",
       "com.edzondm.foxbit",
@@ -1002,7 +983,6 @@
       "com.zabob.monstertrainvip",
       "com.zabob.infinitydungeon2",
       "com.sir.rustwagon",
-      "com.pgstudio.survivalpro",
       "com.gemjem.rpg.pixel.dungeon.roguelike.fantasy.idle.adventure.dragon",
       "com.catlab.blacksmithvip",
       "com.eggamesstudios.chickenvsall",
