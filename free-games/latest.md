@@ -1,14 +1,14 @@
 # Ücretsiz oyunlar ve içerikler
 
-Son kontrol: 10 Aralık 2026 08:09 (İstanbul saati)
+Son kontrol: 11 Aralık 2026 00:10 (İstanbul saati)
 
 ## Epic Games Store — şu an ücretsiz
 
-- [Strange Antiquities](https://store.epicgames.com/tr/p/strange-antiquities-e37660) — 10 Aralık 2026 19:00 tarihine kadar
+- [Skull and Bones Deluxe Edition](https://store.epicgames.com/tr/p/skull-and-bones--deluxe-edition) — 17 Aralık 2026 19:00 tarihine kadar
 
 ## Epic Games Store — sıradaki
 
-- Mystery Game 1 - Holiday Sale 2026 — 10 Aralık 2026 19:00 tarihinde başlıyor
+- Mystery Game 2 - Holiday Sale 2026 — 17 Aralık 2026 19:00 tarihinde başlıyor
 
 ## Steam — kalıcı ücretsiz (%100 indirim)
 
@@ -20,15 +20,13 @@ Son kontrol: 10 Aralık 2026 08:09 (İstanbul saati)
 
 ## Diğer platformlar (Prime Gaming, Humble, Fab, Epic mobil) — son 7 gün
 
-- Amazon Prime: [Bloodshed](https://luna.amazon.com/claims/bloodshed-epic/dp/amzn1.pg.item.8082fced-7c83-4d27-a959-3e9cea09feed?g=s&ingress=amzn&ref_=SM_Bloodshed_S01_FGWP_CRWN) — son: 2027-01-06 00:00
-- Amazon Prime: [Warhammer 40,000: Space Marine: Master Crafted Edition](https://luna.amazon.com/claims/warhammer-40000-space-marine-master-crafted-edition-epic/dp/amzn1.pg.item.9b981c9b-719c-4b12-b52e-d7c47ceeabab?g=s&ingress=amzn&ref_=SM_Warhammer40000SpaceMarineMasterCraftedEdition_S01_FGWP_CRWN) — son: 2027-01-06 00:00
-- Epic Games: [Hidden around the World (iOS)](https://store.epicgames.com/en-US/p/hidden-around-the-world-ios-4d0b8c) — son: 2026-12-10 16:00
-- Epic Games: [Hidden around the World (Android)](https://store.epicgames.com/en-US/p/hidden-around-the-world-android-11f5f3) — son: 2026-12-10 16:00
+- Amazon Prime: [Abriss: Build to Destroy](https://luna.amazon.com/claims/abriss-epic/dp/amzn1.pg.item.46877bfd-86dc-444d-bd4e-6004abf76a9c?g=s&ingress=amzn&ref_=SM_AbrissBuildtoDestroy_S01_FGWP_CRWN) — son: 2027-01-13 00:00
 
 Kaynak: [LootScraper](https://github.com/eikowagenknecht/lootscraper)
 
 ## Diğer çekilişler (Steam anahtarları, Itch.io, IndieGala, Android/iOS...)
 
+- [Horn (Mobile)](https://www.gamerpower.com/open/horn-mobile-giveaway) — Android, iOS — son: 2026-12-17 23:59:00
 - [TTPK (Stove)](https://www.gamerpower.com/open/ttpk-stove-giveaway) — PC — değeri $2.99 — son: 2026-12-22 23:59:00
 - [World of Tanks Holiday Ops Bonus Code](https://www.gamerpower.com/open/world-of-tanks-holiday-ops-bonus-code-giveaway) — PC — DLC — son: 2027-01-11 23:59:00
 - [World of Warships: Holiday Pack](https://www.gamerpower.com/open/world-of-warships-holiday-pack-giveaway) — PC — DLC — son: 2026-12-31 23:59:00
@@ -68,12 +66,14 @@ Kaynak: [LootScraper](https://github.com/eikowagenknecht/lootscraper)
 - [The Elder Scrolls Online: Experience Scroll](https://www.gamerpower.com/open/the-elder-scrolls-online-experience-scroll-key-giveaway) — PC, Playstation 5, Xbox Series X|S, Playstation 4, Xbox One — DLC — anahtar/kod
 - [Homeworld 3 Emblem](https://www.gamerpower.com/open/homeworld-3-emblem-key-giveaway) — PC — DLC — anahtar/kod
 - [The Elder Scrolls Online: Pyromancer's Quandary Emote](https://www.gamerpower.com/open/the-elder-scrolls-online-pyromancer-s-quandary-emote-key-giveaway) — PC, Playstation 5, Xbox Series X|S, Playstation 4, Xbox One — DLC — anahtar/kod
-- [Metaball Jersey](https://www.gamerpower.com/open/metaball-jersey-key-giveaway) — PC — DLC — anahtar/kod
 
 Veri: [GamerPower](https://www.gamerpower.com)
 
 ## Play Store — ücretsiz uygulama ve oyunlar (%100 indirim)
 
+- [Rotaeno](https://play.google.com/store/apps/details?id=com.xd.rotaeno.googleplay) — normalde $1.50
+- [Defense Legend 3: Future War](https://play.google.com/store/apps/details?id=com.GCenter.Defense.Legend3) — normalde $1
+- [Defense legend 4 HD: Sci-fi TD](https://play.google.com/store/apps/details?id=com.Gcenter.Defenselegend4.HD.TowerDefense.TD) — normalde $2
 - [Rainbow Weather: Storm Radar](https://play.google.com/store/apps/details?id=com.rainbowmeteo.weather.rainbow.ai) — normalde $1.50
 - [Sky Wings VIP : Pixel Fighters](https://play.google.com/store/apps/details?id=com.livezen.retroshooting.vip) — normalde $1
 - [Guardian War: Ultimate Edition](https://play.google.com/store/apps/details?id=com.zitga.guardian.war.premium.action.rpg.adventure.games) — normalde $1
@@ -99,7 +99,7 @@ Veri: [GamerPower](https://www.gamerpower.com)
 - [Sunset Kings](https://play.google.com/store/apps/details?id=com.infinityIT.ssk) — normalde $2
 - [Last Hero: Zombie Shooter Pro](https://play.google.com/store/apps/details?id=com.gemjam.last.hero.pro.top.down.zombie.waves.shooter.games.roguelike.apocalypse.archero) — normalde $0.50
 
-Kaynak: [9to5Toys günlük Google Play fırsatları](https://9to5toys.com/2026/12/09/todays-highlight-google-play-deals-59/), 2026-12-09. Süre dolmuş olabilir, almadan önce Play Store'da fiyatı kontrol et.
+Kaynak: [9to5Toys günlük Google Play fırsatları](https://9to5toys.com/2026/12/10/todays-highlight-google-play-deals-60/), 2026-12-10. Süre dolmuş olabilir, almadan önce Play Store'da fiyatı kontrol et.
 
 ## Legion Gaming Community — Game Key Drops
 
