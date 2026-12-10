@@ -20,8 +20,14 @@
     ]
   },
   "steam": {
-    "key": "",
-    "items": []
+    "key": "204450",
+    "items": [
+      {
+        "id": "204450",
+        "title": "Call of Juarez: Gunslinger",
+        "url": "https://store.steampowered.com/app/204450/"
+      }
+    ]
   },
   "gog": {
     "key": "",
@@ -32,21 +38,17 @@
       "https://feed.eikowagenknecht.com/lootscraper/10961",
       "https://feed.eikowagenknecht.com/lootscraper/10971",
       "https://feed.eikowagenknecht.com/lootscraper/10976",
-      "https://feed.eikowagenknecht.com/lootscraper/11016",
-      "https://feed.eikowagenknecht.com/lootscraper/11023",
       "https://feed.eikowagenknecht.com/lootscraper/11034",
       "https://feed.eikowagenknecht.com/lootscraper/11035",
       "https://feed.eikowagenknecht.com/lootscraper/11050",
       "https://feed.eikowagenknecht.com/lootscraper/11051",
       "https://feed.eikowagenknecht.com/lootscraper/11060",
-      "https://feed.eikowagenknecht.com/lootscraper/11068",
       "https://feed.eikowagenknecht.com/lootscraper/11069",
       "https://feed.eikowagenknecht.com/lootscraper/11070",
       "https://feed.eikowagenknecht.com/lootscraper/11071",
       "https://feed.eikowagenknecht.com/lootscraper/11072",
       "https://feed.eikowagenknecht.com/lootscraper/11073",
       "https://feed.eikowagenknecht.com/lootscraper/11074",
-      "https://feed.eikowagenknecht.com/lootscraper/11075",
       "https://feed.eikowagenknecht.com/lootscraper/11076",
       "https://feed.eikowagenknecht.com/lootscraper/11077",
       "https://feed.eikowagenknecht.com/lootscraper/11078",
@@ -54,13 +56,18 @@
       "https://feed.eikowagenknecht.com/lootscraper/11080",
       "https://feed.eikowagenknecht.com/lootscraper/11081",
       "https://feed.eikowagenknecht.com/lootscraper/11082",
-      "https://feed.eikowagenknecht.com/lootscraper/11083",
       "https://feed.eikowagenknecht.com/lootscraper/11084",
       "https://feed.eikowagenknecht.com/lootscraper/11085",
       "https://feed.eikowagenknecht.com/lootscraper/11086",
       "https://feed.eikowagenknecht.com/lootscraper/11087",
       "https://feed.eikowagenknecht.com/lootscraper/11088",
       "https://feed.eikowagenknecht.com/lootscraper/11089",
+      "https://feed.eikowagenknecht.com/lootscraper/11090",
+      "https://feed.eikowagenknecht.com/lootscraper/11016",
+      "https://feed.eikowagenknecht.com/lootscraper/11023",
+      "https://feed.eikowagenknecht.com/lootscraper/11068",
+      "https://feed.eikowagenknecht.com/lootscraper/11075",
+      "https://feed.eikowagenknecht.com/lootscraper/11083",
       "https://feed.eikowagenknecht.com/lootscraper/11021",
       "https://feed.eikowagenknecht.com/lootscraper/11022",
       "https://feed.eikowagenknecht.com/lootscraper/11066",
@@ -123,6 +130,26 @@
   },
   "gamerpower": {
     "items": [
+      {
+        "id": "3878",
+        "title": "TTPK (Stove)",
+        "platforms": "PC",
+        "type": "Oyun",
+        "key": false,
+        "worth": "$2.99",
+        "endsAt": "2026-12-22 23:59:00",
+        "url": "https://www.gamerpower.com/open/ttpk-stove-giveaway"
+      },
+      {
+        "id": "3875",
+        "title": "World of Tanks Holiday Ops Bonus Code",
+        "platforms": "PC",
+        "type": "DLC",
+        "key": false,
+        "worth": null,
+        "endsAt": "2027-01-11 23:59:00",
+        "url": "https://www.gamerpower.com/open/world-of-tanks-holiday-ops-bonus-code-giveaway"
+      },
       {
         "id": "3871",
         "title": "World of Warships: Holiday Pack",
@@ -402,16 +429,6 @@
         "worth": null,
         "endsAt": null,
         "url": "https://www.gamerpower.com/open/tomb-raider-legacy-of-atlantis-lara-croft-wetsuit-skin-giveaway"
-      },
-      {
-        "id": "3398",
-        "title": "Bethesda Bundle",
-        "platforms": "PC",
-        "type": "DLC",
-        "key": false,
-        "worth": null,
-        "endsAt": "2026-12-09 23:59:00",
-        "url": "https://www.gamerpower.com/open/bethesda-bundle-giveaway"
       },
       {
         "id": "3321",
@@ -806,9 +823,57 @@
     ]
   },
   "play": {
-    "post": "https://9to5toys.com/2026/12/08/today-google-play-deals-grand-theft-auto-vice/",
-    "postDate": "2026-12-08",
+    "post": "https://9to5toys.com/2026/12/09/todays-highlight-google-play-deals-59/",
+    "postDate": "2026-12-09",
     "items": [
+      {
+        "id": "com.rainbowmeteo.weather.rainbow.ai",
+        "title": "Rainbow Weather: Storm Radar",
+        "url": "https://play.google.com/store/apps/details?id=com.rainbowmeteo.weather.rainbow.ai",
+        "reg": "$1.50"
+      },
+      {
+        "id": "com.livezen.retroshooting.vip",
+        "title": "Sky Wings VIP : Pixel Fighters",
+        "url": "https://play.google.com/store/apps/details?id=com.livezen.retroshooting.vip",
+        "reg": "$1"
+      },
+      {
+        "id": "com.zitga.guardian.war.premium.action.rpg.adventure.games",
+        "title": "Guardian War: Ultimate Edition",
+        "url": "https://play.google.com/store/apps/details?id=com.zitga.guardian.war.premium.action.rpg.adventure.games",
+        "reg": "$1"
+      },
+      {
+        "id": "com.sirenpro.kumanda",
+        "title": "Siren Pro: Police Siren Sounds",
+        "url": "https://play.google.com/store/apps/details?id=com.sirenpro.kumanda",
+        "reg": "$0.50"
+      },
+      {
+        "id": "com.xeno.launcher",
+        "title": "Xeno — The DIY Launcher",
+        "url": "https://play.google.com/store/apps/details?id=com.xeno.launcher",
+        "reg": "$1"
+      },
+      {
+        "id": "chat.dialex.launcher",
+        "title": "Animated Launcher: Home Screen",
+        "url": "https://play.google.com/store/apps/details?id=chat.dialex.launcher",
+        "reg": "$2"
+      },
+      {
+        "id": "com.RandomDude.TheLastCircuit",
+        "title": "Don’t Wake Him Up",
+        "url": "https://play.google.com/store/apps/details?id=com.RandomDude.TheLastCircuit",
+        "reg": "$2.50"
+      },
+      {
+        "id": "com.redantz.game.za3p",
+        "title": "Zombie Age 3 Premium: Survival",
+        "url": "https://play.google.com/store/apps/details?id=com.redantz.game.za3p",
+        "reg": "$1"
+      },
       {
         "id": "com.cm.corelauncher",
         "title": "Core – Minimal Launcher",
@@ -904,15 +969,17 @@
         "title": "Last Hero: Zombie Shooter Pro",
         "url": "https://play.google.com/store/apps/details?id=com.gemjam.last.hero.pro.top.down.zombie.waves.shooter.games.roguelike.apocalypse.archero",
         "reg": "$0.50"
-      },
-      {
-        "id": "com.redantz.game.za3p",
-        "title": "Zombie Age 3 Premium: Survival",
-        "url": "https://play.google.com/store/apps/details?id=com.redantz.game.za3p",
-        "reg": "$1"
       }
     ],
     "seen": [
+      "com.rainbowmeteo.weather.rainbow.ai",
+      "com.livezen.retroshooting.vip",
+      "com.zitga.guardian.war.premium.action.rpg.adventure.games",
+      "com.sirenpro.kumanda",
+      "com.xeno.launcher",
+      "chat.dialex.launcher",
+      "com.RandomDude.TheLastCircuit",
+      "com.redantz.game.za3p",
       "com.cm.corelauncher",
       "com.Gamerce.Mis",
       "com.awzumindustries.knappen",
@@ -929,7 +996,6 @@
       "com.roguegambit.app",
       "com.infinityIT.ssk",
       "com.gemjam.last.hero.pro.top.down.zombie.waves.shooter.games.roguelike.apocalypse.archero",
-      "com.redantz.game.za3p",
       "azun.lunarette.app",
       "com.panotogomo.lbbubblegum",
       "com.panotogomo.lbearth",
@@ -950,7 +1016,6 @@
       "games.pollywog.barnardsstar",
       "com.pgstudio.survival.evo.pro",
       "com.gamefirst.savetheearth",
-      "chat.dialex.launcher",
       "com.appslab.paperland.wallpaper",
       "com.light.quickpin",
       "com.avalar.athree.epl.gp",
@@ -979,7 +1044,6 @@
       "com.gdx.dh.game.asvp",
       "com.moontm.Dungeon999F",
       "com.zitga.ninja.stickman.legends",
-      "com.xeno.launcher",
       "chillio.cleaning.app",
       "com.bhavesh.nevertrust",
       "com.zabob.monstertrainvip",

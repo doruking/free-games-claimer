@@ -1,6 +1,6 @@
 # Ücretsiz oyunlar ve içerikler
 
-Son kontrol: 9 Aralık 2026 02:52 (İstanbul saati)
+Son kontrol: 10 Aralık 2026 08:09 (İstanbul saati)
 
 ## Epic Games Store — şu an ücretsiz
 
@@ -12,7 +12,7 @@ Son kontrol: 9 Aralık 2026 02:52 (İstanbul saati)
 
 ## Steam — kalıcı ücretsiz (%100 indirim)
 
-- Şu an kalıcı ücretsiz oyun görünmüyor.
+- [Call of Juarez: Gunslinger](https://store.steampowered.com/app/204450/)
 
 ## GOG — bedava (giveaway ve %100 indirim)
 
@@ -29,6 +29,8 @@ Kaynak: [LootScraper](https://github.com/eikowagenknecht/lootscraper)
 
 ## Diğer çekilişler (Steam anahtarları, Itch.io, IndieGala, Android/iOS...)
 
+- [TTPK (Stove)](https://www.gamerpower.com/open/ttpk-stove-giveaway) — PC — değeri $2.99 — son: 2026-12-22 23:59:00
+- [World of Tanks Holiday Ops Bonus Code](https://www.gamerpower.com/open/world-of-tanks-holiday-ops-bonus-code-giveaway) — PC — DLC — son: 2027-01-11 23:59:00
 - [World of Warships: Holiday Pack](https://www.gamerpower.com/open/world-of-warships-holiday-pack-giveaway) — PC — DLC — son: 2026-12-31 23:59:00
 - [The Sims 4: Free Maker Packs](https://www.gamerpower.com/open/the-sims-4-free-maker-packs) — PC, Playstation 4, Xbox One — DLC — son: 2026-12-14 23:59:00
 - [Rulebound (itch.io)](https://www.gamerpower.com/open/rulebound-itch-io-giveaway) — PC, Itch.io — değeri $6.99 — son: 2026-12-31 23:59:00
@@ -57,7 +59,6 @@ Kaynak: [LootScraper](https://github.com/eikowagenknecht/lootscraper)
 - [Untrusted 10K Credits](https://www.gamerpower.com/open/untrusted-10k-credits-key-giveaway) — PC — DLC — anahtar/kod
 - [GigaBash (Stove)](https://www.gamerpower.com/open/gigabash-pc-giveaway) — PC — değeri $24.99
 - [Tomb Raider Legacy of Atlantis: Lara Croft Wetsuit Skin](https://www.gamerpower.com/open/tomb-raider-legacy-of-atlantis-lara-croft-wetsuit-skin-giveaway) — PC, Playstation 5, Xbox One — DLC
-- [Bethesda Bundle](https://www.gamerpower.com/open/bethesda-bundle-giveaway) — PC — DLC — son: 2026-12-09 23:59:00
 - [Vampire Master Gift Pack Codes](https://www.gamerpower.com/open/vampire-master-gift-pack-codes-giveaway) — PC — DLC
 - [Arena Breakout: Infinite Koen Pack](https://www.gamerpower.com/open/arena-breakout-infinite-koen-pack-key-giveaway) — PC — DLC — anahtar/kod
 - [Sharknado VR (Rift)](https://www.gamerpower.com/open/sharknado-vr-rift-giveaway) — VR — değeri $1.99
@@ -68,12 +69,19 @@ Kaynak: [LootScraper](https://github.com/eikowagenknecht/lootscraper)
 - [Homeworld 3 Emblem](https://www.gamerpower.com/open/homeworld-3-emblem-key-giveaway) — PC — DLC — anahtar/kod
 - [The Elder Scrolls Online: Pyromancer's Quandary Emote](https://www.gamerpower.com/open/the-elder-scrolls-online-pyromancer-s-quandary-emote-key-giveaway) — PC, Playstation 5, Xbox Series X|S, Playstation 4, Xbox One — DLC — anahtar/kod
 - [Metaball Jersey](https://www.gamerpower.com/open/metaball-jersey-key-giveaway) — PC — DLC — anahtar/kod
-- [Death or Glory Beginner's Champion Pack](https://www.gamerpower.com/open/death-or-glory-beginner-s-champion-pack-key-giveaway) — PC — DLC — anahtar/kod
 
 Veri: [GamerPower](https://www.gamerpower.com)
 
 ## Play Store — ücretsiz uygulama ve oyunlar (%100 indirim)
 
+- [Rainbow Weather: Storm Radar](https://play.google.com/store/apps/details?id=com.rainbowmeteo.weather.rainbow.ai) — normalde $1.50
+- [Sky Wings VIP : Pixel Fighters](https://play.google.com/store/apps/details?id=com.livezen.retroshooting.vip) — normalde $1
+- [Guardian War: Ultimate Edition](https://play.google.com/store/apps/details?id=com.zitga.guardian.war.premium.action.rpg.adventure.games) — normalde $1
+- [Siren Pro: Police Siren Sounds](https://play.google.com/store/apps/details?id=com.sirenpro.kumanda) — normalde $0.50
+- [Xeno — The DIY Launcher](https://play.google.com/store/apps/details?id=com.xeno.launcher) — normalde $1
+- [Animated Launcher: Home Screen](https://play.google.com/store/apps/details?id=chat.dialex.launcher) — normalde $2
+- [Don’t Wake Him Up](https://play.google.com/store/apps/details?id=com.RandomDude.TheLastCircuit) — normalde $2.50
+- [Zombie Age 3 Premium: Survival](https://play.google.com/store/apps/details?id=com.redantz.game.za3p) — normalde $1
 - [Core – Minimal Launcher](https://play.google.com/store/apps/details?id=com.cm.corelauncher) — normalde $4.50
 - [The Blue Eyed Kitty](https://play.google.com/store/apps/details?id=com.Gamerce.Mis) — normalde $9
 - [Drinking Game (“The Button”)](https://play.google.com/store/apps/details?id=com.awzumindustries.knappen) — normalde $1
@@ -90,9 +98,8 @@ Veri: [GamerPower](https://www.gamerpower.com)
 - [Rogue Gambit: Chess Roguelike](https://play.google.com/store/apps/details?id=com.roguegambit.app) — normalde $2.25
 - [Sunset Kings](https://play.google.com/store/apps/details?id=com.infinityIT.ssk) — normalde $2
 - [Last Hero: Zombie Shooter Pro](https://play.google.com/store/apps/details?id=com.gemjam.last.hero.pro.top.down.zombie.waves.shooter.games.roguelike.apocalypse.archero) — normalde $0.50
-- [Zombie Age 3 Premium: Survival](https://play.google.com/store/apps/details?id=com.redantz.game.za3p) — normalde $1
 
-Kaynak: [9to5Toys günlük Google Play fırsatları](https://9to5toys.com/2026/12/08/today-google-play-deals-grand-theft-auto-vice/), 2026-12-08. Süre dolmuş olabilir, almadan önce Play Store'da fiyatı kontrol et.
+Kaynak: [9to5Toys günlük Google Play fırsatları](https://9to5toys.com/2026/12/09/todays-highlight-google-play-deals-59/), 2026-12-09. Süre dolmuş olabilir, almadan önce Play Store'da fiyatı kontrol et.
 
 ## Legion Gaming Community — Game Key Drops
 
