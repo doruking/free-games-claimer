@@ -37,7 +37,6 @@
     "seen": [
       "https://feed.eikowagenknecht.com/lootscraper/10961",
       "https://feed.eikowagenknecht.com/lootscraper/10971",
-      "https://feed.eikowagenknecht.com/lootscraper/10976",
       "https://feed.eikowagenknecht.com/lootscraper/10997",
       "https://feed.eikowagenknecht.com/lootscraper/11034",
       "https://feed.eikowagenknecht.com/lootscraper/11035",
@@ -61,6 +60,9 @@
       "https://feed.eikowagenknecht.com/lootscraper/11091",
       "https://feed.eikowagenknecht.com/lootscraper/11092",
       "https://feed.eikowagenknecht.com/lootscraper/11093",
+      "https://feed.eikowagenknecht.com/lootscraper/11094",
+      "https://feed.eikowagenknecht.com/lootscraper/11095",
+      "https://feed.eikowagenknecht.com/lootscraper/10976",
       "https://feed.eikowagenknecht.com/lootscraper/11072",
       "https://feed.eikowagenknecht.com/lootscraper/11073",
       "https://feed.eikowagenknecht.com/lootscraper/11074",
@@ -110,6 +112,16 @@
   },
   "gamerpower": {
     "items": [
+      {
+        "id": "1482",
+        "title": "Will Glow the Wisp (itchio)",
+        "platforms": "PC, Itch.io, DRM-Free",
+        "type": "Oyun",
+        "key": false,
+        "worth": "$2.99",
+        "endsAt": "2027-01-05 23:59:59",
+        "url": "https://www.gamerpower.com/open/will-glow-the-wisp-itchio"
+      },
       {
         "id": "3880",
         "title": "Horn (Mobile)",
