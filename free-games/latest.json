@@ -20,14 +20,8 @@
     ]
   },
   "steam": {
-    "key": "204450",
-    "items": [
-      {
-        "id": "204450",
-        "title": "Call of Juarez: Gunslinger",
-        "url": "https://store.steampowered.com/app/204450/"
-      }
-    ]
+    "key": "",
+    "items": []
   },
   "gog": {
     "key": "",
@@ -825,9 +819,75 @@
     ]
   },
   "play": {
-    "post": "https://9to5toys.com/2026/12/10/todays-highlight-google-play-deals-60/",
-    "postDate": "2026-12-10",
+    "post": "https://9to5toys.com/2026/12/11/friday-highlight-google-play-deals/",
+    "postDate": "2026-12-11",
     "items": [
+      {
+        "id": "com.eggies.knobsters",
+        "title": "Knobsters",
+        "url": "https://play.google.com/store/apps/details?id=com.eggies.knobsters",
+        "reg": "$2.50"
+      },
+      {
+        "id": "com.eggies.crazycalculator",
+        "title": "Crazy Calculator Game",
+        "url": "https://play.google.com/store/apps/details?id=com.eggies.crazycalculator",
+        "reg": "$2.50"
+      },
+      {
+        "id": "com.eggies.blockblast",
+        "title": "Block Blast – A Retro Game",
+        "url": "https://play.google.com/store/apps/details?id=com.eggies.blockblast",
+        "reg": "$2.50"
+      },
+      {
+        "id": "com.redantz.game.za2p",
+        "title": "Zombie Age 2 Premium: Shooter",
+        "url": "https://play.google.com/store/apps/details?id=com.redantz.game.za2p",
+        "reg": "$0.50"
+      },
+      {
+        "id": "com.may.epic.turret.td",
+        "title": "Tower Defense: Epic Turret",
+        "url": "https://play.google.com/store/apps/details?id=com.may.epic.turret.td",
+        "reg": "$0.50"
+      },
+      {
+        "id": "com.games556.frontlinezero",
+        "title": "Frontline Zero: Modern War RTS",
+        "url": "https://play.google.com/store/apps/details?id=com.games556.frontlinezero",
+        "reg": "$5"
+      },
+      {
+        "id": "com.pengcheng.kp",
+        "title": "Ashfire Chronicle",
+        "url": "https://play.google.com/store/apps/details?id=com.pengcheng.kp",
+        "reg": "$4"
+      },
+      {
+        "id": "com.eggies.simonsaysrememberandrepeat",
+        "title": "Bulbs – A game of lights",
+        "url": "https://play.google.com/store/apps/details?id=com.eggies.simonsaysrememberandrepeat",
+        "reg": "$2.50"
+      },
+      {
+        "id": "com.eggies.taprush",
+        "title": "Tap Rush – Reflex Game",
+        "url": "https://play.google.com/store/apps/details?id=com.eggies.taprush",
+        "reg": "$2.50"
+      },
+      {
+        "id": "com.eggies.spacerush",
+        "title": "Space Rush",
+        "url": "https://play.google.com/store/apps/details?id=com.eggies.spacerush",
+        "reg": "$2.50"
+      },
+      {
+        "id": "com.xeno.launcher",
+        "title": "Xeno — The DIY Launcher",
+        "url": "https://play.google.com/store/apps/details?id=com.xeno.launcher",
+        "reg": "$1"
+      },
       {
         "id": "com.xd.rotaeno.googleplay",
         "title": "Rotaeno",
@@ -869,12 +929,6 @@
         "title": "Siren Pro: Police Siren Sounds",
         "url": "https://play.google.com/store/apps/details?id=com.sirenpro.kumanda",
         "reg": "$0.50"
-      },
-      {
-        "id": "com.xeno.launcher",
-        "title": "Xeno — The DIY Launcher",
-        "url": "https://play.google.com/store/apps/details?id=com.xeno.launcher",
-        "reg": "$1"
       },
       {
         "id": "chat.dialex.launcher",
@@ -992,6 +1046,17 @@
       }
     ],
     "seen": [
+      "com.eggies.knobsters",
+      "com.eggies.crazycalculator",
+      "com.eggies.blockblast",
+      "com.redantz.game.za2p",
+      "com.may.epic.turret.td",
+      "com.games556.frontlinezero",
+      "com.pengcheng.kp",
+      "com.eggies.simonsaysrememberandrepeat",
+      "com.eggies.taprush",
+      "com.eggies.spacerush",
+      "com.xeno.launcher",
       "com.xd.rotaeno.googleplay",
       "com.GCenter.Defense.Legend3",
       "com.Gcenter.Defenselegend4.HD.TowerDefense.TD",
@@ -999,7 +1064,6 @@
       "com.livezen.retroshooting.vip",
       "com.zitga.guardian.war.premium.action.rpg.adventure.games",
       "com.sirenpro.kumanda",
-      "com.xeno.launcher",
       "chat.dialex.launcher",
       "com.RandomDude.TheLastCircuit",
       "com.redantz.game.za3p",
@@ -1034,7 +1098,6 @@
       "com.thunderingsky.frontlinegrid",
       "com.gametribe.blastik",
       "com.brilbox.dungeonmerge",
-      "com.games556.frontlinezero",
       "com.starblaster.athree.epl.gp",
       "games.pollywog.barnardsstar",
       "com.pgstudio.survival.evo.pro",

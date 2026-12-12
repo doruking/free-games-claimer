@@ -1,6 +1,6 @@
 # Ücretsiz oyunlar ve içerikler
 
-Son kontrol: 11 Aralık 2026 20:32 (İstanbul saati)
+Son kontrol: 12 Aralık 2026 12:06 (İstanbul saati)
 
 ## Epic Games Store — şu an ücretsiz
 
@@ -12,7 +12,7 @@ Son kontrol: 11 Aralık 2026 20:32 (İstanbul saati)
 
 ## Steam — kalıcı ücretsiz (%100 indirim)
 
-- [Call of Juarez: Gunslinger](https://store.steampowered.com/app/204450/)
+- Şu an kalıcı ücretsiz oyun görünmüyor.
 
 ## GOG — bedava (giveaway ve %100 indirim)
 
@@ -71,6 +71,17 @@ Veri: [GamerPower](https://www.gamerpower.com)
 
 ## Play Store — ücretsiz uygulama ve oyunlar (%100 indirim)
 
+- [Knobsters](https://play.google.com/store/apps/details?id=com.eggies.knobsters) — normalde $2.50
+- [Crazy Calculator Game](https://play.google.com/store/apps/details?id=com.eggies.crazycalculator) — normalde $2.50
+- [Block Blast – A Retro Game](https://play.google.com/store/apps/details?id=com.eggies.blockblast) — normalde $2.50
+- [Zombie Age 2 Premium: Shooter](https://play.google.com/store/apps/details?id=com.redantz.game.za2p) — normalde $0.50
+- [Tower Defense: Epic Turret](https://play.google.com/store/apps/details?id=com.may.epic.turret.td) — normalde $0.50
+- [Frontline Zero: Modern War RTS](https://play.google.com/store/apps/details?id=com.games556.frontlinezero) — normalde $5
+- [Ashfire Chronicle](https://play.google.com/store/apps/details?id=com.pengcheng.kp) — normalde $4
+- [Bulbs – A game of lights](https://play.google.com/store/apps/details?id=com.eggies.simonsaysrememberandrepeat) — normalde $2.50
+- [Tap Rush – Reflex Game](https://play.google.com/store/apps/details?id=com.eggies.taprush) — normalde $2.50
+- [Space Rush](https://play.google.com/store/apps/details?id=com.eggies.spacerush) — normalde $2.50
+- [Xeno — The DIY Launcher](https://play.google.com/store/apps/details?id=com.xeno.launcher) — normalde $1
 - [Rotaeno](https://play.google.com/store/apps/details?id=com.xd.rotaeno.googleplay) — normalde $1.50
 - [Defense Legend 3: Future War](https://play.google.com/store/apps/details?id=com.GCenter.Defense.Legend3) — normalde $1
 - [Defense legend 4 HD: Sci-fi TD](https://play.google.com/store/apps/details?id=com.Gcenter.Defenselegend4.HD.TowerDefense.TD) — normalde $2
@@ -78,7 +89,6 @@ Veri: [GamerPower](https://www.gamerpower.com)
 - [Sky Wings VIP : Pixel Fighters](https://play.google.com/store/apps/details?id=com.livezen.retroshooting.vip) — normalde $1
 - [Guardian War: Ultimate Edition](https://play.google.com/store/apps/details?id=com.zitga.guardian.war.premium.action.rpg.adventure.games) — normalde $1
 - [Siren Pro: Police Siren Sounds](https://play.google.com/store/apps/details?id=com.sirenpro.kumanda) — normalde $0.50
-- [Xeno — The DIY Launcher](https://play.google.com/store/apps/details?id=com.xeno.launcher) — normalde $1
 - [Animated Launcher: Home Screen](https://play.google.com/store/apps/details?id=chat.dialex.launcher) — normalde $2
 - [Don’t Wake Him Up](https://play.google.com/store/apps/details?id=com.RandomDude.TheLastCircuit) — normalde $2.50
 - [Zombie Age 3 Premium: Survival](https://play.google.com/store/apps/details?id=com.redantz.game.za3p) — normalde $1
@@ -99,7 +109,7 @@ Veri: [GamerPower](https://www.gamerpower.com)
 - [Sunset Kings](https://play.google.com/store/apps/details?id=com.infinityIT.ssk) — normalde $2
 - [Last Hero: Zombie Shooter Pro](https://play.google.com/store/apps/details?id=com.gemjam.last.hero.pro.top.down.zombie.waves.shooter.games.roguelike.apocalypse.archero) — normalde $0.50
 
-Kaynak: [9to5Toys günlük Google Play fırsatları](https://9to5toys.com/2026/12/10/todays-highlight-google-play-deals-60/), 2026-12-10. Süre dolmuş olabilir, almadan önce Play Store'da fiyatı kontrol et.
+Kaynak: [9to5Toys günlük Google Play fırsatları](https://9to5toys.com/2026/12/11/friday-highlight-google-play-deals/), 2026-12-11. Süre dolmuş olabilir, almadan önce Play Store'da fiyatı kontrol et.
 
 ## Legion Gaming Community — Game Key Drops
 
