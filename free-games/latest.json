@@ -44,8 +44,6 @@
       "https://feed.eikowagenknecht.com/lootscraper/11080",
       "https://feed.eikowagenknecht.com/lootscraper/11081",
       "https://feed.eikowagenknecht.com/lootscraper/11082",
-      "https://feed.eikowagenknecht.com/lootscraper/11084",
-      "https://feed.eikowagenknecht.com/lootscraper/11085",
       "https://feed.eikowagenknecht.com/lootscraper/11088",
       "https://feed.eikowagenknecht.com/lootscraper/11089",
       "https://feed.eikowagenknecht.com/lootscraper/11091",
@@ -55,6 +53,12 @@
       "https://feed.eikowagenknecht.com/lootscraper/11096",
       "https://feed.eikowagenknecht.com/lootscraper/11097",
       "https://feed.eikowagenknecht.com/lootscraper/11098",
+      "https://feed.eikowagenknecht.com/lootscraper/11099",
+      "https://feed.eikowagenknecht.com/lootscraper/11100",
+      "https://feed.eikowagenknecht.com/lootscraper/11101",
+      "https://feed.eikowagenknecht.com/lootscraper/11102",
+      "https://feed.eikowagenknecht.com/lootscraper/11084",
+      "https://feed.eikowagenknecht.com/lootscraper/11085",
       "https://feed.eikowagenknecht.com/lootscraper/11087",
       "https://feed.eikowagenknecht.com/lootscraper/11094",
       "https://feed.eikowagenknecht.com/lootscraper/11086",
@@ -98,6 +102,30 @@
     ],
     "items": [
       {
+        "id": "https://feed.eikowagenknecht.com/lootscraper/11101",
+        "source": "Fab",
+        "title": "Frostscape",
+        "url": "https://www.fab.com/listings/d998e898-995e-4287-a765-7f60df233438",
+        "published": "2026-12-15T15:15:10.947Z",
+        "note": ""
+      },
+      {
+        "id": "https://feed.eikowagenknecht.com/lootscraper/11102",
+        "source": "Fab",
+        "title": "VLGS 2D Sidescroller Framework",
+        "url": "https://www.fab.com/listings/b8f645bf-b94b-4fcb-b83f-e9a1dd0b5bbe",
+        "published": "2026-12-15T15:15:10.947Z",
+        "note": ""
+      },
+      {
+        "id": "https://feed.eikowagenknecht.com/lootscraper/11100",
+        "source": "Fab",
+        "title": "Inspection System Pro by Moonville",
+        "url": "https://www.fab.com/listings/26d11592-c261-4c4f-be68-30f25f0d837d",
+        "published": "2026-12-15T15:15:10.946Z",
+        "note": ""
+      },
+      {
         "id": "https://feed.eikowagenknecht.com/lootscraper/11098",
         "source": "Epic Games",
         "title": "Horn (iOS)",
@@ -125,16 +153,6 @@
   },
   "gamerpower": {
     "items": [
-      {
-        "id": "3843",
-        "title": "Letter Quest: Grimm's Journey Remastered Steam",
-        "platforms": "PC, Steam",
-        "type": "Oyun",
-        "key": true,
-        "worth": "$6.99",
-        "endsAt": "2026-12-15 23:59:00",
-        "url": "https://www.gamerpower.com/open/letter-quest-grimm-s-journey-remastered-steam-key-giveaway"
-      },
       {
         "id": "1482",
         "title": "Will Glow the Wisp (itchio)",
@@ -838,9 +856,93 @@
     ]
   },
   "play": {
-    "post": "https://9to5toys.com/2026/12/14/todays-highlight-google-play-deals-61/",
-    "postDate": "2026-12-14",
+    "post": "https://9to5toys.com/2026/12/15/today-google-play-deals-frogboy-paper-mayhem/",
+    "postDate": "2026-12-15",
     "items": [
+      {
+        "id": "com.workuniverse.cursedarsenal",
+        "title": "CURSED ARSENAL",
+        "url": "https://play.google.com/store/apps/details?id=com.workuniverse.cursedarsenal",
+        "reg": "$3.75"
+      },
+      {
+        "id": "com.FerreroDev.BuriBoard",
+        "title": "BuriBoard: Skate Simulator",
+        "url": "https://play.google.com/store/apps/details?id=com.FerreroDev.BuriBoard",
+        "reg": "$2.50"
+      },
+      {
+        "id": "com.zigzagame.evertale",
+        "title": "Evertale",
+        "url": "https://play.google.com/store/apps/details?id=com.zigzagame.evertale",
+        "reg": "$1"
+      },
+      {
+        "id": "com.may.TowerDefense.TD.EpicTurret.Pro",
+        "title": "Tower Defense: Epic Turret Pro",
+        "url": "https://play.google.com/store/apps/details?id=com.may.TowerDefense.TD.EpicTurret.Pro",
+        "reg": "$0.50"
+      },
+      {
+        "id": "com.pixelstar.GrowSpaceshipVIP",
+        "title": "Grow Spaceship VIP",
+        "url": "https://play.google.com/store/apps/details?id=com.pixelstar.GrowSpaceshipVIP",
+        "reg": "$2"
+      },
+      {
+        "id": "com.mediacitygames.cmanor",
+        "title": "The Secret of Crimson Manor",
+        "url": "https://play.google.com/store/apps/details?id=com.mediacitygames.cmanor",
+        "reg": "$2"
+      },
+      {
+        "id": "br.com.Origins2.iahgod",
+        "title": "Origins 2 Offline",
+        "url": "https://play.google.com/store/apps/details?id=br.com.Origins2.iahgod",
+        "reg": "$2.25"
+      },
+      {
+        "id": "com.cadev.sieteymedia",
+        "title": "Seven And A Half: card game",
+        "url": "https://play.google.com/store/apps/details?id=com.cadev.sieteymedia",
+        "reg": "$0.75"
+      },
+      {
+        "id": "com.abhi.newmemo",
+        "title": "Memo – Sticky Notes Writer",
+        "url": "https://play.google.com/store/apps/details?id=com.abhi.newmemo",
+        "reg": "$2.50"
+      },
+      {
+        "id": "com.adrienmaciel.bramskeyboard",
+        "title": "Brams Keyboard",
+        "url": "https://play.google.com/store/apps/details?id=com.adrienmaciel.bramskeyboard",
+        "reg": "$4"
+      },
+      {
+        "id": "com.qas.pa.crack.game",
+        "title": "Crack The Alien Egg",
+        "url": "https://play.google.com/store/apps/details?id=com.qas.pa.crack.game",
+        "reg": "$3"
+      },
+      {
+        "id": "com.glm.ememories",
+        "title": "eMemories: Photo Journal Notes",
+        "url": "https://play.google.com/store/apps/details?id=com.glm.ememories",
+        "reg": "$1"
+      },
+      {
+        "id": "com.emrecan.inkflow",
+        "title": "Ink Flow: Physics Puzzle",
+        "url": "https://play.google.com/store/apps/details?id=com.emrecan.inkflow",
+        "reg": "$0.50"
+      },
+      {
+        "id": "com.panotogomo.cuticond",
+        "title": "Dropicon Cut – Icon Pack",
+        "url": "https://play.google.com/store/apps/details?id=com.panotogomo.cuticond",
+        "reg": "$1.50"
+      },
       {
         "id": "com.loomgames.pixelflow",
         "title": "Pixel Flow!",
@@ -897,6 +999,20 @@
       }
     ],
     "seen": [
+      "com.workuniverse.cursedarsenal",
+      "com.FerreroDev.BuriBoard",
+      "com.zigzagame.evertale",
+      "com.may.TowerDefense.TD.EpicTurret.Pro",
+      "com.pixelstar.GrowSpaceshipVIP",
+      "com.mediacitygames.cmanor",
+      "br.com.Origins2.iahgod",
+      "com.cadev.sieteymedia",
+      "com.abhi.newmemo",
+      "com.adrienmaciel.bramskeyboard",
+      "com.qas.pa.crack.game",
+      "com.glm.ememories",
+      "com.emrecan.inkflow",
+      "com.panotogomo.cuticond",
       "com.loomgames.pixelflow",
       "com.gametribe.blastik",
       "com.adisoft.duriano",
@@ -954,7 +1070,6 @@
       "com.smilesmaker.trucoargento",
       "com.novavet",
       "com.unknownprojectx.mysolar.r",
-      "com.workuniverse.cursedarsenal",
       "com.thunderingsky.frontlinegrid",
       "com.brilbox.dungeonmerge",
       "com.starblaster.athree.epl.gp",

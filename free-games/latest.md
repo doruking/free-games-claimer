@@ -1,6 +1,6 @@
 # Ücretsiz oyunlar ve içerikler
 
-Son kontrol: 15 Aralık 2026 03:16 (İstanbul saati)
+Son kontrol: 16 Aralık 2026 00:06 (İstanbul saati)
 
 ## Epic Games Store — şu an ücretsiz
 
@@ -20,6 +20,9 @@ Son kontrol: 15 Aralık 2026 03:16 (İstanbul saati)
 
 ## Diğer platformlar (Prime Gaming, Humble, Fab, Epic mobil) — son 7 gün
 
+- Fab: [Frostscape](https://www.fab.com/listings/d998e898-995e-4287-a765-7f60df233438)
+- Fab: [VLGS 2D Sidescroller Framework](https://www.fab.com/listings/b8f645bf-b94b-4fcb-b83f-e9a1dd0b5bbe)
+- Fab: [Inspection System Pro by Moonville](https://www.fab.com/listings/26d11592-c261-4c4f-be68-30f25f0d837d)
 - Epic Games: [Horn (iOS)](https://store.epicgames.com/en-US/p/horn-ios-30b5a4)
 - Epic Games: [Horn (Android)](https://store.epicgames.com/en-US/p/horn-android-5df7e3)
 - Amazon Prime: [Abriss: Build to Destroy](https://luna.amazon.com/claims/abriss-epic/dp/amzn1.pg.item.46877bfd-86dc-444d-bd4e-6004abf76a9c?g=s&ingress=amzn&ref_=SM_AbrissBuildtoDestroy_S01_FGWP_CRWN) — son: 2027-01-13 00:00
@@ -28,7 +31,6 @@ Kaynak: [LootScraper](https://github.com/eikowagenknecht/lootscraper)
 
 ## Diğer çekilişler (Steam anahtarları, Itch.io, IndieGala, Android/iOS...)
 
-- [Letter Quest: Grimm's Journey Remastered Steam](https://www.gamerpower.com/open/letter-quest-grimm-s-journey-remastered-steam-key-giveaway) — PC, Steam — anahtar/kod — değeri $6.99 — son: 2026-12-15 23:59:00
 - [Will Glow the Wisp (itchio)](https://www.gamerpower.com/open/will-glow-the-wisp-itchio) — PC, Itch.io, DRM-Free — değeri $2.99 — son: 2027-01-05 23:59:59
 - [Horn (Mobile)](https://www.gamerpower.com/open/horn-mobile-giveaway) — Android, iOS — son: 2026-12-17 23:59:00
 - [TTPK (Stove)](https://www.gamerpower.com/open/ttpk-stove-giveaway) — PC — değeri $2.99 — son: 2026-12-22 23:59:00
@@ -68,11 +70,26 @@ Kaynak: [LootScraper](https://github.com/eikowagenknecht/lootscraper)
 - [World of Tanks - Invite/Bonus Code](https://www.gamerpower.com/open/world-of-tanks-invite-bonus-code-giveaway) — PC — DLC
 - [The Elder Scrolls Online: Experience Scroll](https://www.gamerpower.com/open/the-elder-scrolls-online-experience-scroll-key-giveaway) — PC, Playstation 5, Xbox Series X|S, Playstation 4, Xbox One — DLC — anahtar/kod
 - [Homeworld 3 Emblem](https://www.gamerpower.com/open/homeworld-3-emblem-key-giveaway) — PC — DLC — anahtar/kod
+- [The Elder Scrolls Online: Pyromancer's Quandary Emote](https://www.gamerpower.com/open/the-elder-scrolls-online-pyromancer-s-quandary-emote-key-giveaway) — PC, Playstation 5, Xbox Series X|S, Playstation 4, Xbox One — DLC — anahtar/kod
 
 Veri: [GamerPower](https://www.gamerpower.com)
 
 ## Play Store — ücretsiz uygulama ve oyunlar (%100 indirim)
 
+- [CURSED ARSENAL](https://play.google.com/store/apps/details?id=com.workuniverse.cursedarsenal) — normalde $3.75
+- [BuriBoard: Skate Simulator](https://play.google.com/store/apps/details?id=com.FerreroDev.BuriBoard) — normalde $2.50
+- [Evertale](https://play.google.com/store/apps/details?id=com.zigzagame.evertale) — normalde $1
+- [Tower Defense: Epic Turret Pro](https://play.google.com/store/apps/details?id=com.may.TowerDefense.TD.EpicTurret.Pro) — normalde $0.50
+- [Grow Spaceship VIP](https://play.google.com/store/apps/details?id=com.pixelstar.GrowSpaceshipVIP) — normalde $2
+- [The Secret of Crimson Manor](https://play.google.com/store/apps/details?id=com.mediacitygames.cmanor) — normalde $2
+- [Origins 2 Offline](https://play.google.com/store/apps/details?id=br.com.Origins2.iahgod) — normalde $2.25
+- [Seven And A Half: card game](https://play.google.com/store/apps/details?id=com.cadev.sieteymedia) — normalde $0.75
+- [Memo – Sticky Notes Writer](https://play.google.com/store/apps/details?id=com.abhi.newmemo) — normalde $2.50
+- [Brams Keyboard](https://play.google.com/store/apps/details?id=com.adrienmaciel.bramskeyboard) — normalde $4
+- [Crack The Alien Egg](https://play.google.com/store/apps/details?id=com.qas.pa.crack.game) — normalde $3
+- [eMemories: Photo Journal Notes](https://play.google.com/store/apps/details?id=com.glm.ememories) — normalde $1
+- [Ink Flow: Physics Puzzle](https://play.google.com/store/apps/details?id=com.emrecan.inkflow) — normalde $0.50
+- [Dropicon Cut – Icon Pack](https://play.google.com/store/apps/details?id=com.panotogomo.cuticond) — normalde $1.50
 - [Pixel Flow!](https://play.google.com/store/apps/details?id=com.loomgames.pixelflow) — normalde $2
 - [Blastik](https://play.google.com/store/apps/details?id=com.gametribe.blastik) — normalde $1
 - [Duriano: Roguelike RPG](https://play.google.com/store/apps/details?id=com.adisoft.duriano) — normalde $3
@@ -83,7 +100,7 @@ Veri: [GamerPower](https://www.gamerpower.com)
 - [Tokyo Debunker: Urban Legends](https://play.google.com/store/apps/details?id=com.zigzagame.tokyodebunkerpremium) — normalde $1
 - [Slime Legends – Survivor](https://play.google.com/store/apps/details?id=com.fori.slimelegends) — normalde $0.50
 
-Kaynak: [9to5Toys günlük Google Play fırsatları](https://9to5toys.com/2026/12/14/todays-highlight-google-play-deals-61/), 2026-12-14. Süre dolmuş olabilir, almadan önce Play Store'da fiyatı kontrol et.
+Kaynak: [9to5Toys günlük Google Play fırsatları](https://9to5toys.com/2026/12/15/today-google-play-deals-frogboy-paper-mayhem/), 2026-12-15. Süre dolmuş olabilir, almadan önce Play Store'da fiyatı kontrol et.
 
 ## Legion Gaming Community — Game Key Drops
 
