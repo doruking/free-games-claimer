@@ -46,15 +46,17 @@
       "https://feed.eikowagenknecht.com/lootscraper/11082",
       "https://feed.eikowagenknecht.com/lootscraper/11084",
       "https://feed.eikowagenknecht.com/lootscraper/11085",
-      "https://feed.eikowagenknecht.com/lootscraper/11087",
       "https://feed.eikowagenknecht.com/lootscraper/11088",
       "https://feed.eikowagenknecht.com/lootscraper/11089",
       "https://feed.eikowagenknecht.com/lootscraper/11091",
       "https://feed.eikowagenknecht.com/lootscraper/11092",
       "https://feed.eikowagenknecht.com/lootscraper/11093",
-      "https://feed.eikowagenknecht.com/lootscraper/11094",
       "https://feed.eikowagenknecht.com/lootscraper/11095",
       "https://feed.eikowagenknecht.com/lootscraper/11096",
+      "https://feed.eikowagenknecht.com/lootscraper/11097",
+      "https://feed.eikowagenknecht.com/lootscraper/11098",
+      "https://feed.eikowagenknecht.com/lootscraper/11087",
+      "https://feed.eikowagenknecht.com/lootscraper/11094",
       "https://feed.eikowagenknecht.com/lootscraper/11086",
       "https://feed.eikowagenknecht.com/lootscraper/11090",
       "https://feed.eikowagenknecht.com/lootscraper/10976",
@@ -96,6 +98,22 @@
     ],
     "items": [
       {
+        "id": "https://feed.eikowagenknecht.com/lootscraper/11098",
+        "source": "Epic Games",
+        "title": "Horn (iOS)",
+        "url": "https://store.epicgames.com/en-US/p/horn-ios-30b5a4",
+        "published": "2026-12-14T16:05:46.430Z",
+        "note": ""
+      },
+      {
+        "id": "https://feed.eikowagenknecht.com/lootscraper/11097",
+        "source": "Epic Games",
+        "title": "Horn (Android)",
+        "url": "https://store.epicgames.com/en-US/p/horn-android-5df7e3",
+        "published": "2026-12-14T16:05:08.244Z",
+        "note": ""
+      },
+      {
         "id": "https://feed.eikowagenknecht.com/lootscraper/11093",
         "source": "Amazon Prime",
         "title": "Abriss: Build to Destroy",
@@ -107,6 +125,16 @@
   },
   "gamerpower": {
     "items": [
+      {
+        "id": "3843",
+        "title": "Letter Quest: Grimm's Journey Remastered Steam",
+        "platforms": "PC, Steam",
+        "type": "Oyun",
+        "key": true,
+        "worth": "$6.99",
+        "endsAt": "2026-12-15 23:59:00",
+        "url": "https://www.gamerpower.com/open/letter-quest-grimm-s-journey-remastered-steam-key-giveaway"
+      },
       {
         "id": "1482",
         "title": "Will Glow the Wisp (itchio)",
@@ -156,16 +184,6 @@
         "worth": null,
         "endsAt": "2026-12-31 23:59:00",
         "url": "https://www.gamerpower.com/open/world-of-warships-holiday-pack-giveaway"
-      },
-      {
-        "id": "3864",
-        "title": "The Sims 4: Free Maker Packs",
-        "platforms": "PC, Playstation 4, Xbox One",
-        "type": "DLC",
-        "key": false,
-        "worth": null,
-        "endsAt": "2026-12-14 23:59:00",
-        "url": "https://www.gamerpower.com/open/the-sims-4-free-maker-packs"
       },
       {
         "id": "3861",
@@ -820,233 +838,74 @@
     ]
   },
   "play": {
-    "post": "https://9to5toys.com/2026/12/11/friday-highlight-google-play-deals/",
-    "postDate": "2026-12-11",
+    "post": "https://9to5toys.com/2026/12/14/todays-highlight-google-play-deals-61/",
+    "postDate": "2026-12-14",
     "items": [
       {
-        "id": "com.eggies.knobsters",
-        "title": "Knobsters",
-        "url": "https://play.google.com/store/apps/details?id=com.eggies.knobsters",
-        "reg": "$2.50"
+        "id": "com.loomgames.pixelflow",
+        "title": "Pixel Flow!",
+        "url": "https://play.google.com/store/apps/details?id=com.loomgames.pixelflow",
+        "reg": "$2"
       },
       {
-        "id": "com.eggies.crazycalculator",
-        "title": "Crazy Calculator Game",
-        "url": "https://play.google.com/store/apps/details?id=com.eggies.crazycalculator",
-        "reg": "$2.50"
+        "id": "com.gametribe.blastik",
+        "title": "Blastik",
+        "url": "https://play.google.com/store/apps/details?id=com.gametribe.blastik",
+        "reg": "$1"
       },
       {
-        "id": "com.eggies.blockblast",
-        "title": "Block Blast – A Retro Game",
-        "url": "https://play.google.com/store/apps/details?id=com.eggies.blockblast",
-        "reg": "$2.50"
+        "id": "com.adisoft.duriano",
+        "title": "Duriano: Roguelike RPG",
+        "url": "https://play.google.com/store/apps/details?id=com.adisoft.duriano",
+        "reg": "$3"
       },
       {
-        "id": "com.redantz.game.za2p",
-        "title": "Zombie Age 2 Premium: Shooter",
-        "url": "https://play.google.com/store/apps/details?id=com.redantz.game.za2p",
-        "reg": "$0.50"
+        "id": "com.panotogomo.nbredcarpet",
+        "title": "Espana – Icon Pack",
+        "url": "https://play.google.com/store/apps/details?id=com.panotogomo.nbredcarpet",
+        "reg": "$1"
       },
       {
-        "id": "com.may.epic.turret.td",
-        "title": "Tower Defense: Epic Turret",
-        "url": "https://play.google.com/store/apps/details?id=com.may.epic.turret.td",
-        "reg": "$0.50"
+        "id": "com.panotogomo.darktosca",
+        "title": "Emerald – Icon Pack",
+        "url": "https://play.google.com/store/apps/details?id=com.panotogomo.darktosca",
+        "reg": "$1.50"
       },
       {
-        "id": "com.games556.frontlinezero",
-        "title": "Frontline Zero: Modern War RTS",
-        "url": "https://play.google.com/store/apps/details?id=com.games556.frontlinezero",
+        "id": "com.panotogomo.bdtosca",
+        "title": "Cyandiant – icon Pack",
+        "url": "https://play.google.com/store/apps/details?id=com.panotogomo.bdtosca",
+        "reg": "$1.50"
+      },
+      {
+        "id": "com.crintea.shootemup",
+        "title": "Fangfall: Vampires vs Aliens",
+        "url": "https://play.google.com/store/apps/details?id=com.crintea.shootemup",
         "reg": "$5"
       },
       {
-        "id": "com.pengcheng.kp",
-        "title": "Ashfire Chronicle",
-        "url": "https://play.google.com/store/apps/details?id=com.pengcheng.kp",
-        "reg": "$4"
-      },
-      {
-        "id": "com.eggies.simonsaysrememberandrepeat",
-        "title": "Bulbs – A game of lights",
-        "url": "https://play.google.com/store/apps/details?id=com.eggies.simonsaysrememberandrepeat",
-        "reg": "$2.50"
-      },
-      {
-        "id": "com.eggies.taprush",
-        "title": "Tap Rush – Reflex Game",
-        "url": "https://play.google.com/store/apps/details?id=com.eggies.taprush",
-        "reg": "$2.50"
-      },
-      {
-        "id": "com.eggies.spacerush",
-        "title": "Space Rush",
-        "url": "https://play.google.com/store/apps/details?id=com.eggies.spacerush",
-        "reg": "$2.50"
-      },
-      {
-        "id": "com.xeno.launcher",
-        "title": "Xeno — The DIY Launcher",
-        "url": "https://play.google.com/store/apps/details?id=com.xeno.launcher",
+        "id": "com.zigzagame.tokyodebunkerpremium",
+        "title": "Tokyo Debunker: Urban Legends",
+        "url": "https://play.google.com/store/apps/details?id=com.zigzagame.tokyodebunkerpremium",
         "reg": "$1"
       },
       {
-        "id": "com.xd.rotaeno.googleplay",
-        "title": "Rotaeno",
-        "url": "https://play.google.com/store/apps/details?id=com.xd.rotaeno.googleplay",
-        "reg": "$1.50"
-      },
-      {
-        "id": "com.GCenter.Defense.Legend3",
-        "title": "Defense Legend 3: Future War",
-        "url": "https://play.google.com/store/apps/details?id=com.GCenter.Defense.Legend3",
-        "reg": "$1"
-      },
-      {
-        "id": "com.Gcenter.Defenselegend4.HD.TowerDefense.TD",
-        "title": "Defense legend 4 HD: Sci-fi TD",
-        "url": "https://play.google.com/store/apps/details?id=com.Gcenter.Defenselegend4.HD.TowerDefense.TD",
-        "reg": "$2"
-      },
-      {
-        "id": "com.rainbowmeteo.weather.rainbow.ai",
-        "title": "Rainbow Weather: Storm Radar",
-        "url": "https://play.google.com/store/apps/details?id=com.rainbowmeteo.weather.rainbow.ai",
-        "reg": "$1.50"
-      },
-      {
-        "id": "com.livezen.retroshooting.vip",
-        "title": "Sky Wings VIP : Pixel Fighters",
-        "url": "https://play.google.com/store/apps/details?id=com.livezen.retroshooting.vip",
-        "reg": "$1"
-      },
-      {
-        "id": "com.zitga.guardian.war.premium.action.rpg.adventure.games",
-        "title": "Guardian War: Ultimate Edition",
-        "url": "https://play.google.com/store/apps/details?id=com.zitga.guardian.war.premium.action.rpg.adventure.games",
-        "reg": "$1"
-      },
-      {
-        "id": "com.sirenpro.kumanda",
-        "title": "Siren Pro: Police Siren Sounds",
-        "url": "https://play.google.com/store/apps/details?id=com.sirenpro.kumanda",
-        "reg": "$0.50"
-      },
-      {
-        "id": "chat.dialex.launcher",
-        "title": "Animated Launcher: Home Screen",
-        "url": "https://play.google.com/store/apps/details?id=chat.dialex.launcher",
-        "reg": "$2"
-      },
-      {
-        "id": "com.RandomDude.TheLastCircuit",
-        "title": "Don’t Wake Him Up",
-        "url": "https://play.google.com/store/apps/details?id=com.RandomDude.TheLastCircuit",
-        "reg": "$2.50"
-      },
-      {
-        "id": "com.redantz.game.za3p",
-        "title": "Zombie Age 3 Premium: Survival",
-        "url": "https://play.google.com/store/apps/details?id=com.redantz.game.za3p",
-        "reg": "$1"
-      },
-      {
-        "id": "com.cm.corelauncher",
-        "title": "Core – Minimal Launcher",
-        "url": "https://play.google.com/store/apps/details?id=com.cm.corelauncher",
-        "reg": "$4.50"
-      },
-      {
-        "id": "com.Gamerce.Mis",
-        "title": "The Blue Eyed Kitty",
-        "url": "https://play.google.com/store/apps/details?id=com.Gamerce.Mis",
-        "reg": "$9"
-      },
-      {
-        "id": "com.awzumindustries.knappen",
-        "title": "Drinking Game (“The Button”)",
-        "url": "https://play.google.com/store/apps/details?id=com.awzumindustries.knappen",
-        "reg": "$1"
-      },
-      {
-        "id": "com.psl.real.bus.driver.passenger.transport.game",
-        "title": "American Truck Simulator",
-        "url": "https://play.google.com/store/apps/details?id=com.psl.real.bus.driver.passenger.transport.game",
-        "reg": "$3"
-      },
-      {
-        "id": "com.pgstudio.survivalpro",
-        "title": "Live or Die: Survival Pro",
-        "url": "https://play.google.com/store/apps/details?id=com.pgstudio.survivalpro",
-        "reg": "$1"
-      },
-      {
-        "id": "com.magmon.cartooncraft",
-        "title": "Cartoon Craft",
-        "url": "https://play.google.com/store/apps/details?id=com.magmon.cartooncraft",
-        "reg": "$4.50"
-      },
-      {
-        "id": "com.jw.ryan.game.pro",
-        "title": "Ryan World – Challenge",
-        "url": "https://play.google.com/store/apps/details?id=com.jw.ryan.game.pro",
-        "reg": "$2.50"
-      },
-      {
-        "id": "mindware.minegamespro",
-        "title": "Minesweeper Pro",
-        "url": "https://play.google.com/store/apps/details?id=mindware.minegamespro",
-        "reg": "$1.50"
-      },
-      {
-        "id": "com.zitga.empire.warriors.td.tower.defense",
-        "title": "Empire Warrior: Tower Defense",
-        "url": "https://play.google.com/store/apps/details?id=com.zitga.empire.warriors.td.tower.defense",
-        "reg": "$1"
-      },
-      {
-        "id": "com.bigshotgames.legendaryItemVip",
-        "title": "Dungeon Corp. VIP (Idle RPG)",
-        "url": "https://play.google.com/store/apps/details?id=com.bigshotgames.legendaryItemVip",
-        "reg": "$1"
-      },
-      {
-        "id": "com.netflix.NGP.FootballManagerMobile",
-        "title": "Football Manager 27 Mobile",
-        "url": "https://play.google.com/store/apps/details?id=com.netflix.NGP.FootballManagerMobile",
-        "reg": "$3"
-      },
-      {
-        "id": "com.unknownprojectx.think.and.tap",
-        "title": "Think & Tap!",
-        "url": "https://play.google.com/store/apps/details?id=com.unknownprojectx.think.and.tap",
-        "reg": "$3"
-      },
-      {
-        "id": "com.unknownprojectx.console.tank",
-        "title": "Console Tank – 8Bit TV FC Game",
-        "url": "https://play.google.com/store/apps/details?id=com.unknownprojectx.console.tank",
-        "reg": "$6"
-      },
-      {
-        "id": "com.roguegambit.app",
-        "title": "Rogue Gambit: Chess Roguelike",
-        "url": "https://play.google.com/store/apps/details?id=com.roguegambit.app",
-        "reg": "$2.25"
-      },
-      {
-        "id": "com.infinityIT.ssk",
-        "title": "Sunset Kings",
-        "url": "https://play.google.com/store/apps/details?id=com.infinityIT.ssk",
-        "reg": "$2"
-      },
-      {
-        "id": "com.gemjam.last.hero.pro.top.down.zombie.waves.shooter.games.roguelike.apocalypse.archero",
-        "title": "Last Hero: Zombie Shooter Pro",
-        "url": "https://play.google.com/store/apps/details?id=com.gemjam.last.hero.pro.top.down.zombie.waves.shooter.games.roguelike.apocalypse.archero",
+        "id": "com.fori.slimelegends",
+        "title": "Slime Legends – Survivor",
+        "url": "https://play.google.com/store/apps/details?id=com.fori.slimelegends",
         "reg": "$0.50"
       }
     ],
     "seen": [
+      "com.loomgames.pixelflow",
+      "com.gametribe.blastik",
+      "com.adisoft.duriano",
+      "com.panotogomo.nbredcarpet",
+      "com.panotogomo.darktosca",
+      "com.panotogomo.bdtosca",
+      "com.crintea.shootemup",
+      "com.zigzagame.tokyodebunkerpremium",
+      "com.fori.slimelegends",
       "com.eggies.knobsters",
       "com.eggies.crazycalculator",
       "com.eggies.blockblast",
@@ -1097,7 +956,6 @@
       "com.unknownprojectx.mysolar.r",
       "com.workuniverse.cursedarsenal",
       "com.thunderingsky.frontlinegrid",
-      "com.gametribe.blastik",
       "com.brilbox.dungeonmerge",
       "com.starblaster.athree.epl.gp",
       "games.pollywog.barnardsstar",

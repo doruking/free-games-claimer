@@ -1,6 +1,6 @@
 # Ücretsiz oyunlar ve içerikler
 
-Son kontrol: 14 Aralık 2026 08:48 (İstanbul saati)
+Son kontrol: 15 Aralık 2026 03:16 (İstanbul saati)
 
 ## Epic Games Store — şu an ücretsiz
 
@@ -20,18 +20,20 @@ Son kontrol: 14 Aralık 2026 08:48 (İstanbul saati)
 
 ## Diğer platformlar (Prime Gaming, Humble, Fab, Epic mobil) — son 7 gün
 
+- Epic Games: [Horn (iOS)](https://store.epicgames.com/en-US/p/horn-ios-30b5a4)
+- Epic Games: [Horn (Android)](https://store.epicgames.com/en-US/p/horn-android-5df7e3)
 - Amazon Prime: [Abriss: Build to Destroy](https://luna.amazon.com/claims/abriss-epic/dp/amzn1.pg.item.46877bfd-86dc-444d-bd4e-6004abf76a9c?g=s&ingress=amzn&ref_=SM_AbrissBuildtoDestroy_S01_FGWP_CRWN) — son: 2027-01-13 00:00
 
 Kaynak: [LootScraper](https://github.com/eikowagenknecht/lootscraper)
 
 ## Diğer çekilişler (Steam anahtarları, Itch.io, IndieGala, Android/iOS...)
 
+- [Letter Quest: Grimm's Journey Remastered Steam](https://www.gamerpower.com/open/letter-quest-grimm-s-journey-remastered-steam-key-giveaway) — PC, Steam — anahtar/kod — değeri $6.99 — son: 2026-12-15 23:59:00
 - [Will Glow the Wisp (itchio)](https://www.gamerpower.com/open/will-glow-the-wisp-itchio) — PC, Itch.io, DRM-Free — değeri $2.99 — son: 2027-01-05 23:59:59
 - [Horn (Mobile)](https://www.gamerpower.com/open/horn-mobile-giveaway) — Android, iOS — son: 2026-12-17 23:59:00
 - [TTPK (Stove)](https://www.gamerpower.com/open/ttpk-stove-giveaway) — PC — değeri $2.99 — son: 2026-12-22 23:59:00
 - [World of Tanks Holiday Ops Bonus Code](https://www.gamerpower.com/open/world-of-tanks-holiday-ops-bonus-code-giveaway) — PC — DLC — son: 2027-01-11 23:59:00
 - [World of Warships: Holiday Pack](https://www.gamerpower.com/open/world-of-warships-holiday-pack-giveaway) — PC — DLC — son: 2026-12-31 23:59:00
-- [The Sims 4: Free Maker Packs](https://www.gamerpower.com/open/the-sims-4-free-maker-packs) — PC, Playstation 4, Xbox One — DLC — son: 2026-12-14 23:59:00
 - [Rulebound (itch.io)](https://www.gamerpower.com/open/rulebound-itch-io-giveaway) — PC, Itch.io — değeri $6.99 — son: 2026-12-31 23:59:00
 - [Mysterious House (IndieGala)](https://www.gamerpower.com/open/mysterious-house-pc-giveaway) — PC, DRM-Free — değeri $0.99
 - [Kettlebell: Inferno Hotel Afterimage Effect](https://www.gamerpower.com/open/kettlebell-inferno-hotel-afterimage-effect-key-giveaway) — PC — DLC — anahtar/kod
@@ -71,45 +73,17 @@ Veri: [GamerPower](https://www.gamerpower.com)
 
 ## Play Store — ücretsiz uygulama ve oyunlar (%100 indirim)
 
-- [Knobsters](https://play.google.com/store/apps/details?id=com.eggies.knobsters) — normalde $2.50
-- [Crazy Calculator Game](https://play.google.com/store/apps/details?id=com.eggies.crazycalculator) — normalde $2.50
-- [Block Blast – A Retro Game](https://play.google.com/store/apps/details?id=com.eggies.blockblast) — normalde $2.50
-- [Zombie Age 2 Premium: Shooter](https://play.google.com/store/apps/details?id=com.redantz.game.za2p) — normalde $0.50
-- [Tower Defense: Epic Turret](https://play.google.com/store/apps/details?id=com.may.epic.turret.td) — normalde $0.50
-- [Frontline Zero: Modern War RTS](https://play.google.com/store/apps/details?id=com.games556.frontlinezero) — normalde $5
-- [Ashfire Chronicle](https://play.google.com/store/apps/details?id=com.pengcheng.kp) — normalde $4
-- [Bulbs – A game of lights](https://play.google.com/store/apps/details?id=com.eggies.simonsaysrememberandrepeat) — normalde $2.50
-- [Tap Rush – Reflex Game](https://play.google.com/store/apps/details?id=com.eggies.taprush) — normalde $2.50
-- [Space Rush](https://play.google.com/store/apps/details?id=com.eggies.spacerush) — normalde $2.50
-- [Xeno — The DIY Launcher](https://play.google.com/store/apps/details?id=com.xeno.launcher) — normalde $1
-- [Rotaeno](https://play.google.com/store/apps/details?id=com.xd.rotaeno.googleplay) — normalde $1.50
-- [Defense Legend 3: Future War](https://play.google.com/store/apps/details?id=com.GCenter.Defense.Legend3) — normalde $1
-- [Defense legend 4 HD: Sci-fi TD](https://play.google.com/store/apps/details?id=com.Gcenter.Defenselegend4.HD.TowerDefense.TD) — normalde $2
-- [Rainbow Weather: Storm Radar](https://play.google.com/store/apps/details?id=com.rainbowmeteo.weather.rainbow.ai) — normalde $1.50
-- [Sky Wings VIP : Pixel Fighters](https://play.google.com/store/apps/details?id=com.livezen.retroshooting.vip) — normalde $1
-- [Guardian War: Ultimate Edition](https://play.google.com/store/apps/details?id=com.zitga.guardian.war.premium.action.rpg.adventure.games) — normalde $1
-- [Siren Pro: Police Siren Sounds](https://play.google.com/store/apps/details?id=com.sirenpro.kumanda) — normalde $0.50
-- [Animated Launcher: Home Screen](https://play.google.com/store/apps/details?id=chat.dialex.launcher) — normalde $2
-- [Don’t Wake Him Up](https://play.google.com/store/apps/details?id=com.RandomDude.TheLastCircuit) — normalde $2.50
-- [Zombie Age 3 Premium: Survival](https://play.google.com/store/apps/details?id=com.redantz.game.za3p) — normalde $1
-- [Core – Minimal Launcher](https://play.google.com/store/apps/details?id=com.cm.corelauncher) — normalde $4.50
-- [The Blue Eyed Kitty](https://play.google.com/store/apps/details?id=com.Gamerce.Mis) — normalde $9
-- [Drinking Game (“The Button”)](https://play.google.com/store/apps/details?id=com.awzumindustries.knappen) — normalde $1
-- [American Truck Simulator](https://play.google.com/store/apps/details?id=com.psl.real.bus.driver.passenger.transport.game) — normalde $3
-- [Live or Die: Survival Pro](https://play.google.com/store/apps/details?id=com.pgstudio.survivalpro) — normalde $1
-- [Cartoon Craft](https://play.google.com/store/apps/details?id=com.magmon.cartooncraft) — normalde $4.50
-- [Ryan World – Challenge](https://play.google.com/store/apps/details?id=com.jw.ryan.game.pro) — normalde $2.50
-- [Minesweeper Pro](https://play.google.com/store/apps/details?id=mindware.minegamespro) — normalde $1.50
-- [Empire Warrior: Tower Defense](https://play.google.com/store/apps/details?id=com.zitga.empire.warriors.td.tower.defense) — normalde $1
-- [Dungeon Corp. VIP (Idle RPG)](https://play.google.com/store/apps/details?id=com.bigshotgames.legendaryItemVip) — normalde $1
-- [Football Manager 27 Mobile](https://play.google.com/store/apps/details?id=com.netflix.NGP.FootballManagerMobile) — normalde $3
-- [Think & Tap!](https://play.google.com/store/apps/details?id=com.unknownprojectx.think.and.tap) — normalde $3
-- [Console Tank – 8Bit TV FC Game](https://play.google.com/store/apps/details?id=com.unknownprojectx.console.tank) — normalde $6
-- [Rogue Gambit: Chess Roguelike](https://play.google.com/store/apps/details?id=com.roguegambit.app) — normalde $2.25
-- [Sunset Kings](https://play.google.com/store/apps/details?id=com.infinityIT.ssk) — normalde $2
-- [Last Hero: Zombie Shooter Pro](https://play.google.com/store/apps/details?id=com.gemjam.last.hero.pro.top.down.zombie.waves.shooter.games.roguelike.apocalypse.archero) — normalde $0.50
+- [Pixel Flow!](https://play.google.com/store/apps/details?id=com.loomgames.pixelflow) — normalde $2
+- [Blastik](https://play.google.com/store/apps/details?id=com.gametribe.blastik) — normalde $1
+- [Duriano: Roguelike RPG](https://play.google.com/store/apps/details?id=com.adisoft.duriano) — normalde $3
+- [Espana – Icon Pack](https://play.google.com/store/apps/details?id=com.panotogomo.nbredcarpet) — normalde $1
+- [Emerald – Icon Pack](https://play.google.com/store/apps/details?id=com.panotogomo.darktosca) — normalde $1.50
+- [Cyandiant – icon Pack](https://play.google.com/store/apps/details?id=com.panotogomo.bdtosca) — normalde $1.50
+- [Fangfall: Vampires vs Aliens](https://play.google.com/store/apps/details?id=com.crintea.shootemup) — normalde $5
+- [Tokyo Debunker: Urban Legends](https://play.google.com/store/apps/details?id=com.zigzagame.tokyodebunkerpremium) — normalde $1
+- [Slime Legends – Survivor](https://play.google.com/store/apps/details?id=com.fori.slimelegends) — normalde $0.50
 
-Kaynak: [9to5Toys günlük Google Play fırsatları](https://9to5toys.com/2026/12/11/friday-highlight-google-play-deals/), 2026-12-11. Süre dolmuş olabilir, almadan önce Play Store'da fiyatı kontrol et.
+Kaynak: [9to5Toys günlük Google Play fırsatları](https://9to5toys.com/2026/12/14/todays-highlight-google-play-deals-61/), 2026-12-14. Süre dolmuş olabilir, almadan önce Play Store'da fiyatı kontrol et.
 
 ## Legion Gaming Community — Game Key Drops
 
