@@ -348,6 +348,27 @@ const post = async (url, body, headers = {}) => {
   if (!r.ok) throw new Error(`HTTP ${r.status}`);
 };
 
+// Çok sayıda yeni ürün varsa hepsini yazmak için mesajı parçalara böl (ntfy mesaj başına ~4 KB sınırı var).
+async function notifyAll({ title, lines, footer, links }) {
+  const chunks = [];
+  let cur = [];
+  let len = 0;
+  for (const line of lines) {
+    if (len + line.length > 2800 && cur.length) { chunks.push(cur); cur = []; len = 0; }
+    cur.push(line);
+    len += line.length + 1;
+  }
+  if (cur.length) chunks.push(cur);
+  for (let i = 0; i < chunks.length; i++) {
+    const last = i === chunks.length - 1;
+    await notify({
+      title: chunks.length > 1 ? `${title} (${i + 1}/${chunks.length})` : title,
+      plain: [...chunks[i], ...(last && footer ? ['', footer] : [])].join('\n'),
+      links: links.slice(i * 3, i * 3 + 3),
+    });
+  }
+}
+
 async function notify({ title, plain, links }) {
   if (process.env.NTFY_TOPIC) {
     await attempt('ntfy (telefon)', () => post(process.env.NTFY_SERVER || 'https://ntfy.sh', {
@@ -472,7 +493,7 @@ const lines = [
   '',
   ...(play
     ? (play.items.length
-      ? play.items.slice(0, 60).map((i) => `- [${i.title}](${i.url})${i.reg ? ` — normalde ${i.reg}` : ''}`)
+      ? play.items.map((i) => `- [${i.title}](${i.url})${i.reg ? ` — normalde ${i.reg}` : ''}`)
       : ['- Şu an listede ücretsiz uygulama görünmüyor.'])
     : [`- Veri alınamadı (${errors.find((e) => e.startsWith('Play:')) ?? 'bilinmeyen hata'}).`]),
   '',
@@ -576,16 +597,11 @@ if (gp) {
   } else {
     const fresh = gp.items.filter((i) => !previousGpIds.has(i.id));
     if (fresh.length) {
-      const shown = fresh.slice(0, 8);
-      await notify({
-        title: `Bedava: ${shown.map((i) => i.title).join(', ')}`.slice(0, 200),
-        plain: [
-          ...shown.map((i) => `• ${i.title}${i.type === 'DLC' ? ' [DLC]' : ''}\n  ${i.platforms}${i.endsAt ? ` — son: ${i.endsAt}` : ''}\n  ${i.url}`),
-          ...(fresh.length > shown.length ? [`... ve ${fresh.length - shown.length} tane daha (liste: free-games/latest.md)`] : []),
-          '',
-          `Veri: ${GP_URL}`,
-        ].join('\n'),
-        links: shown.map((i) => ({ label: i.title, url: i.url })),
+      await notifyAll({
+        title: `Bedava: ${fresh.length} yeni içerik`,
+        lines: fresh.map((i) => `• ${i.title}${i.type === 'DLC' ? ' [DLC]' : ''}\n  ${i.platforms}${i.endsAt ? ` — son: ${i.endsAt}` : ''}\n  ${i.url}`),
+        footer: `Veri: ${GP_URL}`,
+        links: fresh.map((i) => ({ label: i.title, url: i.url })),
       });
     } else {
       console.log('GamerPower: bildirim gerekmiyor.');
@@ -601,16 +617,11 @@ if (play) {
     const seenBefore = new Set(previousPlay.seen ?? []);
     const fresh = play.items.filter((i) => !seenBefore.has(i.id));
     if (fresh.length) {
-      const shown = fresh.slice(0, 8);
-      await notify({
-        title: `Play Store'da ücretsiz: ${shown.map((i) => i.title).join(', ')}`.slice(0, 200),
-        plain: [
-          ...shown.map((i) => `• ${i.title}${i.reg ? ` (normalde ${i.reg})` : ''}\n  ${i.url}`),
-          ...(fresh.length > shown.length ? [`... ve ${fresh.length - shown.length} tane daha (liste: free-games/latest.md)`] : []),
-          '',
-          'Süre dolmuş olabilir; almadan önce Play Store\'da fiyatın "Yükle" olduğuna bak. Kaynak: 9to5Toys',
-        ].join('\n'),
-        links: shown.map((i) => ({ label: i.title, url: i.url })),
+      await notifyAll({
+        title: `Play Store'da ücretsiz: ${fresh.length} yeni`,
+        lines: fresh.map((i) => `• ${i.title}${i.reg ? ` (normalde ${i.reg})` : ''}\n  ${i.url}`),
+        footer: 'Süre dolmuş olabilir; almadan önce Play Store\'da fiyatın "Yükle" olduğuna bak. Kaynak: 9to5Toys',
+        links: fresh.map((i) => ({ label: i.title, url: i.url })),
       });
     } else {
       console.log('Play Store: bildirim gerekmiyor.');
