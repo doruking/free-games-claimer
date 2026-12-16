@@ -1,6 +1,6 @@
 # Ücretsiz oyunlar ve içerikler
 
-Son kontrol: 16 Aralık 2026 00:06 (İstanbul saati)
+Son kontrol: 17 Aralık 2026 00:51 (İstanbul saati)
 
 ## Epic Games Store — şu an ücretsiz
 
@@ -41,6 +41,7 @@ Kaynak: [LootScraper](https://github.com/eikowagenknecht/lootscraper)
 - [Kettlebell: Inferno Hotel Afterimage Effect](https://www.gamerpower.com/open/kettlebell-inferno-hotel-afterimage-effect-key-giveaway) — PC — DLC — anahtar/kod
 - [Dead by Daylight 100k Bloodpoints](https://www.gamerpower.com/open/dead-by-daylight-100k-bloodpoints-key-giveaway) — PC — DLC — anahtar/kod — son: 2026-12-31 23:59:59
 - [My Darkest Witch (IndieGala)](https://www.gamerpower.com/open/my-darkest-witch-pc-giveaway) — PC, DRM-Free — değeri $4.99
+- [MOLOKAUST (itch.io)](https://www.gamerpower.com/open/molokaust-itch-io-giveaway) — PC, Itch.io, DRM-Free — değeri $10.00 — son: 2026-12-20 23:59:00
 - [ANCIENT EVIL (IndieGala)](https://www.gamerpower.com/open/ancient-evil-pc-giveaway) — PC, DRM-Free — değeri $4.99
 - [Last Room (IndieGala)](https://www.gamerpower.com/open/last-room-pc-giveaway) — PC, DRM-Free — değeri $29.99
 - [The Witcher 3: Wild Hunt Remastered - Scarlet Crest Armor](https://www.gamerpower.com/open/the-witcher-3-wild-hunt-remastered-scarlet-crest-armor-giveaway) — PC, Playstation 5, Xbox Series X|S, Nintendo Switch — DLC
@@ -70,12 +71,24 @@ Kaynak: [LootScraper](https://github.com/eikowagenknecht/lootscraper)
 - [World of Tanks - Invite/Bonus Code](https://www.gamerpower.com/open/world-of-tanks-invite-bonus-code-giveaway) — PC — DLC
 - [The Elder Scrolls Online: Experience Scroll](https://www.gamerpower.com/open/the-elder-scrolls-online-experience-scroll-key-giveaway) — PC, Playstation 5, Xbox Series X|S, Playstation 4, Xbox One — DLC — anahtar/kod
 - [Homeworld 3 Emblem](https://www.gamerpower.com/open/homeworld-3-emblem-key-giveaway) — PC — DLC — anahtar/kod
-- [The Elder Scrolls Online: Pyromancer's Quandary Emote](https://www.gamerpower.com/open/the-elder-scrolls-online-pyromancer-s-quandary-emote-key-giveaway) — PC, Playstation 5, Xbox Series X|S, Playstation 4, Xbox One — DLC — anahtar/kod
 
 Veri: [GamerPower](https://www.gamerpower.com)
 
 ## Play Store — ücretsiz uygulama ve oyunlar (%100 indirim)
 
+- [Rogue Gambit: Chess Roguelike](https://play.google.com/store/apps/details?id=com.roguegambit.app) — normalde $2.25
+- [QR & Barcode Scanner PRO](https://play.google.com/store/apps/details?id=com.gamma.scan2) — normalde $2.50
+- [Caterpillar’s Micro Adventure](https://play.google.com/store/apps/details?id=com.grantsgames.cma) — normalde $2.50
+- [Planetventure](https://play.google.com/store/apps/details?id=com.grantsgames.PlanetventureFull) — normalde $2.50
+- [Seabeard](https://play.google.com/store/apps/details?id=com.backflipstudios.seabeard) — normalde $2
+- [Over The Bridge PRO](https://play.google.com/store/apps/details?id=air.com.littlebigplay.games.premium.overthebridge) — normalde $0.50
+- [SciFi Survivor Premium](https://play.google.com/store/apps/details?id=com.Gcenter.SciFi.Survivor.io.Firenow.premium) — normalde $1
+- [King of Defense 2: TD Premium](https://play.google.com/store/apps/details?id=com.Gcenter.KingofDefense2.towerdefense.TD.premium) — normalde $3
+- [Tasks: To Do List & Reminders](https://play.google.com/store/apps/details?id=com.tasks.android) — normalde $5
+- [Solarbank Widget – SunGauge](https://play.google.com/store/apps/details?id=de.endlacer.solarwidget) — normalde $5.50
+- [Tabi Log: Travel Map Journal](https://play.google.com/store/apps/details?id=com.tabilog.app.tabi_log) — normalde $5
+- [Leonida Launcher: 80s Neon HUD](https://play.google.com/store/apps/details?id=dev.vmellos.leonidalauncher) — normalde $2.50
+- [Liquid Launcher: Glass Home](https://play.google.com/store/apps/details?id=com.cubicbits.launcher) — normalde $2
 - [CURSED ARSENAL](https://play.google.com/store/apps/details?id=com.workuniverse.cursedarsenal) — normalde $3.75
 - [BuriBoard: Skate Simulator](https://play.google.com/store/apps/details?id=com.FerreroDev.BuriBoard) — normalde $2.50
 - [Evertale](https://play.google.com/store/apps/details?id=com.zigzagame.evertale) — normalde $1
@@ -100,7 +113,7 @@ Veri: [GamerPower](https://www.gamerpower.com)
 - [Tokyo Debunker: Urban Legends](https://play.google.com/store/apps/details?id=com.zigzagame.tokyodebunkerpremium) — normalde $1
 - [Slime Legends – Survivor](https://play.google.com/store/apps/details?id=com.fori.slimelegends) — normalde $0.50
 
-Kaynak: [9to5Toys günlük Google Play fırsatları](https://9to5toys.com/2026/12/15/today-google-play-deals-frogboy-paper-mayhem/), 2026-12-15. Süre dolmuş olabilir, almadan önce Play Store'da fiyatı kontrol et.
+Kaynak: [9to5Toys günlük Google Play fırsatları](https://9to5toys.com/2026/12/16/todays-highlight-google-play-deals-62/), 2026-12-16. Süre dolmuş olabilir, almadan önce Play Store'da fiyatı kontrol et.
 
 ## Legion Gaming Community — Game Key Drops
 

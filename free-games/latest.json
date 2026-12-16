@@ -254,6 +254,16 @@
         "url": "https://www.gamerpower.com/open/my-darkest-witch-pc-giveaway"
       },
       {
+        "id": "3829",
+        "title": "MOLOKAUST (itch.io)",
+        "platforms": "PC, Itch.io, DRM-Free",
+        "type": "Oyun",
+        "key": false,
+        "worth": "$10.00",
+        "endsAt": "2026-12-20 23:59:00",
+        "url": "https://www.gamerpower.com/open/molokaust-itch-io-giveaway"
+      },
+      {
         "id": "3340",
         "title": "ANCIENT EVIL (IndieGala)",
         "platforms": "PC, DRM-Free",
@@ -856,9 +866,87 @@
     ]
   },
   "play": {
-    "post": "https://9to5toys.com/2026/12/15/today-google-play-deals-frogboy-paper-mayhem/",
-    "postDate": "2026-12-15",
+    "post": "https://9to5toys.com/2026/12/16/todays-highlight-google-play-deals-62/",
+    "postDate": "2026-12-16",
     "items": [
+      {
+        "id": "com.roguegambit.app",
+        "title": "Rogue Gambit: Chess Roguelike",
+        "url": "https://play.google.com/store/apps/details?id=com.roguegambit.app",
+        "reg": "$2.25"
+      },
+      {
+        "id": "com.gamma.scan2",
+        "title": "QR & Barcode Scanner PRO",
+        "url": "https://play.google.com/store/apps/details?id=com.gamma.scan2",
+        "reg": "$2.50"
+      },
+      {
+        "id": "com.grantsgames.cma",
+        "title": "Caterpillar’s Micro Adventure",
+        "url": "https://play.google.com/store/apps/details?id=com.grantsgames.cma",
+        "reg": "$2.50"
+      },
+      {
+        "id": "com.grantsgames.PlanetventureFull",
+        "title": "Planetventure",
+        "url": "https://play.google.com/store/apps/details?id=com.grantsgames.PlanetventureFull",
+        "reg": "$2.50"
+      },
+      {
+        "id": "com.backflipstudios.seabeard",
+        "title": "Seabeard",
+        "url": "https://play.google.com/store/apps/details?id=com.backflipstudios.seabeard",
+        "reg": "$2"
+      },
+      {
+        "id": "air.com.littlebigplay.games.premium.overthebridge",
+        "title": "Over The Bridge PRO",
+        "url": "https://play.google.com/store/apps/details?id=air.com.littlebigplay.games.premium.overthebridge",
+        "reg": "$0.50"
+      },
+      {
+        "id": "com.Gcenter.SciFi.Survivor.io.Firenow.premium",
+        "title": "SciFi Survivor Premium",
+        "url": "https://play.google.com/store/apps/details?id=com.Gcenter.SciFi.Survivor.io.Firenow.premium",
+        "reg": "$1"
+      },
+      {
+        "id": "com.Gcenter.KingofDefense2.towerdefense.TD.premium",
+        "title": "King of Defense 2: TD Premium",
+        "url": "https://play.google.com/store/apps/details?id=com.Gcenter.KingofDefense2.towerdefense.TD.premium",
+        "reg": "$3"
+      },
+      {
+        "id": "com.tasks.android",
+        "title": "Tasks: To Do List & Reminders",
+        "url": "https://play.google.com/store/apps/details?id=com.tasks.android",
+        "reg": "$5"
+      },
+      {
+        "id": "de.endlacer.solarwidget",
+        "title": "Solarbank Widget – SunGauge",
+        "url": "https://play.google.com/store/apps/details?id=de.endlacer.solarwidget",
+        "reg": "$5.50"
+      },
+      {
+        "id": "com.tabilog.app.tabi_log",
+        "title": "Tabi Log: Travel Map Journal",
+        "url": "https://play.google.com/store/apps/details?id=com.tabilog.app.tabi_log",
+        "reg": "$5"
+      },
+      {
+        "id": "dev.vmellos.leonidalauncher",
+        "title": "Leonida Launcher: 80s Neon HUD",
+        "url": "https://play.google.com/store/apps/details?id=dev.vmellos.leonidalauncher",
+        "reg": "$2.50"
+      },
+      {
+        "id": "com.cubicbits.launcher",
+        "title": "Liquid Launcher: Glass Home",
+        "url": "https://play.google.com/store/apps/details?id=com.cubicbits.launcher",
+        "reg": "$2"
+      },
       {
         "id": "com.workuniverse.cursedarsenal",
         "title": "CURSED ARSENAL",
@@ -999,6 +1087,19 @@
       }
     ],
     "seen": [
+      "com.roguegambit.app",
+      "com.gamma.scan2",
+      "com.grantsgames.cma",
+      "com.grantsgames.PlanetventureFull",
+      "com.backflipstudios.seabeard",
+      "air.com.littlebigplay.games.premium.overthebridge",
+      "com.Gcenter.SciFi.Survivor.io.Firenow.premium",
+      "com.Gcenter.KingofDefense2.towerdefense.TD.premium",
+      "com.tasks.android",
+      "de.endlacer.solarwidget",
+      "com.tabilog.app.tabi_log",
+      "dev.vmellos.leonidalauncher",
+      "com.cubicbits.launcher",
       "com.workuniverse.cursedarsenal",
       "com.FerreroDev.BuriBoard",
       "com.zigzagame.evertale",
@@ -1056,7 +1157,6 @@
       "com.netflix.NGP.FootballManagerMobile",
       "com.unknownprojectx.think.and.tap",
       "com.unknownprojectx.console.tank",
-      "com.roguegambit.app",
       "com.infinityIT.ssk",
       "com.gemjam.last.hero.pro.top.down.zombie.waves.shooter.games.roguelike.apocalypse.archero",
       "azun.lunarette.app",
