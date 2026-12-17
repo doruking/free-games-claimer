@@ -1,21 +1,21 @@
 {
   "epic": {
-    "key": "641526672f1141f68b0c0d2ae293e523@2026-12-17T16:00:00.000Z",
+    "key": "b5d4165634b946f2a40e5162a7b6288f@2026-12-18T16:00:00.000Z",
     "current": [
       {
-        "id": "641526672f1141f68b0c0d2ae293e523",
-        "title": "Skull and Bones Deluxe Edition",
-        "url": "https://store.epicgames.com/tr/p/skull-and-bones--deluxe-edition",
-        "endsAt": "2026-12-17T16:00:00.000Z"
+        "id": "b5d4165634b946f2a40e5162a7b6288f",
+        "title": "My Time at Sandrock",
+        "url": "https://store.epicgames.com/tr/p/my-time-at-sandrock",
+        "endsAt": "2026-12-18T16:00:00.000Z"
       }
     ],
     "upcoming": [
       {
-        "id": "b5d4165634b946f2a40e5162a7b6288f",
-        "title": "Mystery Game 2 - Holiday Sale 2026",
+        "id": "7b086ec5e2da42aa95a0197c4bea79e2",
+        "title": "Mystery Game 3 - Holiday Sale 2026",
         "url": "https://store.epicgames.com/tr/free-games",
-        "startsAt": "2026-12-17T16:00:00.000Z",
-        "endsAt": "2026-12-18T16:00:00.000Z"
+        "startsAt": "2026-12-18T16:00:00.000Z",
+        "endsAt": "2026-12-19T16:00:00.000Z"
       }
     ]
   },
@@ -41,18 +41,24 @@
       "https://feed.eikowagenknecht.com/lootscraper/11088",
       "https://feed.eikowagenknecht.com/lootscraper/11089",
       "https://feed.eikowagenknecht.com/lootscraper/11091",
-      "https://feed.eikowagenknecht.com/lootscraper/11092",
       "https://feed.eikowagenknecht.com/lootscraper/11093",
       "https://feed.eikowagenknecht.com/lootscraper/11095",
       "https://feed.eikowagenknecht.com/lootscraper/11096",
       "https://feed.eikowagenknecht.com/lootscraper/11097",
-      "https://feed.eikowagenknecht.com/lootscraper/11098",
       "https://feed.eikowagenknecht.com/lootscraper/11099",
       "https://feed.eikowagenknecht.com/lootscraper/11100",
       "https://feed.eikowagenknecht.com/lootscraper/11101",
       "https://feed.eikowagenknecht.com/lootscraper/11102",
       "https://feed.eikowagenknecht.com/lootscraper/11103",
       "https://feed.eikowagenknecht.com/lootscraper/11104",
+      "https://feed.eikowagenknecht.com/lootscraper/11105",
+      "https://feed.eikowagenknecht.com/lootscraper/11106",
+      "https://feed.eikowagenknecht.com/lootscraper/11107",
+      "https://feed.eikowagenknecht.com/lootscraper/11108",
+      "https://feed.eikowagenknecht.com/lootscraper/11109",
+      "https://feed.eikowagenknecht.com/lootscraper/11110",
+      "https://feed.eikowagenknecht.com/lootscraper/11092",
+      "https://feed.eikowagenknecht.com/lootscraper/11098",
       "https://feed.eikowagenknecht.com/lootscraper/10971",
       "https://feed.eikowagenknecht.com/lootscraper/10997",
       "https://feed.eikowagenknecht.com/lootscraper/11034",
@@ -105,6 +111,30 @@
     ],
     "items": [
       {
+        "id": "https://feed.eikowagenknecht.com/lootscraper/11108",
+        "source": "Amazon Prime",
+        "title": "The Coma 2B: Catacomb",
+        "url": "https://luna.amazon.com/claims/thecoma2b-epic/dp/amzn1.pg.item.08bfb8e1-91bb-468e-a10b-9604a8956d7b?g=s&ingress=amzn&ref_=SM_TheComa2BCatacomb_S01_FGWP_CRWN",
+        "published": "2026-12-17T19:00:35.802Z",
+        "note": "son: 2027-01-20 00:00"
+      },
+      {
+        "id": "https://feed.eikowagenknecht.com/lootscraper/11107",
+        "source": "Epic Games",
+        "title": "The Dark Meadow (Android)",
+        "url": "https://store.epicgames.com/en-US/p/the-dark-meadow-android-a2569a",
+        "published": "2026-12-17T16:35:07.243Z",
+        "note": ""
+      },
+      {
+        "id": "https://feed.eikowagenknecht.com/lootscraper/11106",
+        "source": "Epic Games",
+        "title": "The Dark Meadow (iOS)",
+        "url": "https://store.epicgames.com/en-US/p/the-dark-meadow-ios-ec424d",
+        "published": "2026-12-17T16:05:53.308Z",
+        "note": ""
+      },
+      {
         "id": "https://feed.eikowagenknecht.com/lootscraper/11101",
         "source": "Fab",
         "title": "Frostscape",
@@ -129,28 +159,12 @@
         "note": ""
       },
       {
-        "id": "https://feed.eikowagenknecht.com/lootscraper/11098",
-        "source": "Epic Games",
-        "title": "Horn (iOS)",
-        "url": "https://store.epicgames.com/en-US/p/horn-ios-30b5a4",
-        "published": "2026-12-14T16:05:46.430Z",
-        "note": ""
-      },
-      {
         "id": "https://feed.eikowagenknecht.com/lootscraper/11097",
         "source": "Epic Games",
         "title": "Horn (Android)",
         "url": "https://store.epicgames.com/en-US/p/horn-android-5df7e3",
         "published": "2026-12-14T16:05:08.244Z",
         "note": ""
-      },
-      {
-        "id": "https://feed.eikowagenknecht.com/lootscraper/11093",
-        "source": "Amazon Prime",
-        "title": "Abriss: Build to Destroy",
-        "url": "https://luna.amazon.com/claims/abriss-epic/dp/amzn1.pg.item.46877bfd-86dc-444d-bd4e-6004abf76a9c?g=s&ingress=amzn&ref_=SM_AbrissBuildtoDestroy_S01_FGWP_CRWN",
-        "published": "2026-12-10T19:00:39.692Z",
-        "note": "son: 2027-01-13 00:00"
       }
     ]
   },
@@ -165,16 +179,6 @@
         "worth": "$2.99",
         "endsAt": "2027-01-05 23:59:59",
         "url": "https://www.gamerpower.com/open/will-glow-the-wisp-itchio"
-      },
-      {
-        "id": "3880",
-        "title": "Horn (Mobile)",
-        "platforms": "Android, iOS",
-        "type": "Oyun",
-        "key": false,
-        "worth": null,
-        "endsAt": "2026-12-17 23:59:00",
-        "url": "https://www.gamerpower.com/open/horn-mobile-giveaway"
       },
       {
         "id": "3878",
@@ -869,9 +873,33 @@
     ]
   },
   "play": {
-    "post": "https://9to5toys.com/2026/12/16/todays-highlight-google-play-deals-62/",
-    "postDate": "2026-12-16",
+    "post": "https://9to5toys.com/2026/12/17/todays-google-play-deals-kingdom-rush-6/",
+    "postDate": "2026-12-17",
     "items": [
+      {
+        "id": "com.funchgame.battlegirls",
+        "title": "After School of the Dead",
+        "url": "https://play.google.com/store/apps/details?id=com.funchgame.battlegirls",
+        "reg": "$3"
+      },
+      {
+        "id": "com.sunbeesoft.sheeptycoon",
+        "title": "Sheep Ranch Tycoon",
+        "url": "https://play.google.com/store/apps/details?id=com.sunbeesoft.sheeptycoon",
+        "reg": "$2"
+      },
+      {
+        "id": "com.netflix.NGP.FootballManagerMobile",
+        "title": "Football Manager 27 Mobile",
+        "url": "https://play.google.com/store/apps/details?id=com.netflix.NGP.FootballManagerMobile",
+        "reg": "$3"
+      },
+      {
+        "id": "com.gameforcouple",
+        "title": "Couples Games: Truth or Dare",
+        "url": "https://play.google.com/store/apps/details?id=com.gameforcouple",
+        "reg": "$10"
+      },
       {
         "id": "com.roguegambit.app",
         "title": "Rogue Gambit: Chess Roguelike",
@@ -1090,6 +1118,10 @@
       }
     ],
     "seen": [
+      "com.funchgame.battlegirls",
+      "com.sunbeesoft.sheeptycoon",
+      "com.netflix.NGP.FootballManagerMobile",
+      "com.gameforcouple",
       "com.roguegambit.app",
       "com.gamma.scan2",
       "com.grantsgames.cma",
@@ -1157,7 +1189,6 @@
       "mindware.minegamespro",
       "com.zitga.empire.warriors.td.tower.defense",
       "com.bigshotgames.legendaryItemVip",
-      "com.netflix.NGP.FootballManagerMobile",
       "com.unknownprojectx.think.and.tap",
       "com.unknownprojectx.console.tank",
       "com.infinityIT.ssk",
@@ -1225,6 +1256,11 @@
         "title": "Mystery Key Drop",
         "url": "https://gaming.lenovo.com/game-key-drops/post/mystery---game-key-drop-m8KkxDPIqdlf6mV",
         "date": "2026-12-23"
+      },
+      {
+        "title": "Want to pre-link your accounts? Click here to prep!",
+        "url": "https://gaming.lenovo.com/key-drops-demo",
+        "date": null
       },
       {
         "title": "Evoland 2",

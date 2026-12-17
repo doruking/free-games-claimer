@@ -1,14 +1,14 @@
 # Ücretsiz oyunlar ve içerikler
 
-Son kontrol: 17 Aralık 2026 00:51 (İstanbul saati)
+Son kontrol: 17 Aralık 2026 22:33 (İstanbul saati)
 
 ## Epic Games Store — şu an ücretsiz
 
-- [Skull and Bones Deluxe Edition](https://store.epicgames.com/tr/p/skull-and-bones--deluxe-edition) — 17 Aralık 2026 19:00 tarihine kadar
+- [My Time at Sandrock](https://store.epicgames.com/tr/p/my-time-at-sandrock) — 18 Aralık 2026 19:00 tarihine kadar
 
 ## Epic Games Store — sıradaki
 
-- Mystery Game 2 - Holiday Sale 2026 — 17 Aralık 2026 19:00 tarihinde başlıyor
+- Mystery Game 3 - Holiday Sale 2026 — 18 Aralık 2026 19:00 tarihinde başlıyor
 
 ## Steam — kalıcı ücretsiz (%100 indirim)
 
@@ -20,19 +20,19 @@ Son kontrol: 17 Aralık 2026 00:51 (İstanbul saati)
 
 ## Diğer platformlar (Prime Gaming, Humble, Fab, Epic mobil) — son 7 gün
 
+- Amazon Prime: [The Coma 2B: Catacomb](https://luna.amazon.com/claims/thecoma2b-epic/dp/amzn1.pg.item.08bfb8e1-91bb-468e-a10b-9604a8956d7b?g=s&ingress=amzn&ref_=SM_TheComa2BCatacomb_S01_FGWP_CRWN) — son: 2027-01-20 00:00
+- Epic Games: [The Dark Meadow (Android)](https://store.epicgames.com/en-US/p/the-dark-meadow-android-a2569a)
+- Epic Games: [The Dark Meadow (iOS)](https://store.epicgames.com/en-US/p/the-dark-meadow-ios-ec424d)
 - Fab: [Frostscape](https://www.fab.com/listings/d998e898-995e-4287-a765-7f60df233438)
 - Fab: [VLGS 2D Sidescroller Framework](https://www.fab.com/listings/b8f645bf-b94b-4fcb-b83f-e9a1dd0b5bbe)
 - Fab: [Inspection System Pro by Moonville](https://www.fab.com/listings/26d11592-c261-4c4f-be68-30f25f0d837d)
-- Epic Games: [Horn (iOS)](https://store.epicgames.com/en-US/p/horn-ios-30b5a4)
 - Epic Games: [Horn (Android)](https://store.epicgames.com/en-US/p/horn-android-5df7e3)
-- Amazon Prime: [Abriss: Build to Destroy](https://luna.amazon.com/claims/abriss-epic/dp/amzn1.pg.item.46877bfd-86dc-444d-bd4e-6004abf76a9c?g=s&ingress=amzn&ref_=SM_AbrissBuildtoDestroy_S01_FGWP_CRWN) — son: 2027-01-13 00:00
 
 Kaynak: [LootScraper](https://github.com/eikowagenknecht/lootscraper)
 
 ## Diğer çekilişler (Steam anahtarları, Itch.io, IndieGala, Android/iOS...)
 
 - [Will Glow the Wisp (itchio)](https://www.gamerpower.com/open/will-glow-the-wisp-itchio) — PC, Itch.io, DRM-Free — değeri $2.99 — son: 2027-01-05 23:59:59
-- [Horn (Mobile)](https://www.gamerpower.com/open/horn-mobile-giveaway) — Android, iOS — son: 2026-12-17 23:59:00
 - [TTPK (Stove)](https://www.gamerpower.com/open/ttpk-stove-giveaway) — PC — değeri $2.99 — son: 2026-12-22 23:59:00
 - [World of Tanks Holiday Ops Bonus Code](https://www.gamerpower.com/open/world-of-tanks-holiday-ops-bonus-code-giveaway) — PC — DLC — son: 2027-01-11 23:59:00
 - [World of Warships: Holiday Pack](https://www.gamerpower.com/open/world-of-warships-holiday-pack-giveaway) — PC — DLC — son: 2026-12-31 23:59:00
@@ -71,11 +71,16 @@ Kaynak: [LootScraper](https://github.com/eikowagenknecht/lootscraper)
 - [World of Tanks - Invite/Bonus Code](https://www.gamerpower.com/open/world-of-tanks-invite-bonus-code-giveaway) — PC — DLC
 - [The Elder Scrolls Online: Experience Scroll](https://www.gamerpower.com/open/the-elder-scrolls-online-experience-scroll-key-giveaway) — PC, Playstation 5, Xbox Series X|S, Playstation 4, Xbox One — DLC — anahtar/kod
 - [Homeworld 3 Emblem](https://www.gamerpower.com/open/homeworld-3-emblem-key-giveaway) — PC — DLC — anahtar/kod
+- [The Elder Scrolls Online: Pyromancer's Quandary Emote](https://www.gamerpower.com/open/the-elder-scrolls-online-pyromancer-s-quandary-emote-key-giveaway) — PC, Playstation 5, Xbox Series X|S, Playstation 4, Xbox One — DLC — anahtar/kod
 
 Veri: [GamerPower](https://www.gamerpower.com)
 
 ## Play Store — ücretsiz uygulama ve oyunlar (%100 indirim)
 
+- [After School of the Dead](https://play.google.com/store/apps/details?id=com.funchgame.battlegirls) — normalde $3
+- [Sheep Ranch Tycoon](https://play.google.com/store/apps/details?id=com.sunbeesoft.sheeptycoon) — normalde $2
+- [Football Manager 27 Mobile](https://play.google.com/store/apps/details?id=com.netflix.NGP.FootballManagerMobile) — normalde $3
+- [Couples Games: Truth or Dare](https://play.google.com/store/apps/details?id=com.gameforcouple) — normalde $10
 - [Rogue Gambit: Chess Roguelike](https://play.google.com/store/apps/details?id=com.roguegambit.app) — normalde $2.25
 - [QR & Barcode Scanner PRO](https://play.google.com/store/apps/details?id=com.gamma.scan2) — normalde $2.50
 - [Caterpillar’s Micro Adventure](https://play.google.com/store/apps/details?id=com.grantsgames.cma) — normalde $2.50
@@ -113,11 +118,13 @@ Veri: [GamerPower](https://www.gamerpower.com)
 - [Tokyo Debunker: Urban Legends](https://play.google.com/store/apps/details?id=com.zigzagame.tokyodebunkerpremium) — normalde $1
 - [Slime Legends – Survivor](https://play.google.com/store/apps/details?id=com.fori.slimelegends) — normalde $0.50
 
-Kaynak: [9to5Toys günlük Google Play fırsatları](https://9to5toys.com/2026/12/16/todays-highlight-google-play-deals-62/), 2026-12-16. Süre dolmuş olabilir, almadan önce Play Store'da fiyatı kontrol et.
+Kaynak: [9to5Toys günlük Google Play fırsatları](https://9to5toys.com/2026/12/17/todays-google-play-deals-kingdom-rush-6/), 2026-12-17. Süre dolmuş olabilir, almadan önce Play Store'da fiyatı kontrol et.
 
 ## Legion Gaming Community — Game Key Drops
 
-- Veri alınamadı (Legion: Legion sayfası hata verdi: HTTP 403).
+- [Mystery Key Drop](https://gaming.lenovo.com/game-key-drops/post/mystery---game-key-drop-m8KkxDPIqdlf6mV) — 2026-12-23
+- [Want to pre-link your accounts? Click here to prep!](https://gaming.lenovo.com/key-drops-demo) — tarih okunamadı
+- [Evoland 2](https://gaming.lenovo.com/evoland-2-key-drops) — 2026-12-30
 
 ## Fab
 
