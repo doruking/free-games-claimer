@@ -1,18 +1,18 @@
 # Ücretsiz oyunlar ve içerikler
 
-Son kontrol: 18 Aralık 2026 17:37 (İstanbul saati)
+Son kontrol: 18 Aralık 2026 22:27 (İstanbul saati)
 
 ## Epic Games Store — şu an ücretsiz
 
-- [My Time at Sandrock](https://store.epicgames.com/tr/p/my-time-at-sandrock) — 18 Aralık 2026 19:00 tarihine kadar
+- [PlateUp!](https://store.epicgames.com/tr/p/plateup-a99631) — 19 Aralık 2026 19:00 tarihine kadar
 
 ## Epic Games Store — sıradaki
 
-- Mystery Game 3 - Holiday Sale 2026 — 18 Aralık 2026 19:00 tarihinde başlıyor
+- Mystery Game 4 - Holiday Sale 2026 — 19 Aralık 2026 19:00 tarihinde başlıyor
 
 ## Steam — kalıcı ücretsiz (%100 indirim)
 
-- Şu an kalıcı ücretsiz oyun görünmüyor.
+- [Vampire Party](https://store.steampowered.com/app/5711280/)
 
 ## GOG — bedava (giveaway ve %100 indirim)
 
@@ -26,7 +26,6 @@ Son kontrol: 18 Aralık 2026 17:37 (İstanbul saati)
 - Fab: [Frostscape](https://www.fab.com/listings/d998e898-995e-4287-a765-7f60df233438)
 - Fab: [VLGS 2D Sidescroller Framework](https://www.fab.com/listings/b8f645bf-b94b-4fcb-b83f-e9a1dd0b5bbe)
 - Fab: [Inspection System Pro by Moonville](https://www.fab.com/listings/26d11592-c261-4c4f-be68-30f25f0d837d)
-- Epic Games: [Horn (Android)](https://store.epicgames.com/en-US/p/horn-android-5df7e3)
 
 Kaynak: [LootScraper](https://github.com/eikowagenknecht/lootscraper)
 
@@ -77,6 +76,16 @@ Veri: [GamerPower](https://www.gamerpower.com)
 
 ## Play Store — ücretsiz uygulama ve oyunlar (%100 indirim)
 
+- [Dreadfold: Paper Ship Idle RPG](https://play.google.com/store/apps/details?id=com.highland.dreadfold) — normalde $2
+- [Pocket Adventurer](https://play.google.com/store/apps/details?id=com.pocketadventurer.app) — normalde $3
+- [Little Talker: Talk Together](https://play.google.com/store/apps/details?id=com.yvisbeek.little.talk) — normalde $3.75
+- [Chess Universe: Play Online](https://play.google.com/store/apps/details?id=com.kingsofgames.chessuniverse) — normalde $3
+- [ChessIQ](https://play.google.com/store/apps/details?id=com.rich4.chess) — normalde $3.50
+- [Idle Goblin Valley Premium](https://play.google.com/store/apps/details?id=com.unimob.goblin.idlelife.premium) — normalde $1
+- [Undead Slayer: Offline Premium](https://play.google.com/store/apps/details?id=com.undeadslayer.afour.epl.gp) — normalde $1
+- [Bubbles Charging animation](https://play.google.com/store/apps/details?id=com.light.bubbleepro) — normalde $1
+- [Ramka – Icon pack](https://play.google.com/store/apps/details?id=com.panotogomo.iconpack.ramka) — normalde $1.50
+- [Vision Player Pro: VR Player](https://play.google.com/store/apps/details?id=app.visionplayer) — normalde $10
 - [After School of the Dead](https://play.google.com/store/apps/details?id=com.funchgame.battlegirls) — normalde $3
 - [Sheep Ranch Tycoon](https://play.google.com/store/apps/details?id=com.sunbeesoft.sheeptycoon) — normalde $2
 - [Football Manager 27 Mobile](https://play.google.com/store/apps/details?id=com.netflix.NGP.FootballManagerMobile) — normalde $3
@@ -118,7 +127,7 @@ Veri: [GamerPower](https://www.gamerpower.com)
 - [Tokyo Debunker: Urban Legends](https://play.google.com/store/apps/details?id=com.zigzagame.tokyodebunkerpremium) — normalde $1
 - [Slime Legends – Survivor](https://play.google.com/store/apps/details?id=com.fori.slimelegends) — normalde $0.50
 
-Kaynak: [9to5Toys günlük Google Play fırsatları](https://9to5toys.com/2026/12/17/todays-google-play-deals-kingdom-rush-6/), 2026-12-17. Süre dolmuş olabilir, almadan önce Play Store'da fiyatı kontrol et.
+Kaynak: [9to5Toys günlük Google Play fırsatları](https://9to5toys.com/2026/12/18/todays-highlight-google-play-deals-63/), 2026-12-18. Süre dolmuş olabilir, almadan önce Play Store'da fiyatı kontrol et.
 
 ## Legion Gaming Community — Game Key Drops
 

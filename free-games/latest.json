@@ -1,27 +1,33 @@
 {
   "epic": {
-    "key": "b5d4165634b946f2a40e5162a7b6288f@2026-12-18T16:00:00.000Z",
+    "key": "7b086ec5e2da42aa95a0197c4bea79e2@2026-12-19T16:00:00.000Z",
     "current": [
       {
-        "id": "b5d4165634b946f2a40e5162a7b6288f",
-        "title": "My Time at Sandrock",
-        "url": "https://store.epicgames.com/tr/p/my-time-at-sandrock",
-        "endsAt": "2026-12-18T16:00:00.000Z"
+        "id": "7b086ec5e2da42aa95a0197c4bea79e2",
+        "title": "PlateUp!",
+        "url": "https://store.epicgames.com/tr/p/plateup-a99631",
+        "endsAt": "2026-12-19T16:00:00.000Z"
       }
     ],
     "upcoming": [
       {
-        "id": "7b086ec5e2da42aa95a0197c4bea79e2",
-        "title": "Mystery Game 3 - Holiday Sale 2026",
+        "id": "72467132b3e742c79481a79eaf6c9acc",
+        "title": "Mystery Game 4 - Holiday Sale 2026",
         "url": "https://store.epicgames.com/tr/free-games",
-        "startsAt": "2026-12-18T16:00:00.000Z",
-        "endsAt": "2026-12-19T16:00:00.000Z"
+        "startsAt": "2026-12-19T16:00:00.000Z",
+        "endsAt": "2026-12-20T16:00:00.000Z"
       }
     ]
   },
   "steam": {
-    "key": "",
-    "items": []
+    "key": "5711280",
+    "items": [
+      {
+        "id": "5711280",
+        "title": "Vampire Party",
+        "url": "https://store.steampowered.com/app/5711280/"
+      }
+    ]
   },
   "gog": {
     "key": "giveaway:circle_empires",
@@ -49,14 +55,12 @@
       "https://feed.eikowagenknecht.com/lootscraper/11093",
       "https://feed.eikowagenknecht.com/lootscraper/11095",
       "https://feed.eikowagenknecht.com/lootscraper/11096",
-      "https://feed.eikowagenknecht.com/lootscraper/11097",
       "https://feed.eikowagenknecht.com/lootscraper/11099",
       "https://feed.eikowagenknecht.com/lootscraper/11100",
       "https://feed.eikowagenknecht.com/lootscraper/11101",
       "https://feed.eikowagenknecht.com/lootscraper/11102",
       "https://feed.eikowagenknecht.com/lootscraper/11103",
       "https://feed.eikowagenknecht.com/lootscraper/11104",
-      "https://feed.eikowagenknecht.com/lootscraper/11105",
       "https://feed.eikowagenknecht.com/lootscraper/11106",
       "https://feed.eikowagenknecht.com/lootscraper/11107",
       "https://feed.eikowagenknecht.com/lootscraper/11108",
@@ -66,6 +70,11 @@
       "https://feed.eikowagenknecht.com/lootscraper/11112",
       "https://feed.eikowagenknecht.com/lootscraper/11113",
       "https://feed.eikowagenknecht.com/lootscraper/11114",
+      "https://feed.eikowagenknecht.com/lootscraper/11115",
+      "https://feed.eikowagenknecht.com/lootscraper/11116",
+      "https://feed.eikowagenknecht.com/lootscraper/11117",
+      "https://feed.eikowagenknecht.com/lootscraper/11097",
+      "https://feed.eikowagenknecht.com/lootscraper/11105",
       "https://feed.eikowagenknecht.com/lootscraper/10976",
       "https://feed.eikowagenknecht.com/lootscraper/11089",
       "https://feed.eikowagenknecht.com/lootscraper/11092",
@@ -166,14 +175,6 @@
         "title": "Inspection System Pro by Moonville",
         "url": "https://www.fab.com/listings/26d11592-c261-4c4f-be68-30f25f0d837d",
         "published": "2026-12-15T15:15:10.946Z",
-        "note": ""
-      },
-      {
-        "id": "https://feed.eikowagenknecht.com/lootscraper/11097",
-        "source": "Epic Games",
-        "title": "Horn (Android)",
-        "url": "https://store.epicgames.com/en-US/p/horn-android-5df7e3",
-        "published": "2026-12-14T16:05:08.244Z",
         "note": ""
       }
     ]
@@ -893,9 +894,69 @@
     ]
   },
   "play": {
-    "post": "https://9to5toys.com/2026/12/17/todays-google-play-deals-kingdom-rush-6/",
-    "postDate": "2026-12-17",
+    "post": "https://9to5toys.com/2026/12/18/todays-highlight-google-play-deals-63/",
+    "postDate": "2026-12-18",
     "items": [
+      {
+        "id": "com.highland.dreadfold",
+        "title": "Dreadfold: Paper Ship Idle RPG",
+        "url": "https://play.google.com/store/apps/details?id=com.highland.dreadfold",
+        "reg": "$2"
+      },
+      {
+        "id": "com.pocketadventurer.app",
+        "title": "Pocket Adventurer",
+        "url": "https://play.google.com/store/apps/details?id=com.pocketadventurer.app",
+        "reg": "$3"
+      },
+      {
+        "id": "com.yvisbeek.little.talk",
+        "title": "Little Talker: Talk Together",
+        "url": "https://play.google.com/store/apps/details?id=com.yvisbeek.little.talk",
+        "reg": "$3.75"
+      },
+      {
+        "id": "com.kingsofgames.chessuniverse",
+        "title": "Chess Universe: Play Online",
+        "url": "https://play.google.com/store/apps/details?id=com.kingsofgames.chessuniverse",
+        "reg": "$3"
+      },
+      {
+        "id": "com.rich4.chess",
+        "title": "ChessIQ",
+        "url": "https://play.google.com/store/apps/details?id=com.rich4.chess",
+        "reg": "$3.50"
+      },
+      {
+        "id": "com.unimob.goblin.idlelife.premium",
+        "title": "Idle Goblin Valley Premium",
+        "url": "https://play.google.com/store/apps/details?id=com.unimob.goblin.idlelife.premium",
+        "reg": "$1"
+      },
+      {
+        "id": "com.undeadslayer.afour.epl.gp",
+        "title": "Undead Slayer: Offline Premium",
+        "url": "https://play.google.com/store/apps/details?id=com.undeadslayer.afour.epl.gp",
+        "reg": "$1"
+      },
+      {
+        "id": "com.light.bubbleepro",
+        "title": "Bubbles Charging animation",
+        "url": "https://play.google.com/store/apps/details?id=com.light.bubbleepro",
+        "reg": "$1"
+      },
+      {
+        "id": "com.panotogomo.iconpack.ramka",
+        "title": "Ramka – Icon pack",
+        "url": "https://play.google.com/store/apps/details?id=com.panotogomo.iconpack.ramka",
+        "reg": "$1.50"
+      },
+      {
+        "id": "app.visionplayer",
+        "title": "Vision Player Pro: VR Player",
+        "url": "https://play.google.com/store/apps/details?id=app.visionplayer",
+        "reg": "$10"
+      },
       {
         "id": "com.funchgame.battlegirls",
         "title": "After School of the Dead",
@@ -1138,6 +1199,16 @@
       }
     ],
     "seen": [
+      "com.highland.dreadfold",
+      "com.pocketadventurer.app",
+      "com.yvisbeek.little.talk",
+      "com.kingsofgames.chessuniverse",
+      "com.rich4.chess",
+      "com.unimob.goblin.idlelife.premium",
+      "com.undeadslayer.afour.epl.gp",
+      "com.light.bubbleepro",
+      "com.panotogomo.iconpack.ramka",
+      "app.visionplayer",
       "com.funchgame.battlegirls",
       "com.sunbeesoft.sheeptycoon",
       "com.netflix.NGP.FootballManagerMobile",
