@@ -1,6 +1,6 @@
 # Ücretsiz oyunlar ve içerikler
 
-Son kontrol: 18 Aralık 2026 10:40 (İstanbul saati)
+Son kontrol: 18 Aralık 2026 17:37 (İstanbul saati)
 
 ## Epic Games Store — şu an ücretsiz
 
@@ -16,7 +16,7 @@ Son kontrol: 18 Aralık 2026 10:40 (İstanbul saati)
 
 ## GOG — bedava (giveaway ve %100 indirim)
 
-- Şu an bedava oyun görünmüyor.
+- [Circle Empires (giveaway)](https://www.gog.com/en/game/circle_empires)
 
 ## Diğer platformlar (Prime Gaming, Humble, Fab, Epic mobil) — son 7 gün
 
@@ -32,6 +32,7 @@ Kaynak: [LootScraper](https://github.com/eikowagenknecht/lootscraper)
 
 ## Diğer çekilişler (Steam anahtarları, Itch.io, IndieGala, Android/iOS...)
 
+- [Breathedge (Steam)](https://www.gamerpower.com/open/breathedge-steam-key-giveaway) — PC, Steam — anahtar/kod — değeri $24.99 — son: 2026-12-19 23:59:00
 - [Will Glow the Wisp (itchio)](https://www.gamerpower.com/open/will-glow-the-wisp-itchio) — PC, Itch.io, DRM-Free — değeri $2.99 — son: 2027-01-05 23:59:59
 - [TTPK (Stove)](https://www.gamerpower.com/open/ttpk-stove-giveaway) — PC — değeri $2.99 — son: 2026-12-22 23:59:00
 - [World of Tanks Holiday Ops Bonus Code](https://www.gamerpower.com/open/world-of-tanks-holiday-ops-bonus-code-giveaway) — PC — DLC — son: 2027-01-11 23:59:00
@@ -71,7 +72,6 @@ Kaynak: [LootScraper](https://github.com/eikowagenknecht/lootscraper)
 - [World of Tanks - Invite/Bonus Code](https://www.gamerpower.com/open/world-of-tanks-invite-bonus-code-giveaway) — PC — DLC
 - [The Elder Scrolls Online: Experience Scroll](https://www.gamerpower.com/open/the-elder-scrolls-online-experience-scroll-key-giveaway) — PC, Playstation 5, Xbox Series X|S, Playstation 4, Xbox One — DLC — anahtar/kod
 - [Homeworld 3 Emblem](https://www.gamerpower.com/open/homeworld-3-emblem-key-giveaway) — PC — DLC — anahtar/kod
-- [The Elder Scrolls Online: Pyromancer's Quandary Emote](https://www.gamerpower.com/open/the-elder-scrolls-online-pyromancer-s-quandary-emote-key-giveaway) — PC, Playstation 5, Xbox Series X|S, Playstation 4, Xbox One — DLC — anahtar/kod
 
 Veri: [GamerPower](https://www.gamerpower.com)
 

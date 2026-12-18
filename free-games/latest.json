@@ -24,22 +24,27 @@
     "items": []
   },
   "gog": {
-    "key": "",
-    "items": []
+    "key": "giveaway:circle_empires",
+    "items": [
+      {
+        "id": "giveaway:circle_empires",
+        "title": "Circle Empires (giveaway)",
+        "url": "https://www.gog.com/en/game/circle_empires"
+      }
+    ]
   },
   "lootscraper": {
     "seen": [
       "https://feed.eikowagenknecht.com/lootscraper/10961",
-      "https://feed.eikowagenknecht.com/lootscraper/10976",
       "https://feed.eikowagenknecht.com/lootscraper/11041",
       "https://feed.eikowagenknecht.com/lootscraper/11050",
       "https://feed.eikowagenknecht.com/lootscraper/11051",
       "https://feed.eikowagenknecht.com/lootscraper/11060",
+      "https://feed.eikowagenknecht.com/lootscraper/11067",
       "https://feed.eikowagenknecht.com/lootscraper/11080",
       "https://feed.eikowagenknecht.com/lootscraper/11081",
       "https://feed.eikowagenknecht.com/lootscraper/11082",
       "https://feed.eikowagenknecht.com/lootscraper/11088",
-      "https://feed.eikowagenknecht.com/lootscraper/11089",
       "https://feed.eikowagenknecht.com/lootscraper/11091",
       "https://feed.eikowagenknecht.com/lootscraper/11093",
       "https://feed.eikowagenknecht.com/lootscraper/11095",
@@ -57,6 +62,12 @@
       "https://feed.eikowagenknecht.com/lootscraper/11108",
       "https://feed.eikowagenknecht.com/lootscraper/11109",
       "https://feed.eikowagenknecht.com/lootscraper/11110",
+      "https://feed.eikowagenknecht.com/lootscraper/11111",
+      "https://feed.eikowagenknecht.com/lootscraper/11112",
+      "https://feed.eikowagenknecht.com/lootscraper/11113",
+      "https://feed.eikowagenknecht.com/lootscraper/11114",
+      "https://feed.eikowagenknecht.com/lootscraper/10976",
+      "https://feed.eikowagenknecht.com/lootscraper/11089",
       "https://feed.eikowagenknecht.com/lootscraper/11092",
       "https://feed.eikowagenknecht.com/lootscraper/11098",
       "https://feed.eikowagenknecht.com/lootscraper/10971",
@@ -106,8 +117,7 @@
       "https://feed.eikowagenknecht.com/lootscraper/11042",
       "https://feed.eikowagenknecht.com/lootscraper/11043",
       "https://feed.eikowagenknecht.com/lootscraper/11044",
-      "https://feed.eikowagenknecht.com/lootscraper/10943",
-      "https://feed.eikowagenknecht.com/lootscraper/11067"
+      "https://feed.eikowagenknecht.com/lootscraper/10943"
     ],
     "items": [
       {
@@ -170,6 +180,16 @@
   },
   "gamerpower": {
     "items": [
+      {
+        "id": "2994",
+        "title": "Breathedge (Steam)",
+        "platforms": "PC, Steam",
+        "type": "Oyun",
+        "key": true,
+        "worth": "$24.99",
+        "endsAt": "2026-12-19 23:59:00",
+        "url": "https://www.gamerpower.com/open/breathedge-steam-key-giveaway"
+      },
       {
         "id": "1482",
         "title": "Will Glow the Wisp (itchio)",
