@@ -1,21 +1,21 @@
 {
   "epic": {
-    "key": "7b086ec5e2da42aa95a0197c4bea79e2@2026-12-19T16:00:00.000Z",
+    "key": "72467132b3e742c79481a79eaf6c9acc@2026-12-20T16:00:00.000Z",
     "current": [
       {
-        "id": "7b086ec5e2da42aa95a0197c4bea79e2",
-        "title": "PlateUp!",
-        "url": "https://store.epicgames.com/tr/p/plateup-a99631",
-        "endsAt": "2026-12-19T16:00:00.000Z"
+        "id": "72467132b3e742c79481a79eaf6c9acc",
+        "title": "1000xRESIST",
+        "url": "https://store.epicgames.com/tr/p/1000xresist-fd0537",
+        "endsAt": "2026-12-20T16:00:00.000Z"
       }
     ],
     "upcoming": [
       {
-        "id": "72467132b3e742c79481a79eaf6c9acc",
-        "title": "Mystery Game 4 - Holiday Sale 2026",
+        "id": "81a75596086e4f83892d91474be74590",
+        "title": "Mystery Game 5 - Holiday Sale 2026",
         "url": "https://store.epicgames.com/tr/free-games",
-        "startsAt": "2026-12-19T16:00:00.000Z",
-        "endsAt": "2026-12-20T16:00:00.000Z"
+        "startsAt": "2026-12-20T16:00:00.000Z",
+        "endsAt": "2026-12-21T16:00:00.000Z"
       }
     ]
   },
@@ -68,11 +68,12 @@
       "https://feed.eikowagenknecht.com/lootscraper/11112",
       "https://feed.eikowagenknecht.com/lootscraper/11113",
       "https://feed.eikowagenknecht.com/lootscraper/11114",
-      "https://feed.eikowagenknecht.com/lootscraper/11115",
       "https://feed.eikowagenknecht.com/lootscraper/11116",
       "https://feed.eikowagenknecht.com/lootscraper/11117",
       "https://feed.eikowagenknecht.com/lootscraper/11118",
       "https://feed.eikowagenknecht.com/lootscraper/11119",
+      "https://feed.eikowagenknecht.com/lootscraper/11120",
+      "https://feed.eikowagenknecht.com/lootscraper/11115",
       "https://feed.eikowagenknecht.com/lootscraper/11088",
       "https://feed.eikowagenknecht.com/lootscraper/11111",
       "https://feed.eikowagenknecht.com/lootscraper/11097",
@@ -184,14 +185,14 @@
   "gamerpower": {
     "items": [
       {
-        "id": "2994",
-        "title": "Breathedge (Steam)",
-        "platforms": "PC, Steam",
+        "id": "3898",
+        "title": "Town of illustive (STOVE)",
+        "platforms": "PC",
         "type": "Oyun",
-        "key": true,
-        "worth": "$24.99",
-        "endsAt": "2026-12-19 23:59:00",
-        "url": "https://www.gamerpower.com/open/breathedge-steam-key-giveaway"
+        "key": false,
+        "worth": "$9.99",
+        "endsAt": "2026-12-20 23:59:00",
+        "url": "https://www.gamerpower.com/open/town-of-illustive-stove-giveaway"
       },
       {
         "id": "1482",

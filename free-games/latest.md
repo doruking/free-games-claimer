@@ -1,14 +1,14 @@
 # Ücretsiz oyunlar ve içerikler
 
-Son kontrol: 18 Aralık 2026 22:27 (İstanbul saati)
+Son kontrol: 19 Aralık 2026 20:47 (İstanbul saati)
 
 ## Epic Games Store — şu an ücretsiz
 
-- [PlateUp!](https://store.epicgames.com/tr/p/plateup-a99631) — 19 Aralık 2026 19:00 tarihine kadar
+- [1000xRESIST](https://store.epicgames.com/tr/p/1000xresist-fd0537) — 20 Aralık 2026 19:00 tarihine kadar
 
 ## Epic Games Store — sıradaki
 
-- Mystery Game 4 - Holiday Sale 2026 — 19 Aralık 2026 19:00 tarihinde başlıyor
+- Mystery Game 5 - Holiday Sale 2026 — 20 Aralık 2026 19:00 tarihinde başlıyor
 
 ## Steam — kalıcı ücretsiz (%100 indirim)
 
@@ -31,7 +31,7 @@ Kaynak: [LootScraper](https://github.com/eikowagenknecht/lootscraper)
 
 ## Diğer çekilişler (Steam anahtarları, Itch.io, IndieGala, Android/iOS...)
 
-- [Breathedge (Steam)](https://www.gamerpower.com/open/breathedge-steam-key-giveaway) — PC, Steam — anahtar/kod — değeri $24.99 — son: 2026-12-19 23:59:00
+- [Town of illustive (STOVE)](https://www.gamerpower.com/open/town-of-illustive-stove-giveaway) — PC — değeri $9.99 — son: 2026-12-20 23:59:00
 - [Will Glow the Wisp (itchio)](https://www.gamerpower.com/open/will-glow-the-wisp-itchio) — PC, Itch.io, DRM-Free — değeri $2.99 — son: 2027-01-05 23:59:59
 - [TTPK (Stove)](https://www.gamerpower.com/open/ttpk-stove-giveaway) — PC — değeri $2.99 — son: 2026-12-22 23:59:00
 - [World of Tanks Holiday Ops Bonus Code](https://www.gamerpower.com/open/world-of-tanks-holiday-ops-bonus-code-giveaway) — PC — DLC — son: 2027-01-11 23:59:00
