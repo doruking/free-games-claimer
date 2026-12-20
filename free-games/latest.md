@@ -1,6 +1,6 @@
 # Ücretsiz oyunlar ve içerikler
 
-Son kontrol: 19 Aralık 2026 20:47 (İstanbul saati)
+Son kontrol: 20 Aralık 2026 10:30 (İstanbul saati)
 
 ## Epic Games Store — şu an ücretsiz
 
@@ -31,7 +31,7 @@ Kaynak: [LootScraper](https://github.com/eikowagenknecht/lootscraper)
 
 ## Diğer çekilişler (Steam anahtarları, Itch.io, IndieGala, Android/iOS...)
 
-- [Town of illustive (STOVE)](https://www.gamerpower.com/open/town-of-illustive-stove-giveaway) — PC — değeri $9.99 — son: 2026-12-20 23:59:00
+- [Bebok Invasion (Xbox)](https://www.gamerpower.com/open/bebok-invasion-xbox-giveaway) — PC, Xbox Series X|S, Xbox One — değeri $4.49
 - [Will Glow the Wisp (itchio)](https://www.gamerpower.com/open/will-glow-the-wisp-itchio) — PC, Itch.io, DRM-Free — değeri $2.99 — son: 2027-01-05 23:59:59
 - [TTPK (Stove)](https://www.gamerpower.com/open/ttpk-stove-giveaway) — PC — değeri $2.99 — son: 2026-12-22 23:59:00
 - [World of Tanks Holiday Ops Bonus Code](https://www.gamerpower.com/open/world-of-tanks-holiday-ops-bonus-code-giveaway) — PC — DLC — son: 2027-01-11 23:59:00

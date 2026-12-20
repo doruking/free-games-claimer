@@ -185,14 +185,14 @@
   "gamerpower": {
     "items": [
       {
-        "id": "3898",
-        "title": "Town of illustive (STOVE)",
-        "platforms": "PC",
+        "id": "3900",
+        "title": "Bebok Invasion (Xbox)",
+        "platforms": "PC, Xbox Series X|S, Xbox One",
         "type": "Oyun",
         "key": false,
-        "worth": "$9.99",
-        "endsAt": "2026-12-20 23:59:00",
-        "url": "https://www.gamerpower.com/open/town-of-illustive-stove-giveaway"
+        "worth": "$4.49",
+        "endsAt": null,
+        "url": "https://www.gamerpower.com/open/bebok-invasion-xbox-giveaway"
       },
       {
         "id": "1482",
