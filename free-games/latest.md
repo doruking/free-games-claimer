@@ -1,18 +1,18 @@
 # Ücretsiz oyunlar ve içerikler
 
-Son kontrol: 20 Aralık 2026 10:30 (İstanbul saati)
+Son kontrol: 20 Aralık 2026 21:41 (İstanbul saati)
 
 ## Epic Games Store — şu an ücretsiz
 
-- [1000xRESIST](https://store.epicgames.com/tr/p/1000xresist-fd0537) — 20 Aralık 2026 19:00 tarihine kadar
+- [Graveyard Keeper](https://store.epicgames.com/tr/p/graveyard-keeper-fa5116) — 21 Aralık 2026 19:00 tarihine kadar
 
 ## Epic Games Store — sıradaki
 
-- Mystery Game 5 - Holiday Sale 2026 — 20 Aralık 2026 19:00 tarihinde başlıyor
+- Mystery Game 6 - Holiday Sale 2026 — 21 Aralık 2026 19:00 tarihinde başlıyor
 
 ## Steam — kalıcı ücretsiz (%100 indirim)
 
-- [Vampire Party](https://store.steampowered.com/app/5711280/)
+- Şu an kalıcı ücretsiz oyun görünmüyor.
 
 ## GOG — bedava (giveaway ve %100 indirim)
 
@@ -41,7 +41,6 @@ Kaynak: [LootScraper](https://github.com/eikowagenknecht/lootscraper)
 - [Kettlebell: Inferno Hotel Afterimage Effect](https://www.gamerpower.com/open/kettlebell-inferno-hotel-afterimage-effect-key-giveaway) — PC — DLC — anahtar/kod
 - [Dead by Daylight 100k Bloodpoints](https://www.gamerpower.com/open/dead-by-daylight-100k-bloodpoints-key-giveaway) — PC — DLC — anahtar/kod — son: 2026-12-31 23:59:59
 - [My Darkest Witch (IndieGala)](https://www.gamerpower.com/open/my-darkest-witch-pc-giveaway) — PC, DRM-Free — değeri $4.99
-- [MOLOKAUST (itch.io)](https://www.gamerpower.com/open/molokaust-itch-io-giveaway) — PC, Itch.io, DRM-Free — değeri $10.00 — son: 2026-12-20 23:59:00
 - [ANCIENT EVIL (IndieGala)](https://www.gamerpower.com/open/ancient-evil-pc-giveaway) — PC, DRM-Free — değeri $4.99
 - [Last Room (IndieGala)](https://www.gamerpower.com/open/last-room-pc-giveaway) — PC, DRM-Free — değeri $29.99
 - [The Witcher 3: Wild Hunt Remastered - Scarlet Crest Armor](https://www.gamerpower.com/open/the-witcher-3-wild-hunt-remastered-scarlet-crest-armor-giveaway) — PC, Playstation 5, Xbox Series X|S, Nintendo Switch — DLC
@@ -71,6 +70,7 @@ Kaynak: [LootScraper](https://github.com/eikowagenknecht/lootscraper)
 - [World of Tanks - Invite/Bonus Code](https://www.gamerpower.com/open/world-of-tanks-invite-bonus-code-giveaway) — PC — DLC
 - [The Elder Scrolls Online: Experience Scroll](https://www.gamerpower.com/open/the-elder-scrolls-online-experience-scroll-key-giveaway) — PC, Playstation 5, Xbox Series X|S, Playstation 4, Xbox One — DLC — anahtar/kod
 - [Homeworld 3 Emblem](https://www.gamerpower.com/open/homeworld-3-emblem-key-giveaway) — PC — DLC — anahtar/kod
+- [The Elder Scrolls Online: Pyromancer's Quandary Emote](https://www.gamerpower.com/open/the-elder-scrolls-online-pyromancer-s-quandary-emote-key-giveaway) — PC, Playstation 5, Xbox Series X|S, Playstation 4, Xbox One — DLC — anahtar/kod
 
 Veri: [GamerPower](https://www.gamerpower.com)
 
