@@ -1,14 +1,14 @@
 # Ücretsiz oyunlar ve içerikler
 
-Son kontrol: 21 Aralık 2026 11:19 (İstanbul saati)
+Son kontrol: 21 Aralık 2026 21:04 (İstanbul saati)
 
 ## Epic Games Store — şu an ücretsiz
 
-- [Graveyard Keeper](https://store.epicgames.com/tr/p/graveyard-keeper-fa5116) — 21 Aralık 2026 19:00 tarihine kadar
+- [Demonic Mahjong](https://store.epicgames.com/tr/p/demonic-mahjong-b2778d) — 22 Aralık 2026 19:00 tarihine kadar
 
 ## Epic Games Store — sıradaki
 
-- Mystery Game 6 - Holiday Sale 2026 — 21 Aralık 2026 19:00 tarihinde başlıyor
+- Mystery Game 7 - Holiday Sale 2026 — 22 Aralık 2026 19:00 tarihinde başlıyor
 
 ## Steam — kalıcı ücretsiz (%100 indirim)
 
@@ -16,7 +16,7 @@ Son kontrol: 21 Aralık 2026 11:19 (İstanbul saati)
 
 ## GOG — bedava (giveaway ve %100 indirim)
 
-- [Circle Empires (giveaway)](https://www.gog.com/en/game/circle_empires)
+- Şu an bedava oyun görünmüyor.
 
 ## Diğer platformlar (Prime Gaming, Humble, Fab, Epic mobil) — son 7 gün
 

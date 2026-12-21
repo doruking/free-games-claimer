@@ -1,21 +1,21 @@
 {
   "epic": {
-    "key": "81a75596086e4f83892d91474be74590@2026-12-21T16:00:00.000Z",
+    "key": "74af9838712c44f7a8c3fd70a42b8acb@2026-12-22T16:00:00.000Z",
     "current": [
       {
-        "id": "81a75596086e4f83892d91474be74590",
-        "title": "Graveyard Keeper",
-        "url": "https://store.epicgames.com/tr/p/graveyard-keeper-fa5116",
-        "endsAt": "2026-12-21T16:00:00.000Z"
+        "id": "74af9838712c44f7a8c3fd70a42b8acb",
+        "title": "Demonic Mahjong",
+        "url": "https://store.epicgames.com/tr/p/demonic-mahjong-b2778d",
+        "endsAt": "2026-12-22T16:00:00.000Z"
       }
     ],
     "upcoming": [
       {
-        "id": "74af9838712c44f7a8c3fd70a42b8acb",
-        "title": "Mystery Game 6 - Holiday Sale 2026",
+        "id": "b2472cbf4aba450cb3b11381e23636a8",
+        "title": "Mystery Game 7 - Holiday Sale 2026",
         "url": "https://store.epicgames.com/tr/free-games",
-        "startsAt": "2026-12-21T16:00:00.000Z",
-        "endsAt": "2026-12-22T16:00:00.000Z"
+        "startsAt": "2026-12-22T16:00:00.000Z",
+        "endsAt": "2026-12-23T16:00:00.000Z"
       }
     ]
   },
@@ -24,48 +24,46 @@
     "items": []
   },
   "gog": {
-    "key": "giveaway:circle_empires",
-    "items": [
-      {
-        "id": "giveaway:circle_empires",
-        "title": "Circle Empires (giveaway)",
-        "url": "https://www.gog.com/en/game/circle_empires"
-      }
-    ]
+    "key": "",
+    "items": []
   },
   "lootscraper": {
     "seen": [
       "https://feed.eikowagenknecht.com/lootscraper/10961",
+      "https://feed.eikowagenknecht.com/lootscraper/11041",
       "https://feed.eikowagenknecht.com/lootscraper/11050",
       "https://feed.eikowagenknecht.com/lootscraper/11051",
       "https://feed.eikowagenknecht.com/lootscraper/11060",
+      "https://feed.eikowagenknecht.com/lootscraper/11067",
       "https://feed.eikowagenknecht.com/lootscraper/11080",
       "https://feed.eikowagenknecht.com/lootscraper/11081",
       "https://feed.eikowagenknecht.com/lootscraper/11082",
       "https://feed.eikowagenknecht.com/lootscraper/11093",
+      "https://feed.eikowagenknecht.com/lootscraper/11096",
+      "https://feed.eikowagenknecht.com/lootscraper/11099",
       "https://feed.eikowagenknecht.com/lootscraper/11100",
       "https://feed.eikowagenknecht.com/lootscraper/11101",
       "https://feed.eikowagenknecht.com/lootscraper/11102",
+      "https://feed.eikowagenknecht.com/lootscraper/11103",
+      "https://feed.eikowagenknecht.com/lootscraper/11104",
       "https://feed.eikowagenknecht.com/lootscraper/11106",
       "https://feed.eikowagenknecht.com/lootscraper/11107",
       "https://feed.eikowagenknecht.com/lootscraper/11108",
       "https://feed.eikowagenknecht.com/lootscraper/11109",
       "https://feed.eikowagenknecht.com/lootscraper/11110",
-      "https://feed.eikowagenknecht.com/lootscraper/11121",
-      "https://feed.eikowagenknecht.com/lootscraper/11041",
-      "https://feed.eikowagenknecht.com/lootscraper/11067",
-      "https://feed.eikowagenknecht.com/lootscraper/11091",
-      "https://feed.eikowagenknecht.com/lootscraper/11095",
-      "https://feed.eikowagenknecht.com/lootscraper/11096",
-      "https://feed.eikowagenknecht.com/lootscraper/11099",
-      "https://feed.eikowagenknecht.com/lootscraper/11103",
-      "https://feed.eikowagenknecht.com/lootscraper/11104",
       "https://feed.eikowagenknecht.com/lootscraper/11112",
       "https://feed.eikowagenknecht.com/lootscraper/11113",
       "https://feed.eikowagenknecht.com/lootscraper/11114",
+      "https://feed.eikowagenknecht.com/lootscraper/11118",
+      "https://feed.eikowagenknecht.com/lootscraper/11122",
+      "https://feed.eikowagenknecht.com/lootscraper/11123",
+      "https://feed.eikowagenknecht.com/lootscraper/11124",
+      "https://feed.eikowagenknecht.com/lootscraper/11125",
+      "https://feed.eikowagenknecht.com/lootscraper/11121",
+      "https://feed.eikowagenknecht.com/lootscraper/11091",
+      "https://feed.eikowagenknecht.com/lootscraper/11095",
       "https://feed.eikowagenknecht.com/lootscraper/11116",
       "https://feed.eikowagenknecht.com/lootscraper/11117",
-      "https://feed.eikowagenknecht.com/lootscraper/11118",
       "https://feed.eikowagenknecht.com/lootscraper/11119",
       "https://feed.eikowagenknecht.com/lootscraper/11120",
       "https://feed.eikowagenknecht.com/lootscraper/11115",
