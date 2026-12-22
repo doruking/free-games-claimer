@@ -1,6 +1,6 @@
 # Ücretsiz oyunlar ve içerikler
 
-Son kontrol: 21 Aralık 2026 21:04 (İstanbul saati)
+Son kontrol: 22 Aralık 2026 03:55 (İstanbul saati)
 
 ## Epic Games Store — şu an ücretsiz
 
@@ -76,58 +76,13 @@ Veri: [GamerPower](https://www.gamerpower.com)
 
 ## Play Store — ücretsiz uygulama ve oyunlar (%100 indirim)
 
-- [Dreadfold: Paper Ship Idle RPG](https://play.google.com/store/apps/details?id=com.highland.dreadfold) — normalde $2
-- [Pocket Adventurer](https://play.google.com/store/apps/details?id=com.pocketadventurer.app) — normalde $3
-- [Little Talker: Talk Together](https://play.google.com/store/apps/details?id=com.yvisbeek.little.talk) — normalde $3.75
-- [Chess Universe: Play Online](https://play.google.com/store/apps/details?id=com.kingsofgames.chessuniverse) — normalde $3
-- [ChessIQ](https://play.google.com/store/apps/details?id=com.rich4.chess) — normalde $3.50
-- [Idle Goblin Valley Premium](https://play.google.com/store/apps/details?id=com.unimob.goblin.idlelife.premium) — normalde $1
-- [Undead Slayer: Offline Premium](https://play.google.com/store/apps/details?id=com.undeadslayer.afour.epl.gp) — normalde $1
-- [Bubbles Charging animation](https://play.google.com/store/apps/details?id=com.light.bubbleepro) — normalde $1
-- [Ramka – Icon pack](https://play.google.com/store/apps/details?id=com.panotogomo.iconpack.ramka) — normalde $1.50
-- [Vision Player Pro: VR Player](https://play.google.com/store/apps/details?id=app.visionplayer) — normalde $10
-- [After School of the Dead](https://play.google.com/store/apps/details?id=com.funchgame.battlegirls) — normalde $3
-- [Sheep Ranch Tycoon](https://play.google.com/store/apps/details?id=com.sunbeesoft.sheeptycoon) — normalde $2
-- [Football Manager 27 Mobile](https://play.google.com/store/apps/details?id=com.netflix.NGP.FootballManagerMobile) — normalde $3
-- [Couples Games: Truth or Dare](https://play.google.com/store/apps/details?id=com.gameforcouple) — normalde $10
-- [Rogue Gambit: Chess Roguelike](https://play.google.com/store/apps/details?id=com.roguegambit.app) — normalde $2.25
-- [QR & Barcode Scanner PRO](https://play.google.com/store/apps/details?id=com.gamma.scan2) — normalde $2.50
-- [Caterpillar’s Micro Adventure](https://play.google.com/store/apps/details?id=com.grantsgames.cma) — normalde $2.50
-- [Planetventure](https://play.google.com/store/apps/details?id=com.grantsgames.PlanetventureFull) — normalde $2.50
-- [Seabeard](https://play.google.com/store/apps/details?id=com.backflipstudios.seabeard) — normalde $2
-- [Over The Bridge PRO](https://play.google.com/store/apps/details?id=air.com.littlebigplay.games.premium.overthebridge) — normalde $0.50
-- [SciFi Survivor Premium](https://play.google.com/store/apps/details?id=com.Gcenter.SciFi.Survivor.io.Firenow.premium) — normalde $1
-- [King of Defense 2: TD Premium](https://play.google.com/store/apps/details?id=com.Gcenter.KingofDefense2.towerdefense.TD.premium) — normalde $3
-- [Tasks: To Do List & Reminders](https://play.google.com/store/apps/details?id=com.tasks.android) — normalde $5
-- [Solarbank Widget – SunGauge](https://play.google.com/store/apps/details?id=de.endlacer.solarwidget) — normalde $5.50
-- [Tabi Log: Travel Map Journal](https://play.google.com/store/apps/details?id=com.tabilog.app.tabi_log) — normalde $5
-- [Leonida Launcher: 80s Neon HUD](https://play.google.com/store/apps/details?id=dev.vmellos.leonidalauncher) — normalde $2.50
-- [Liquid Launcher: Glass Home](https://play.google.com/store/apps/details?id=com.cubicbits.launcher) — normalde $2
-- [CURSED ARSENAL](https://play.google.com/store/apps/details?id=com.workuniverse.cursedarsenal) — normalde $3.75
-- [BuriBoard: Skate Simulator](https://play.google.com/store/apps/details?id=com.FerreroDev.BuriBoard) — normalde $2.50
-- [Evertale](https://play.google.com/store/apps/details?id=com.zigzagame.evertale) — normalde $1
-- [Tower Defense: Epic Turret Pro](https://play.google.com/store/apps/details?id=com.may.TowerDefense.TD.EpicTurret.Pro) — normalde $0.50
-- [Grow Spaceship VIP](https://play.google.com/store/apps/details?id=com.pixelstar.GrowSpaceshipVIP) — normalde $2
-- [The Secret of Crimson Manor](https://play.google.com/store/apps/details?id=com.mediacitygames.cmanor) — normalde $2
-- [Origins 2 Offline](https://play.google.com/store/apps/details?id=br.com.Origins2.iahgod) — normalde $2.25
-- [Seven And A Half: card game](https://play.google.com/store/apps/details?id=com.cadev.sieteymedia) — normalde $0.75
-- [Memo – Sticky Notes Writer](https://play.google.com/store/apps/details?id=com.abhi.newmemo) — normalde $2.50
-- [Brams Keyboard](https://play.google.com/store/apps/details?id=com.adrienmaciel.bramskeyboard) — normalde $4
-- [Crack The Alien Egg](https://play.google.com/store/apps/details?id=com.qas.pa.crack.game) — normalde $3
-- [eMemories: Photo Journal Notes](https://play.google.com/store/apps/details?id=com.glm.ememories) — normalde $1
-- [Ink Flow: Physics Puzzle](https://play.google.com/store/apps/details?id=com.emrecan.inkflow) — normalde $0.50
-- [Dropicon Cut – Icon Pack](https://play.google.com/store/apps/details?id=com.panotogomo.cuticond) — normalde $1.50
-- [Pixel Flow!](https://play.google.com/store/apps/details?id=com.loomgames.pixelflow) — normalde $2
-- [Blastik](https://play.google.com/store/apps/details?id=com.gametribe.blastik) — normalde $1
-- [Duriano: Roguelike RPG](https://play.google.com/store/apps/details?id=com.adisoft.duriano) — normalde $3
-- [Espana – Icon Pack](https://play.google.com/store/apps/details?id=com.panotogomo.nbredcarpet) — normalde $1
-- [Emerald – Icon Pack](https://play.google.com/store/apps/details?id=com.panotogomo.darktosca) — normalde $1.50
-- [Cyandiant – icon Pack](https://play.google.com/store/apps/details?id=com.panotogomo.bdtosca) — normalde $1.50
-- [Fangfall: Vampires vs Aliens](https://play.google.com/store/apps/details?id=com.crintea.shootemup) — normalde $5
-- [Tokyo Debunker: Urban Legends](https://play.google.com/store/apps/details?id=com.zigzagame.tokyodebunkerpremium) — normalde $1
-- [Slime Legends – Survivor](https://play.google.com/store/apps/details?id=com.fori.slimelegends) — normalde $0.50
+- [Cushion Kings: Sprint Cars](https://play.google.com/store/apps/details?id=com.cushionkings.game) — normalde $5
+- [STEELWORKS: Steel Mill Tycoon](https://play.google.com/store/apps/details?id=net.nakawa.steelworks3d) — normalde $3.25
+- [Medieval Conquest: Rise](https://play.google.com/store/apps/details?id=com.amtadgh.medievalconquest) — normalde $2.50
+- [Box Head: Roguelike Premium](https://play.google.com/store/apps/details?id=com.pantheraplay.boxheadpremium) — normalde $1
+- [Space shooter – Galaxy attack](https://play.google.com/store/apps/details?id=com.game.space.shooter2) — normalde $1
 
-Kaynak: [9to5Toys günlük Google Play fırsatları](https://9to5toys.com/2026/12/18/todays-highlight-google-play-deals-63/), 2026-12-18. Süre dolmuş olabilir, almadan önce Play Store'da fiyatı kontrol et.
+Kaynak: [9to5Toys günlük Google Play fırsatları](https://9to5toys.com/2026/12/21/holiday-highlight-google-play-deals/), 2026-12-21. Süre dolmuş olabilir, almadan önce Play Store'da fiyatı kontrol et.
 
 ## Legion Gaming Community — Game Key Drops
 

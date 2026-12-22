@@ -880,311 +880,46 @@
     ]
   },
   "play": {
-    "post": "https://9to5toys.com/2026/12/18/todays-highlight-google-play-deals-63/",
-    "postDate": "2026-12-18",
+    "post": "https://9to5toys.com/2026/12/21/holiday-highlight-google-play-deals/",
+    "postDate": "2026-12-21",
     "items": [
       {
-        "id": "com.highland.dreadfold",
-        "title": "Dreadfold: Paper Ship Idle RPG",
-        "url": "https://play.google.com/store/apps/details?id=com.highland.dreadfold",
-        "reg": "$2"
-      },
-      {
-        "id": "com.pocketadventurer.app",
-        "title": "Pocket Adventurer",
-        "url": "https://play.google.com/store/apps/details?id=com.pocketadventurer.app",
-        "reg": "$3"
-      },
-      {
-        "id": "com.yvisbeek.little.talk",
-        "title": "Little Talker: Talk Together",
-        "url": "https://play.google.com/store/apps/details?id=com.yvisbeek.little.talk",
-        "reg": "$3.75"
-      },
-      {
-        "id": "com.kingsofgames.chessuniverse",
-        "title": "Chess Universe: Play Online",
-        "url": "https://play.google.com/store/apps/details?id=com.kingsofgames.chessuniverse",
-        "reg": "$3"
-      },
-      {
-        "id": "com.rich4.chess",
-        "title": "ChessIQ",
-        "url": "https://play.google.com/store/apps/details?id=com.rich4.chess",
-        "reg": "$3.50"
-      },
-      {
-        "id": "com.unimob.goblin.idlelife.premium",
-        "title": "Idle Goblin Valley Premium",
-        "url": "https://play.google.com/store/apps/details?id=com.unimob.goblin.idlelife.premium",
-        "reg": "$1"
-      },
-      {
-        "id": "com.undeadslayer.afour.epl.gp",
-        "title": "Undead Slayer: Offline Premium",
-        "url": "https://play.google.com/store/apps/details?id=com.undeadslayer.afour.epl.gp",
-        "reg": "$1"
-      },
-      {
-        "id": "com.light.bubbleepro",
-        "title": "Bubbles Charging animation",
-        "url": "https://play.google.com/store/apps/details?id=com.light.bubbleepro",
-        "reg": "$1"
-      },
-      {
-        "id": "com.panotogomo.iconpack.ramka",
-        "title": "Ramka – Icon pack",
-        "url": "https://play.google.com/store/apps/details?id=com.panotogomo.iconpack.ramka",
-        "reg": "$1.50"
-      },
-      {
-        "id": "app.visionplayer",
-        "title": "Vision Player Pro: VR Player",
-        "url": "https://play.google.com/store/apps/details?id=app.visionplayer",
-        "reg": "$10"
-      },
-      {
-        "id": "com.funchgame.battlegirls",
-        "title": "After School of the Dead",
-        "url": "https://play.google.com/store/apps/details?id=com.funchgame.battlegirls",
-        "reg": "$3"
-      },
-      {
-        "id": "com.sunbeesoft.sheeptycoon",
-        "title": "Sheep Ranch Tycoon",
-        "url": "https://play.google.com/store/apps/details?id=com.sunbeesoft.sheeptycoon",
-        "reg": "$2"
-      },
-      {
-        "id": "com.netflix.NGP.FootballManagerMobile",
-        "title": "Football Manager 27 Mobile",
-        "url": "https://play.google.com/store/apps/details?id=com.netflix.NGP.FootballManagerMobile",
-        "reg": "$3"
-      },
-      {
-        "id": "com.gameforcouple",
-        "title": "Couples Games: Truth or Dare",
-        "url": "https://play.google.com/store/apps/details?id=com.gameforcouple",
-        "reg": "$10"
-      },
-      {
-        "id": "com.roguegambit.app",
-        "title": "Rogue Gambit: Chess Roguelike",
-        "url": "https://play.google.com/store/apps/details?id=com.roguegambit.app",
-        "reg": "$2.25"
-      },
-      {
-        "id": "com.gamma.scan2",
-        "title": "QR & Barcode Scanner PRO",
-        "url": "https://play.google.com/store/apps/details?id=com.gamma.scan2",
-        "reg": "$2.50"
-      },
-      {
-        "id": "com.grantsgames.cma",
-        "title": "Caterpillar’s Micro Adventure",
-        "url": "https://play.google.com/store/apps/details?id=com.grantsgames.cma",
-        "reg": "$2.50"
-      },
-      {
-        "id": "com.grantsgames.PlanetventureFull",
-        "title": "Planetventure",
-        "url": "https://play.google.com/store/apps/details?id=com.grantsgames.PlanetventureFull",
-        "reg": "$2.50"
-      },
-      {
-        "id": "com.backflipstudios.seabeard",
-        "title": "Seabeard",
-        "url": "https://play.google.com/store/apps/details?id=com.backflipstudios.seabeard",
-        "reg": "$2"
-      },
-      {
-        "id": "air.com.littlebigplay.games.premium.overthebridge",
-        "title": "Over The Bridge PRO",
-        "url": "https://play.google.com/store/apps/details?id=air.com.littlebigplay.games.premium.overthebridge",
-        "reg": "$0.50"
-      },
-      {
-        "id": "com.Gcenter.SciFi.Survivor.io.Firenow.premium",
-        "title": "SciFi Survivor Premium",
-        "url": "https://play.google.com/store/apps/details?id=com.Gcenter.SciFi.Survivor.io.Firenow.premium",
-        "reg": "$1"
-      },
-      {
-        "id": "com.Gcenter.KingofDefense2.towerdefense.TD.premium",
-        "title": "King of Defense 2: TD Premium",
-        "url": "https://play.google.com/store/apps/details?id=com.Gcenter.KingofDefense2.towerdefense.TD.premium",
-        "reg": "$3"
-      },
-      {
-        "id": "com.tasks.android",
-        "title": "Tasks: To Do List & Reminders",
-        "url": "https://play.google.com/store/apps/details?id=com.tasks.android",
+        "id": "com.cushionkings.game",
+        "title": "Cushion Kings: Sprint Cars",
+        "url": "https://play.google.com/store/apps/details?id=com.cushionkings.game",
         "reg": "$5"
       },
       {
-        "id": "de.endlacer.solarwidget",
-        "title": "Solarbank Widget – SunGauge",
-        "url": "https://play.google.com/store/apps/details?id=de.endlacer.solarwidget",
-        "reg": "$5.50"
+        "id": "net.nakawa.steelworks3d",
+        "title": "STEELWORKS: Steel Mill Tycoon",
+        "url": "https://play.google.com/store/apps/details?id=net.nakawa.steelworks3d",
+        "reg": "$3.25"
       },
       {
-        "id": "com.tabilog.app.tabi_log",
-        "title": "Tabi Log: Travel Map Journal",
-        "url": "https://play.google.com/store/apps/details?id=com.tabilog.app.tabi_log",
-        "reg": "$5"
-      },
-      {
-        "id": "dev.vmellos.leonidalauncher",
-        "title": "Leonida Launcher: 80s Neon HUD",
-        "url": "https://play.google.com/store/apps/details?id=dev.vmellos.leonidalauncher",
+        "id": "com.amtadgh.medievalconquest",
+        "title": "Medieval Conquest: Rise",
+        "url": "https://play.google.com/store/apps/details?id=com.amtadgh.medievalconquest",
         "reg": "$2.50"
       },
       {
-        "id": "com.cubicbits.launcher",
-        "title": "Liquid Launcher: Glass Home",
-        "url": "https://play.google.com/store/apps/details?id=com.cubicbits.launcher",
-        "reg": "$2"
-      },
-      {
-        "id": "com.workuniverse.cursedarsenal",
-        "title": "CURSED ARSENAL",
-        "url": "https://play.google.com/store/apps/details?id=com.workuniverse.cursedarsenal",
-        "reg": "$3.75"
-      },
-      {
-        "id": "com.FerreroDev.BuriBoard",
-        "title": "BuriBoard: Skate Simulator",
-        "url": "https://play.google.com/store/apps/details?id=com.FerreroDev.BuriBoard",
-        "reg": "$2.50"
-      },
-      {
-        "id": "com.zigzagame.evertale",
-        "title": "Evertale",
-        "url": "https://play.google.com/store/apps/details?id=com.zigzagame.evertale",
+        "id": "com.pantheraplay.boxheadpremium",
+        "title": "Box Head: Roguelike Premium",
+        "url": "https://play.google.com/store/apps/details?id=com.pantheraplay.boxheadpremium",
         "reg": "$1"
       },
       {
-        "id": "com.may.TowerDefense.TD.EpicTurret.Pro",
-        "title": "Tower Defense: Epic Turret Pro",
-        "url": "https://play.google.com/store/apps/details?id=com.may.TowerDefense.TD.EpicTurret.Pro",
-        "reg": "$0.50"
-      },
-      {
-        "id": "com.pixelstar.GrowSpaceshipVIP",
-        "title": "Grow Spaceship VIP",
-        "url": "https://play.google.com/store/apps/details?id=com.pixelstar.GrowSpaceshipVIP",
-        "reg": "$2"
-      },
-      {
-        "id": "com.mediacitygames.cmanor",
-        "title": "The Secret of Crimson Manor",
-        "url": "https://play.google.com/store/apps/details?id=com.mediacitygames.cmanor",
-        "reg": "$2"
-      },
-      {
-        "id": "br.com.Origins2.iahgod",
-        "title": "Origins 2 Offline",
-        "url": "https://play.google.com/store/apps/details?id=br.com.Origins2.iahgod",
-        "reg": "$2.25"
-      },
-      {
-        "id": "com.cadev.sieteymedia",
-        "title": "Seven And A Half: card game",
-        "url": "https://play.google.com/store/apps/details?id=com.cadev.sieteymedia",
-        "reg": "$0.75"
-      },
-      {
-        "id": "com.abhi.newmemo",
-        "title": "Memo – Sticky Notes Writer",
-        "url": "https://play.google.com/store/apps/details?id=com.abhi.newmemo",
-        "reg": "$2.50"
-      },
-      {
-        "id": "com.adrienmaciel.bramskeyboard",
-        "title": "Brams Keyboard",
-        "url": "https://play.google.com/store/apps/details?id=com.adrienmaciel.bramskeyboard",
-        "reg": "$4"
-      },
-      {
-        "id": "com.qas.pa.crack.game",
-        "title": "Crack The Alien Egg",
-        "url": "https://play.google.com/store/apps/details?id=com.qas.pa.crack.game",
-        "reg": "$3"
-      },
-      {
-        "id": "com.glm.ememories",
-        "title": "eMemories: Photo Journal Notes",
-        "url": "https://play.google.com/store/apps/details?id=com.glm.ememories",
+        "id": "com.game.space.shooter2",
+        "title": "Space shooter – Galaxy attack",
+        "url": "https://play.google.com/store/apps/details?id=com.game.space.shooter2",
         "reg": "$1"
-      },
-      {
-        "id": "com.emrecan.inkflow",
-        "title": "Ink Flow: Physics Puzzle",
-        "url": "https://play.google.com/store/apps/details?id=com.emrecan.inkflow",
-        "reg": "$0.50"
-      },
-      {
-        "id": "com.panotogomo.cuticond",
-        "title": "Dropicon Cut – Icon Pack",
-        "url": "https://play.google.com/store/apps/details?id=com.panotogomo.cuticond",
-        "reg": "$1.50"
-      },
-      {
-        "id": "com.loomgames.pixelflow",
-        "title": "Pixel Flow!",
-        "url": "https://play.google.com/store/apps/details?id=com.loomgames.pixelflow",
-        "reg": "$2"
-      },
-      {
-        "id": "com.gametribe.blastik",
-        "title": "Blastik",
-        "url": "https://play.google.com/store/apps/details?id=com.gametribe.blastik",
-        "reg": "$1"
-      },
-      {
-        "id": "com.adisoft.duriano",
-        "title": "Duriano: Roguelike RPG",
-        "url": "https://play.google.com/store/apps/details?id=com.adisoft.duriano",
-        "reg": "$3"
-      },
-      {
-        "id": "com.panotogomo.nbredcarpet",
-        "title": "Espana – Icon Pack",
-        "url": "https://play.google.com/store/apps/details?id=com.panotogomo.nbredcarpet",
-        "reg": "$1"
-      },
-      {
-        "id": "com.panotogomo.darktosca",
-        "title": "Emerald – Icon Pack",
-        "url": "https://play.google.com/store/apps/details?id=com.panotogomo.darktosca",
-        "reg": "$1.50"
-      },
-      {
-        "id": "com.panotogomo.bdtosca",
-        "title": "Cyandiant – icon Pack",
-        "url": "https://play.google.com/store/apps/details?id=com.panotogomo.bdtosca",
-        "reg": "$1.50"
-      },
-      {
-        "id": "com.crintea.shootemup",
-        "title": "Fangfall: Vampires vs Aliens",
-        "url": "https://play.google.com/store/apps/details?id=com.crintea.shootemup",
-        "reg": "$5"
-      },
-      {
-        "id": "com.zigzagame.tokyodebunkerpremium",
-        "title": "Tokyo Debunker: Urban Legends",
-        "url": "https://play.google.com/store/apps/details?id=com.zigzagame.tokyodebunkerpremium",
-        "reg": "$1"
-      },
-      {
-        "id": "com.fori.slimelegends",
-        "title": "Slime Legends – Survivor",
-        "url": "https://play.google.com/store/apps/details?id=com.fori.slimelegends",
-        "reg": "$0.50"
       }
     ],
     "seen": [
+      "com.cushionkings.game",
+      "net.nakawa.steelworks3d",
+      "com.amtadgh.medievalconquest",
+      "com.pantheraplay.boxheadpremium",
+      "com.game.space.shooter2",
       "com.highland.dreadfold",
       "com.pocketadventurer.app",
       "com.yvisbeek.little.talk",
