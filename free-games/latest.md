@@ -1,14 +1,14 @@
 # Ücretsiz oyunlar ve içerikler
 
-Son kontrol: 22 Aralık 2026 03:55 (İstanbul saati)
+Son kontrol: 22 Aralık 2026 19:01 (İstanbul saati)
 
 ## Epic Games Store — şu an ücretsiz
 
-- [Demonic Mahjong](https://store.epicgames.com/tr/p/demonic-mahjong-b2778d) — 22 Aralık 2026 19:00 tarihine kadar
+- [Dungeon Clawler](https://store.epicgames.com/tr/p/dungeon-clawler-e9f16f) — 23 Aralık 2026 19:00 tarihine kadar
 
 ## Epic Games Store — sıradaki
 
-- Mystery Game 7 - Holiday Sale 2026 — 22 Aralık 2026 19:00 tarihinde başlıyor
+- Mystery Game 8 - Holiday Sale 2026 — 23 Aralık 2026 19:00 tarihinde başlıyor
 
 ## Steam — kalıcı ücretsiz (%100 indirim)
 
@@ -23,9 +23,6 @@ Son kontrol: 22 Aralık 2026 03:55 (İstanbul saati)
 - Amazon Prime: [The Coma 2B: Catacomb](https://luna.amazon.com/claims/thecoma2b-epic/dp/amzn1.pg.item.08bfb8e1-91bb-468e-a10b-9604a8956d7b?g=s&ingress=amzn&ref_=SM_TheComa2BCatacomb_S01_FGWP_CRWN) — son: 2027-01-20 00:00
 - Epic Games: [The Dark Meadow (Android)](https://store.epicgames.com/en-US/p/the-dark-meadow-android-a2569a)
 - Epic Games: [The Dark Meadow (iOS)](https://store.epicgames.com/en-US/p/the-dark-meadow-ios-ec424d)
-- Fab: [Frostscape](https://www.fab.com/listings/d998e898-995e-4287-a765-7f60df233438)
-- Fab: [VLGS 2D Sidescroller Framework](https://www.fab.com/listings/b8f645bf-b94b-4fcb-b83f-e9a1dd0b5bbe)
-- Fab: [Inspection System Pro by Moonville](https://www.fab.com/listings/26d11592-c261-4c4f-be68-30f25f0d837d)
 
 Kaynak: [LootScraper](https://github.com/eikowagenknecht/lootscraper)
 

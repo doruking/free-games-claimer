@@ -1,21 +1,21 @@
 {
   "epic": {
-    "key": "74af9838712c44f7a8c3fd70a42b8acb@2026-12-22T16:00:00.000Z",
+    "key": "b2472cbf4aba450cb3b11381e23636a8@2026-12-23T16:00:00.000Z",
     "current": [
       {
-        "id": "74af9838712c44f7a8c3fd70a42b8acb",
-        "title": "Demonic Mahjong",
-        "url": "https://store.epicgames.com/tr/p/demonic-mahjong-b2778d",
-        "endsAt": "2026-12-22T16:00:00.000Z"
+        "id": "b2472cbf4aba450cb3b11381e23636a8",
+        "title": "Dungeon Clawler",
+        "url": "https://store.epicgames.com/tr/p/dungeon-clawler-e9f16f",
+        "endsAt": "2026-12-23T16:00:00.000Z"
       }
     ],
     "upcoming": [
       {
-        "id": "b2472cbf4aba450cb3b11381e23636a8",
-        "title": "Mystery Game 7 - Holiday Sale 2026",
+        "id": "86cc1add6fcb4338a3507126ecb8c12b",
+        "title": "Mystery Game 8 - Holiday Sale 2026",
         "url": "https://store.epicgames.com/tr/free-games",
-        "startsAt": "2026-12-22T16:00:00.000Z",
-        "endsAt": "2026-12-23T16:00:00.000Z"
+        "startsAt": "2026-12-23T16:00:00.000Z",
+        "endsAt": "2026-12-24T16:00:00.000Z"
       }
     ]
   },
@@ -30,6 +30,7 @@
   "lootscraper": {
     "seen": [
       "https://feed.eikowagenknecht.com/lootscraper/10961",
+      "https://feed.eikowagenknecht.com/lootscraper/10976",
       "https://feed.eikowagenknecht.com/lootscraper/11041",
       "https://feed.eikowagenknecht.com/lootscraper/11050",
       "https://feed.eikowagenknecht.com/lootscraper/11051",
@@ -39,8 +40,8 @@
       "https://feed.eikowagenknecht.com/lootscraper/11081",
       "https://feed.eikowagenknecht.com/lootscraper/11082",
       "https://feed.eikowagenknecht.com/lootscraper/11093",
+      "https://feed.eikowagenknecht.com/lootscraper/11095",
       "https://feed.eikowagenknecht.com/lootscraper/11096",
-      "https://feed.eikowagenknecht.com/lootscraper/11099",
       "https://feed.eikowagenknecht.com/lootscraper/11100",
       "https://feed.eikowagenknecht.com/lootscraper/11101",
       "https://feed.eikowagenknecht.com/lootscraper/11102",
@@ -59,9 +60,10 @@
       "https://feed.eikowagenknecht.com/lootscraper/11123",
       "https://feed.eikowagenknecht.com/lootscraper/11124",
       "https://feed.eikowagenknecht.com/lootscraper/11125",
+      "https://feed.eikowagenknecht.com/lootscraper/11126",
+      "https://feed.eikowagenknecht.com/lootscraper/11099",
       "https://feed.eikowagenknecht.com/lootscraper/11121",
       "https://feed.eikowagenknecht.com/lootscraper/11091",
-      "https://feed.eikowagenknecht.com/lootscraper/11095",
       "https://feed.eikowagenknecht.com/lootscraper/11116",
       "https://feed.eikowagenknecht.com/lootscraper/11117",
       "https://feed.eikowagenknecht.com/lootscraper/11119",
@@ -71,7 +73,6 @@
       "https://feed.eikowagenknecht.com/lootscraper/11111",
       "https://feed.eikowagenknecht.com/lootscraper/11097",
       "https://feed.eikowagenknecht.com/lootscraper/11105",
-      "https://feed.eikowagenknecht.com/lootscraper/10976",
       "https://feed.eikowagenknecht.com/lootscraper/11089",
       "https://feed.eikowagenknecht.com/lootscraper/11092",
       "https://feed.eikowagenknecht.com/lootscraper/11098",
@@ -147,30 +148,6 @@
         "title": "The Dark Meadow (iOS)",
         "url": "https://store.epicgames.com/en-US/p/the-dark-meadow-ios-ec424d",
         "published": "2026-12-17T16:05:53.308Z",
-        "note": ""
-      },
-      {
-        "id": "https://feed.eikowagenknecht.com/lootscraper/11101",
-        "source": "Fab",
-        "title": "Frostscape",
-        "url": "https://www.fab.com/listings/d998e898-995e-4287-a765-7f60df233438",
-        "published": "2026-12-15T15:15:10.947Z",
-        "note": ""
-      },
-      {
-        "id": "https://feed.eikowagenknecht.com/lootscraper/11102",
-        "source": "Fab",
-        "title": "VLGS 2D Sidescroller Framework",
-        "url": "https://www.fab.com/listings/b8f645bf-b94b-4fcb-b83f-e9a1dd0b5bbe",
-        "published": "2026-12-15T15:15:10.947Z",
-        "note": ""
-      },
-      {
-        "id": "https://feed.eikowagenknecht.com/lootscraper/11100",
-        "source": "Fab",
-        "title": "Inspection System Pro by Moonville",
-        "url": "https://www.fab.com/listings/26d11592-c261-4c4f-be68-30f25f0d837d",
-        "published": "2026-12-15T15:15:10.946Z",
         "note": ""
       }
     ]
