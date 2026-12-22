@@ -58,9 +58,11 @@
       "https://feed.eikowagenknecht.com/lootscraper/11118",
       "https://feed.eikowagenknecht.com/lootscraper/11122",
       "https://feed.eikowagenknecht.com/lootscraper/11123",
-      "https://feed.eikowagenknecht.com/lootscraper/11124",
       "https://feed.eikowagenknecht.com/lootscraper/11125",
       "https://feed.eikowagenknecht.com/lootscraper/11126",
+      "https://feed.eikowagenknecht.com/lootscraper/11127",
+      "https://feed.eikowagenknecht.com/lootscraper/11128",
+      "https://feed.eikowagenknecht.com/lootscraper/11124",
       "https://feed.eikowagenknecht.com/lootscraper/11099",
       "https://feed.eikowagenknecht.com/lootscraper/11121",
       "https://feed.eikowagenknecht.com/lootscraper/11091",
@@ -127,6 +129,14 @@
     ],
     "items": [
       {
+        "id": "https://feed.eikowagenknecht.com/lootscraper/11128",
+        "source": "Amazon Prime",
+        "title": "Unrailed!",
+        "url": "https://luna.amazon.com/claims/unrailed-epic/dp/amzn1.pg.item.1658c16c-6336-4076-a210-d4d58f5a7f89?g=s&ingress=amzn&ref_=SM_Unrailed_S01_FGWP_CRWN",
+        "published": "2026-12-22T19:00:35.937Z",
+        "note": "son: 2027-01-25 00:00"
+      },
+      {
         "id": "https://feed.eikowagenknecht.com/lootscraper/11108",
         "source": "Amazon Prime",
         "title": "The Coma 2B: Catacomb",
@@ -154,16 +164,6 @@
   },
   "gamerpower": {
     "items": [
-      {
-        "id": "3900",
-        "title": "Bebok Invasion (Xbox)",
-        "platforms": "PC, Xbox Series X|S, Xbox One",
-        "type": "Oyun",
-        "key": false,
-        "worth": "$4.49",
-        "endsAt": null,
-        "url": "https://www.gamerpower.com/open/bebok-invasion-xbox-giveaway"
-      },
       {
         "id": "1482",
         "title": "Will Glow the Wisp (itchio)",
@@ -857,9 +857,45 @@
     ]
   },
   "play": {
-    "post": "https://9to5toys.com/2026/12/21/holiday-highlight-google-play-deals/",
-    "postDate": "2026-12-21",
+    "post": "https://9to5toys.com/2026/12/22/holiday-google-play-deals/",
+    "postDate": "2026-12-22",
     "items": [
+      {
+        "id": "ai.neuralarcade.another_world",
+        "title": "Another World – NPC Rewards",
+        "url": "https://play.google.com/store/apps/details?id=ai.neuralarcade.another_world",
+        "reg": "$7.50"
+      },
+      {
+        "id": "com.unimob.icy.village",
+        "title": "Icy Village: Survival Idle",
+        "url": "https://play.google.com/store/apps/details?id=com.unimob.icy.village",
+        "reg": "$1"
+      },
+      {
+        "id": "com.yaofuntech.game.mycompany",
+        "title": "My Company: Business Simulator",
+        "url": "https://play.google.com/store/apps/details?id=com.yaofuntech.game.mycompany",
+        "reg": "$5"
+      },
+      {
+        "id": "com.mezario.prism",
+        "title": "Prism – Light & Laser Puzzle",
+        "url": "https://play.google.com/store/apps/details?id=com.mezario.prism",
+        "reg": "$3"
+      },
+      {
+        "id": "com.pockettrend.neomonsters",
+        "title": "Neo Monsters",
+        "url": "https://play.google.com/store/apps/details?id=com.pockettrend.neomonsters",
+        "reg": "$1"
+      },
+      {
+        "id": "buddychef.app",
+        "title": "BuddyChef",
+        "url": "https://play.google.com/store/apps/details?id=buddychef.app",
+        "reg": "$2"
+      },
       {
         "id": "com.cushionkings.game",
         "title": "Cushion Kings: Sprint Cars",
@@ -892,6 +928,12 @@
       }
     ],
     "seen": [
+      "ai.neuralarcade.another_world",
+      "com.unimob.icy.village",
+      "com.yaofuntech.game.mycompany",
+      "com.mezario.prism",
+      "com.pockettrend.neomonsters",
+      "buddychef.app",
       "com.cushionkings.game",
       "net.nakawa.steelworks3d",
       "com.amtadgh.medievalconquest",
