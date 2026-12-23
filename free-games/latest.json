@@ -12,10 +12,17 @@
     "upcoming": [
       {
         "id": "86cc1add6fcb4338a3507126ecb8c12b",
-        "title": "Mystery Game 8 - Holiday Sale 2026",
-        "url": "https://store.epicgames.com/tr/free-games",
+        "title": "Fortune Seller",
+        "url": "https://store.epicgames.com/tr/p/fortune-seller-218103",
         "startsAt": "2026-12-23T16:00:00.000Z",
         "endsAt": "2026-12-24T16:00:00.000Z"
+      },
+      {
+        "id": "b515df1279a240a493e3841f3e6a0dc3",
+        "title": "Mystery Game 9 - Holiday Sale 2026",
+        "url": "https://store.epicgames.com/tr/free-games",
+        "startsAt": "2026-12-24T16:00:00.000Z",
+        "endsAt": "2026-12-25T16:00:00.000Z"
       }
     ]
   },
@@ -1086,12 +1093,17 @@
       {
         "title": "Mystery Key Drop",
         "url": "https://gaming.lenovo.com/game-key-drops/post/mystery---game-key-drop-m8KkxDPIqdlf6mV",
-        "date": "2026-12-23"
+        "date": null
       },
       {
         "title": "Want to pre-link your accounts? Click here to prep!",
         "url": "https://gaming.lenovo.com/key-drops-demo",
         "date": null
+      },
+      {
+        "title": "Prey",
+        "url": "https://gaming.lenovo.com/prey-key-drops",
+        "date": "2026-12-23"
       },
       {
         "title": "Evoland 2",
@@ -1100,7 +1112,8 @@
       }
     ],
     "reminded": [
-      "https://gaming.lenovo.com/fallout-new-vegas-key-drops@2026-12-02"
+      "https://gaming.lenovo.com/fallout-new-vegas-key-drops@2026-12-02",
+      "https://gaming.lenovo.com/prey-key-drops@2026-12-23"
     ]
   },
   "fabReminder": null

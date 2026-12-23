@@ -1,6 +1,6 @@
 # Ücretsiz oyunlar ve içerikler
 
-Son kontrol: 23 Aralık 2026 00:37 (İstanbul saati)
+Son kontrol: 23 Aralık 2026 18:55 (İstanbul saati)
 
 ## Epic Games Store — şu an ücretsiz
 
@@ -8,7 +8,8 @@ Son kontrol: 23 Aralık 2026 00:37 (İstanbul saati)
 
 ## Epic Games Store — sıradaki
 
-- Mystery Game 8 - Holiday Sale 2026 — 23 Aralık 2026 19:00 tarihinde başlıyor
+- Fortune Seller — 23 Aralık 2026 19:00 tarihinde başlıyor
+- Mystery Game 9 - Holiday Sale 2026 — 24 Aralık 2026 19:00 tarihinde başlıyor
 
 ## Steam — kalıcı ücretsiz (%100 indirim)
 
@@ -90,8 +91,9 @@ Kaynak: [9to5Toys günlük Google Play fırsatları](https://9to5toys.com/2026/1
 
 ## Legion Gaming Community — Game Key Drops
 
-- [Mystery Key Drop](https://gaming.lenovo.com/game-key-drops/post/mystery---game-key-drop-m8KkxDPIqdlf6mV) — 2026-12-23
+- [Mystery Key Drop](https://gaming.lenovo.com/game-key-drops/post/mystery---game-key-drop-m8KkxDPIqdlf6mV) — tarih okunamadı
 - [Want to pre-link your accounts? Click here to prep!](https://gaming.lenovo.com/key-drops-demo) — tarih okunamadı
+- [Prey](https://gaming.lenovo.com/prey-key-drops) — 2026-12-23
 - [Evoland 2](https://gaming.lenovo.com/evoland-2-key-drops) — 2026-12-30
 
 ## Fab
