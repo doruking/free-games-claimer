@@ -244,6 +244,29 @@ async function getGamerPower(knownTitles) {
 // Yayını her çalıştırmada okur, yazıyı sadece yeni bir yazı çıkınca çeker.
 const PLAY_FEED = 'https://9to5toys.com/guides/android/feed/';
 
+// Yeni çıkmış oyunlar elenir: çıkış tarihi Play sayfasındaki gömülü veriden (ds:5) okunur.
+// Tarih okunamazsa oyun listede kalır.
+const MIN_AGE_DAYS = 30;
+
+const releaseDate = (html) => {
+  const block = html.match(/>AF_initDataCallback\(\{key: 'ds:5'[\s\S]*?data:([\s\S]*?), sideChannel: \{\}\}\);<\//)?.[1];
+  return block ? Date.parse(JSON.parse(block)?.[1]?.[2]?.[10]?.[0] ?? '') : NaN;
+};
+
+async function isTooNew(id, title) {
+  try {
+    const r = await fetch(`https://play.google.com/store/apps/details?id=${id}&hl=en&gl=us`, { headers: { 'user-agent': UA, 'accept-language': 'en-US,en;q=0.9' } });
+    if (!r.ok) throw new Error(`HTTP ${r.status}`);
+    const released = releaseDate(await r.text());
+    if (!Number.isFinite(released)) throw new Error('çıkış tarihi bulunamadı');
+    console.log(`Play: ${title}, çıkış ${new Date(released).toISOString().slice(0, 10)}`);
+    return now - released < MIN_AGE_DAYS * DAY;
+  } catch (e) {
+    console.warn(`UYARI Play çıkış tarihi okunamadı (${id}): ${e.message}`);
+    return false;
+  }
+}
+
 async function getPlay(prev) {
   const res = await fetch(PLAY_FEED, { headers: { 'user-agent': UA, accept: 'application/rss+xml, application/xml, text/xml, */*' } });
   if (!res.ok) throw new Error(`9to5Toys yayını hata verdi: HTTP ${res.status}`);
@@ -253,7 +276,7 @@ async function getPlay(prev) {
     .filter((x) => /google-play-deals/i.test(x.link) && Number.isFinite(x.date))
     .sort((a, b) => b.date - a.date)[0];
   if (!latest) throw new Error('9to5Toys yayınında Google Play fırsatları yazısı bulunamadı.');
-  if (prev?.post === latest.link && Array.isArray(prev.items)) return prev; // aynı yazı, tekrar çekme
+  if (prev?.post === latest.link && prev.ageFilter === 1 && Array.isArray(prev.items)) return prev; // aynı yazı, tekrar çekme
 
   const r = await fetch(latest.link, { headers: { 'user-agent': UA, 'accept-language': 'en-US,en;q=0.9' } });
   if (!r.ok) throw new Error(`9to5Toys yazısı hata verdi: HTTP ${r.status}`);
@@ -267,7 +290,12 @@ async function getPlay(prev) {
   }
   if (!items.length && /<strong>\s*FREE/i.test(html)) throw new Error('9to5Toys yazısındaki ücretsiz uygulamalar ayrıştırılamadı (sayfa yapısı değişmiş olabilir).');
   const seen = [...new Set([...items.map((i) => i.id), ...(prev?.seen ?? [])])].slice(0, 800);
-  return { post: latest.link, postDate: new Date(latest.date).toISOString().slice(0, 10), items, seen };
+  const old = [];
+  for (const i of items) {
+    if (await isTooNew(i.id, i.title)) console.log(`Play: 1 aydan yeni, elendi: ${i.title}`);
+    else old.push(i);
+  }
+  return { post: latest.link, postDate: new Date(latest.date).toISOString().slice(0, 10), ageFilter: 1, items: old, seen };
 }
 
 // ---------- Legion Gaming Community (Game Key Drops) ----------
