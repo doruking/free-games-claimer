@@ -1,14 +1,13 @@
 # Ücretsiz oyunlar ve içerikler
 
-Son kontrol: 23 Aralık 2026 18:55 (İstanbul saati)
+Son kontrol: 23 Aralık 2026 22:15 (İstanbul saati)
 
 ## Epic Games Store — şu an ücretsiz
 
-- [Dungeon Clawler](https://store.epicgames.com/tr/p/dungeon-clawler-e9f16f) — 23 Aralık 2026 19:00 tarihine kadar
+- [Fortune Seller](https://store.epicgames.com/tr/p/fortune-seller-218103) — 24 Aralık 2026 19:00 tarihine kadar
 
 ## Epic Games Store — sıradaki
 
-- Fortune Seller — 23 Aralık 2026 19:00 tarihinde başlıyor
 - Mystery Game 9 - Holiday Sale 2026 — 24 Aralık 2026 19:00 tarihinde başlıyor
 
 ## Steam — kalıcı ücretsiz (%100 indirim)
@@ -31,7 +30,7 @@ Kaynak: [LootScraper](https://github.com/eikowagenknecht/lootscraper)
 ## Diğer çekilişler (Steam anahtarları, Itch.io, IndieGala, Android/iOS...)
 
 - [Will Glow the Wisp (itchio)](https://www.gamerpower.com/open/will-glow-the-wisp-itchio) — PC, Itch.io, DRM-Free — değeri $2.99 — son: 2027-01-05 23:59:59
-- [TTPK (Stove)](https://www.gamerpower.com/open/ttpk-stove-giveaway) — PC — değeri $2.99 — son: 2026-12-22 23:59:00
+- [TTPK (Stove)](https://www.gamerpower.com/open/ttpk-stove-giveaway) — PC — değeri $2.99 — son: 2026-12-23 23:59:00
 - [World of Tanks Holiday Ops Bonus Code](https://www.gamerpower.com/open/world-of-tanks-holiday-ops-bonus-code-giveaway) — PC — DLC — son: 2027-01-11 23:59:00
 - [World of Warships: Holiday Pack](https://www.gamerpower.com/open/world-of-warships-holiday-pack-giveaway) — PC — DLC — son: 2026-12-31 23:59:00
 - [Rulebound (itch.io)](https://www.gamerpower.com/open/rulebound-itch-io-giveaway) — PC, Itch.io — değeri $6.99 — son: 2026-12-31 23:59:00
@@ -91,10 +90,7 @@ Kaynak: [9to5Toys günlük Google Play fırsatları](https://9to5toys.com/2026/1
 
 ## Legion Gaming Community — Game Key Drops
 
-- [Mystery Key Drop](https://gaming.lenovo.com/game-key-drops/post/mystery---game-key-drop-m8KkxDPIqdlf6mV) — tarih okunamadı
-- [Want to pre-link your accounts? Click here to prep!](https://gaming.lenovo.com/key-drops-demo) — tarih okunamadı
-- [Prey](https://gaming.lenovo.com/prey-key-drops) — 2026-12-23
-- [Evoland 2](https://gaming.lenovo.com/evoland-2-key-drops) — 2026-12-30
+- Veri alınamadı (Legion: Legion etkinlikleri bulunamadı (anchor sayısı: 2).).
 
 ## Fab
 

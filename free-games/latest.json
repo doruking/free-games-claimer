@@ -1,22 +1,15 @@
 {
   "epic": {
-    "key": "b2472cbf4aba450cb3b11381e23636a8@2026-12-23T16:00:00.000Z",
+    "key": "86cc1add6fcb4338a3507126ecb8c12b@2026-12-24T16:00:00.000Z",
     "current": [
-      {
-        "id": "b2472cbf4aba450cb3b11381e23636a8",
-        "title": "Dungeon Clawler",
-        "url": "https://store.epicgames.com/tr/p/dungeon-clawler-e9f16f",
-        "endsAt": "2026-12-23T16:00:00.000Z"
-      }
-    ],
-    "upcoming": [
       {
         "id": "86cc1add6fcb4338a3507126ecb8c12b",
         "title": "Fortune Seller",
         "url": "https://store.epicgames.com/tr/p/fortune-seller-218103",
-        "startsAt": "2026-12-23T16:00:00.000Z",
         "endsAt": "2026-12-24T16:00:00.000Z"
-      },
+      }
+    ],
+    "upcoming": [
       {
         "id": "b515df1279a240a493e3841f3e6a0dc3",
         "title": "Mystery Game 9 - Holiday Sale 2026",
@@ -39,16 +32,12 @@
       "https://feed.eikowagenknecht.com/lootscraper/10961",
       "https://feed.eikowagenknecht.com/lootscraper/10976",
       "https://feed.eikowagenknecht.com/lootscraper/11041",
-      "https://feed.eikowagenknecht.com/lootscraper/11050",
-      "https://feed.eikowagenknecht.com/lootscraper/11051",
       "https://feed.eikowagenknecht.com/lootscraper/11060",
       "https://feed.eikowagenknecht.com/lootscraper/11067",
       "https://feed.eikowagenknecht.com/lootscraper/11080",
       "https://feed.eikowagenknecht.com/lootscraper/11081",
       "https://feed.eikowagenknecht.com/lootscraper/11082",
       "https://feed.eikowagenknecht.com/lootscraper/11093",
-      "https://feed.eikowagenknecht.com/lootscraper/11095",
-      "https://feed.eikowagenknecht.com/lootscraper/11096",
       "https://feed.eikowagenknecht.com/lootscraper/11100",
       "https://feed.eikowagenknecht.com/lootscraper/11101",
       "https://feed.eikowagenknecht.com/lootscraper/11102",
@@ -59,6 +48,7 @@
       "https://feed.eikowagenknecht.com/lootscraper/11108",
       "https://feed.eikowagenknecht.com/lootscraper/11109",
       "https://feed.eikowagenknecht.com/lootscraper/11110",
+      "https://feed.eikowagenknecht.com/lootscraper/11111",
       "https://feed.eikowagenknecht.com/lootscraper/11112",
       "https://feed.eikowagenknecht.com/lootscraper/11113",
       "https://feed.eikowagenknecht.com/lootscraper/11114",
@@ -67,8 +57,13 @@
       "https://feed.eikowagenknecht.com/lootscraper/11123",
       "https://feed.eikowagenknecht.com/lootscraper/11125",
       "https://feed.eikowagenknecht.com/lootscraper/11126",
-      "https://feed.eikowagenknecht.com/lootscraper/11127",
       "https://feed.eikowagenknecht.com/lootscraper/11128",
+      "https://feed.eikowagenknecht.com/lootscraper/11129",
+      "https://feed.eikowagenknecht.com/lootscraper/11050",
+      "https://feed.eikowagenknecht.com/lootscraper/11051",
+      "https://feed.eikowagenknecht.com/lootscraper/11095",
+      "https://feed.eikowagenknecht.com/lootscraper/11096",
+      "https://feed.eikowagenknecht.com/lootscraper/11127",
       "https://feed.eikowagenknecht.com/lootscraper/11124",
       "https://feed.eikowagenknecht.com/lootscraper/11099",
       "https://feed.eikowagenknecht.com/lootscraper/11121",
@@ -79,7 +74,6 @@
       "https://feed.eikowagenknecht.com/lootscraper/11120",
       "https://feed.eikowagenknecht.com/lootscraper/11115",
       "https://feed.eikowagenknecht.com/lootscraper/11088",
-      "https://feed.eikowagenknecht.com/lootscraper/11111",
       "https://feed.eikowagenknecht.com/lootscraper/11097",
       "https://feed.eikowagenknecht.com/lootscraper/11105",
       "https://feed.eikowagenknecht.com/lootscraper/11089",
@@ -188,7 +182,7 @@
         "type": "Oyun",
         "key": false,
         "worth": "$2.99",
-        "endsAt": "2026-12-22 23:59:00",
+        "endsAt": "2026-12-23 23:59:00",
         "url": "https://www.gamerpower.com/open/ttpk-stove-giveaway"
       },
       {
@@ -866,6 +860,7 @@
   "play": {
     "post": "https://9to5toys.com/2026/12/22/holiday-google-play-deals/",
     "postDate": "2026-12-22",
+    "ageFilter": 1,
     "items": [
       {
         "id": "ai.neuralarcade.another_world",
