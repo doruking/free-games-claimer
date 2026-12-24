@@ -1,12 +1,12 @@
 {
   "epic": {
-    "key": "86cc1add6fcb4338a3507126ecb8c12b@2026-12-24T16:00:00.000Z",
+    "key": "b515df1279a240a493e3841f3e6a0dc3@2026-12-25T16:00:00.000Z",
     "current": [
       {
-        "id": "86cc1add6fcb4338a3507126ecb8c12b",
-        "title": "Fortune Seller",
-        "url": "https://store.epicgames.com/tr/p/fortune-seller-218103",
-        "endsAt": "2026-12-24T16:00:00.000Z"
+        "id": "b515df1279a240a493e3841f3e6a0dc3",
+        "title": "Sea of Stars: Sunset Edition",
+        "url": "https://store.epicgames.com/tr/p/sea-of-stars-sunset-edition-c9cf97",
+        "endsAt": "2026-12-25T16:00:00.000Z"
       }
     ],
     "upcoming": [
@@ -16,13 +16,6 @@
         "url": "https://store.epicgames.com/tr/free-games",
         "startsAt": "2026-12-25T16:00:00.000Z",
         "endsAt": "2026-12-26T16:00:00.000Z"
-      },
-      {
-        "id": "b515df1279a240a493e3841f3e6a0dc3",
-        "title": "Sea of Stars: Sunset Edition",
-        "url": "https://store.epicgames.com/tr/p/sea-of-stars-sunset-edition-c9cf97",
-        "startsAt": "2026-12-24T16:00:00.000Z",
-        "endsAt": "2026-12-25T16:00:00.000Z"
       }
     ]
   },
@@ -45,6 +38,7 @@
       "https://feed.eikowagenknecht.com/lootscraper/11081",
       "https://feed.eikowagenknecht.com/lootscraper/11082",
       "https://feed.eikowagenknecht.com/lootscraper/11093",
+      "https://feed.eikowagenknecht.com/lootscraper/11096",
       "https://feed.eikowagenknecht.com/lootscraper/11100",
       "https://feed.eikowagenknecht.com/lootscraper/11101",
       "https://feed.eikowagenknecht.com/lootscraper/11102",
@@ -55,7 +49,6 @@
       "https://feed.eikowagenknecht.com/lootscraper/11108",
       "https://feed.eikowagenknecht.com/lootscraper/11109",
       "https://feed.eikowagenknecht.com/lootscraper/11110",
-      "https://feed.eikowagenknecht.com/lootscraper/11111",
       "https://feed.eikowagenknecht.com/lootscraper/11112",
       "https://feed.eikowagenknecht.com/lootscraper/11113",
       "https://feed.eikowagenknecht.com/lootscraper/11114",
@@ -65,11 +58,14 @@
       "https://feed.eikowagenknecht.com/lootscraper/11125",
       "https://feed.eikowagenknecht.com/lootscraper/11126",
       "https://feed.eikowagenknecht.com/lootscraper/11128",
+      "https://feed.eikowagenknecht.com/lootscraper/11130",
+      "https://feed.eikowagenknecht.com/lootscraper/11131",
+      "https://feed.eikowagenknecht.com/lootscraper/11132",
+      "https://feed.eikowagenknecht.com/lootscraper/11111",
       "https://feed.eikowagenknecht.com/lootscraper/11129",
       "https://feed.eikowagenknecht.com/lootscraper/11050",
       "https://feed.eikowagenknecht.com/lootscraper/11051",
       "https://feed.eikowagenknecht.com/lootscraper/11095",
-      "https://feed.eikowagenknecht.com/lootscraper/11096",
       "https://feed.eikowagenknecht.com/lootscraper/11127",
       "https://feed.eikowagenknecht.com/lootscraper/11124",
       "https://feed.eikowagenknecht.com/lootscraper/11099",
@@ -137,36 +133,28 @@
     ],
     "items": [
       {
+        "id": "https://feed.eikowagenknecht.com/lootscraper/11132",
+        "source": "Epic Games",
+        "title": "Calico (iOS)",
+        "url": "https://store.epicgames.com/en-US/p/calico-ios-868e00",
+        "published": "2026-12-24T16:15:14.872Z",
+        "note": "son: 2026-12-31 16:00"
+      },
+      {
+        "id": "https://feed.eikowagenknecht.com/lootscraper/11131",
+        "source": "Epic Games",
+        "title": "Calico (Android)",
+        "url": "https://store.epicgames.com/en-US/p/calico-android-83faf9",
+        "published": "2026-12-24T16:05:47.880Z",
+        "note": "son: 2026-12-31 16:00"
+      },
+      {
         "id": "https://feed.eikowagenknecht.com/lootscraper/11128",
         "source": "Amazon Prime",
         "title": "Unrailed!",
         "url": "https://luna.amazon.com/claims/unrailed-epic/dp/amzn1.pg.item.1658c16c-6336-4076-a210-d4d58f5a7f89?g=s&ingress=amzn&ref_=SM_Unrailed_S01_FGWP_CRWN",
         "published": "2026-12-22T19:00:35.937Z",
         "note": "son: 2027-01-25 00:00"
-      },
-      {
-        "id": "https://feed.eikowagenknecht.com/lootscraper/11108",
-        "source": "Amazon Prime",
-        "title": "The Coma 2B: Catacomb",
-        "url": "https://luna.amazon.com/claims/thecoma2b-epic/dp/amzn1.pg.item.08bfb8e1-91bb-468e-a10b-9604a8956d7b?g=s&ingress=amzn&ref_=SM_TheComa2BCatacomb_S01_FGWP_CRWN",
-        "published": "2026-12-17T19:00:35.802Z",
-        "note": "son: 2027-01-20 00:00"
-      },
-      {
-        "id": "https://feed.eikowagenknecht.com/lootscraper/11107",
-        "source": "Epic Games",
-        "title": "The Dark Meadow (Android)",
-        "url": "https://store.epicgames.com/en-US/p/the-dark-meadow-android-a2569a",
-        "published": "2026-12-17T16:35:07.243Z",
-        "note": ""
-      },
-      {
-        "id": "https://feed.eikowagenknecht.com/lootscraper/11106",
-        "source": "Epic Games",
-        "title": "The Dark Meadow (iOS)",
-        "url": "https://store.epicgames.com/en-US/p/the-dark-meadow-ios-ec424d",
-        "published": "2026-12-17T16:05:53.308Z",
-        "note": ""
       }
     ]
   },

@@ -1,15 +1,14 @@
 # Ücretsiz oyunlar ve içerikler
 
-Son kontrol: 24 Aralık 2026 18:49 (İstanbul saati)
+Son kontrol: 24 Aralık 2026 23:58 (İstanbul saati)
 
 ## Epic Games Store — şu an ücretsiz
 
-- [Fortune Seller](https://store.epicgames.com/tr/p/fortune-seller-218103) — 24 Aralık 2026 19:00 tarihine kadar
+- [Sea of Stars: Sunset Edition](https://store.epicgames.com/tr/p/sea-of-stars-sunset-edition-c9cf97) — 25 Aralık 2026 19:00 tarihine kadar
 
 ## Epic Games Store — sıradaki
 
 - Mystery Game 10 - Holiday Sale 2026 — 25 Aralık 2026 19:00 tarihinde başlıyor
-- Sea of Stars: Sunset Edition — 24 Aralık 2026 19:00 tarihinde başlıyor
 
 ## Steam — kalıcı ücretsiz (%100 indirim)
 
@@ -21,10 +20,9 @@ Son kontrol: 24 Aralık 2026 18:49 (İstanbul saati)
 
 ## Diğer platformlar (Prime Gaming, Humble, Fab, Epic mobil) — son 7 gün
 
+- Epic Games: [Calico (iOS)](https://store.epicgames.com/en-US/p/calico-ios-868e00) — son: 2026-12-31 16:00
+- Epic Games: [Calico (Android)](https://store.epicgames.com/en-US/p/calico-android-83faf9) — son: 2026-12-31 16:00
 - Amazon Prime: [Unrailed!](https://luna.amazon.com/claims/unrailed-epic/dp/amzn1.pg.item.1658c16c-6336-4076-a210-d4d58f5a7f89?g=s&ingress=amzn&ref_=SM_Unrailed_S01_FGWP_CRWN) — son: 2027-01-25 00:00
-- Amazon Prime: [The Coma 2B: Catacomb](https://luna.amazon.com/claims/thecoma2b-epic/dp/amzn1.pg.item.08bfb8e1-91bb-468e-a10b-9604a8956d7b?g=s&ingress=amzn&ref_=SM_TheComa2BCatacomb_S01_FGWP_CRWN) — son: 2027-01-20 00:00
-- Epic Games: [The Dark Meadow (Android)](https://store.epicgames.com/en-US/p/the-dark-meadow-android-a2569a)
-- Epic Games: [The Dark Meadow (iOS)](https://store.epicgames.com/en-US/p/the-dark-meadow-ios-ec424d)
 
 Kaynak: [LootScraper](https://github.com/eikowagenknecht/lootscraper)
 
