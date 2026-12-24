@@ -11,9 +11,16 @@
     ],
     "upcoming": [
       {
-        "id": "b515df1279a240a493e3841f3e6a0dc3",
-        "title": "Mystery Game 9 - Holiday Sale 2026",
+        "id": "b147a2be906141109b85a94b5a8d54e0",
+        "title": "Mystery Game 10 - Holiday Sale 2026",
         "url": "https://store.epicgames.com/tr/free-games",
+        "startsAt": "2026-12-25T16:00:00.000Z",
+        "endsAt": "2026-12-26T16:00:00.000Z"
+      },
+      {
+        "id": "b515df1279a240a493e3841f3e6a0dc3",
+        "title": "Sea of Stars: Sunset Edition",
+        "url": "https://store.epicgames.com/tr/p/sea-of-stars-sunset-edition-c9cf97",
         "startsAt": "2026-12-24T16:00:00.000Z",
         "endsAt": "2026-12-25T16:00:00.000Z"
       }

@@ -1,6 +1,6 @@
 # Ücretsiz oyunlar ve içerikler
 
-Son kontrol: 24 Aralık 2026 11:11 (İstanbul saati)
+Son kontrol: 24 Aralık 2026 18:49 (İstanbul saati)
 
 ## Epic Games Store — şu an ücretsiz
 
@@ -8,7 +8,8 @@ Son kontrol: 24 Aralık 2026 11:11 (İstanbul saati)
 
 ## Epic Games Store — sıradaki
 
-- Mystery Game 9 - Holiday Sale 2026 — 24 Aralık 2026 19:00 tarihinde başlıyor
+- Mystery Game 10 - Holiday Sale 2026 — 25 Aralık 2026 19:00 tarihinde başlıyor
+- Sea of Stars: Sunset Edition — 24 Aralık 2026 19:00 tarihinde başlıyor
 
 ## Steam — kalıcı ücretsiz (%100 indirim)
 
