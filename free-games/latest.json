@@ -12,10 +12,17 @@
     "upcoming": [
       {
         "id": "b147a2be906141109b85a94b5a8d54e0",
-        "title": "Mystery Game 10 - Holiday Sale 2026",
-        "url": "https://store.epicgames.com/tr/free-games",
+        "title": "DEATHLOOP",
+        "url": "https://store.epicgames.com/tr/p/deathloop",
         "startsAt": "2026-12-25T16:00:00.000Z",
         "endsAt": "2026-12-26T16:00:00.000Z"
+      },
+      {
+        "id": "a8e2ea044b3940f5ac72d4a6b287f3b4",
+        "title": "Mystery Game 11 - Holiday Sale 2026",
+        "url": "https://store.epicgames.com/tr/free-games",
+        "startsAt": "2026-12-26T16:00:00.000Z",
+        "endsAt": "2026-12-27T16:00:00.000Z"
       }
     ]
   },
@@ -24,13 +31,18 @@
     "items": []
   },
   "gog": {
-    "key": "",
-    "items": []
+    "key": "giveaway:memoria",
+    "items": [
+      {
+        "id": "giveaway:memoria",
+        "title": "Memoria (giveaway)",
+        "url": "https://www.gog.com/en/game/memoria"
+      }
+    ]
   },
   "lootscraper": {
     "seen": [
       "https://feed.eikowagenknecht.com/lootscraper/10961",
-      "https://feed.eikowagenknecht.com/lootscraper/10976",
       "https://feed.eikowagenknecht.com/lootscraper/11041",
       "https://feed.eikowagenknecht.com/lootscraper/11060",
       "https://feed.eikowagenknecht.com/lootscraper/11067",
@@ -38,6 +50,7 @@
       "https://feed.eikowagenknecht.com/lootscraper/11081",
       "https://feed.eikowagenknecht.com/lootscraper/11082",
       "https://feed.eikowagenknecht.com/lootscraper/11093",
+      "https://feed.eikowagenknecht.com/lootscraper/11095",
       "https://feed.eikowagenknecht.com/lootscraper/11096",
       "https://feed.eikowagenknecht.com/lootscraper/11100",
       "https://feed.eikowagenknecht.com/lootscraper/11101",
@@ -45,27 +58,28 @@
       "https://feed.eikowagenknecht.com/lootscraper/11103",
       "https://feed.eikowagenknecht.com/lootscraper/11104",
       "https://feed.eikowagenknecht.com/lootscraper/11106",
-      "https://feed.eikowagenknecht.com/lootscraper/11107",
       "https://feed.eikowagenknecht.com/lootscraper/11108",
       "https://feed.eikowagenknecht.com/lootscraper/11109",
       "https://feed.eikowagenknecht.com/lootscraper/11110",
-      "https://feed.eikowagenknecht.com/lootscraper/11112",
       "https://feed.eikowagenknecht.com/lootscraper/11113",
       "https://feed.eikowagenknecht.com/lootscraper/11114",
       "https://feed.eikowagenknecht.com/lootscraper/11118",
       "https://feed.eikowagenknecht.com/lootscraper/11122",
-      "https://feed.eikowagenknecht.com/lootscraper/11123",
       "https://feed.eikowagenknecht.com/lootscraper/11125",
       "https://feed.eikowagenknecht.com/lootscraper/11126",
       "https://feed.eikowagenknecht.com/lootscraper/11128",
       "https://feed.eikowagenknecht.com/lootscraper/11130",
       "https://feed.eikowagenknecht.com/lootscraper/11131",
       "https://feed.eikowagenknecht.com/lootscraper/11132",
+      "https://feed.eikowagenknecht.com/lootscraper/11133",
+      "https://feed.eikowagenknecht.com/lootscraper/10976",
+      "https://feed.eikowagenknecht.com/lootscraper/11107",
+      "https://feed.eikowagenknecht.com/lootscraper/11112",
+      "https://feed.eikowagenknecht.com/lootscraper/11123",
       "https://feed.eikowagenknecht.com/lootscraper/11111",
       "https://feed.eikowagenknecht.com/lootscraper/11129",
       "https://feed.eikowagenknecht.com/lootscraper/11050",
       "https://feed.eikowagenknecht.com/lootscraper/11051",
-      "https://feed.eikowagenknecht.com/lootscraper/11095",
       "https://feed.eikowagenknecht.com/lootscraper/11127",
       "https://feed.eikowagenknecht.com/lootscraper/11124",
       "https://feed.eikowagenknecht.com/lootscraper/11099",
@@ -160,6 +174,156 @@
   },
   "gamerpower": {
     "items": [
+      {
+        "id": "3913",
+        "title": "Hotdog Killer (Itch.io)",
+        "platforms": "PC, Itch.io",
+        "type": "Oyun",
+        "key": false,
+        "worth": "$3.50",
+        "endsAt": "2027-01-01 23:59:00",
+        "url": "https://www.gamerpower.com/open/hotdog-killer-itch-io-giveaway"
+      },
+      {
+        "id": "3914",
+        "title": "Labyrinthine Dreams (Itch.io)",
+        "platforms": "PC, Itch.io",
+        "type": "Oyun",
+        "key": false,
+        "worth": "$5.00",
+        "endsAt": "2027-01-05 23:59:00",
+        "url": "https://www.gamerpower.com/open/labyrinthine-dreams-itch-io-giveaway"
+      },
+      {
+        "id": "3432",
+        "title": "Saga of the Moon Priestess (Itch.io)",
+        "platforms": "PC, Itch.io, DRM-Free",
+        "type": "Oyun",
+        "key": false,
+        "worth": "$5.99",
+        "endsAt": "2026-12-25 23:59:00",
+        "url": "https://www.gamerpower.com/open/saga-of-the-moon-priestess-itch-io-giveaway"
+      },
+      {
+        "id": "3912",
+        "title": "What Happened to Squad 7 (Itch.io)",
+        "platforms": "PC, Itch.io",
+        "type": "Oyun",
+        "key": false,
+        "worth": "$1.99",
+        "endsAt": "2027-01-05 23:59:00",
+        "url": "https://www.gamerpower.com/open/what-happened-to-squad-7-itch-io-giveaway"
+      },
+      {
+        "id": "819",
+        "title": "Exit Limbo: Opening (IndieGala)",
+        "platforms": "PC, DRM-Free",
+        "type": "Oyun",
+        "key": false,
+        "worth": "$6.99",
+        "endsAt": null,
+        "url": "https://www.gamerpower.com/open/exit-limbo-opening-pc"
+      },
+      {
+        "id": "3697",
+        "title": "NIGHTBELL (Itch.io)",
+        "platforms": "PC, Itch.io, DRM-Free",
+        "type": "Oyun",
+        "key": false,
+        "worth": "$3.99",
+        "endsAt": "2026-12-31 23:59:00",
+        "url": "https://www.gamerpower.com/open/nightbell-itch-io-giveaway"
+      },
+      {
+        "id": "3676",
+        "title": "Dire Echo (itchio)",
+        "platforms": "PC, Itch.io, DRM-Free",
+        "type": "Oyun",
+        "key": false,
+        "worth": "$5.99",
+        "endsAt": "2026-12-31 23:59:00",
+        "url": "https://www.gamerpower.com/open/dire-echo-itchio-giveaway"
+      },
+      {
+        "id": "3628",
+        "title": "Liminal Lane (itch.io)",
+        "platforms": "PC, Itch.io, DRM-Free",
+        "type": "Oyun",
+        "key": false,
+        "worth": "$1.99",
+        "endsAt": "2027-01-01 23:59:00",
+        "url": "https://www.gamerpower.com/open/liminal-lane-itch-io-giveaway"
+      },
+      {
+        "id": "3765",
+        "title": "Poubelle City (Itch.io)",
+        "platforms": "PC, Itch.io, DRM-Free",
+        "type": "Oyun",
+        "key": false,
+        "worth": "$3.99",
+        "endsAt": "2026-12-25 23:59:00",
+        "url": "https://www.gamerpower.com/open/poubelle-city-itch-io-giveaway"
+      },
+      {
+        "id": "3911",
+        "title": "Easy as Pi (Itch.io)",
+        "platforms": "PC, Itch.io",
+        "type": "Oyun",
+        "key": false,
+        "worth": "$3.14",
+        "endsAt": "2027-01-05 23:59:00",
+        "url": "https://www.gamerpower.com/open/easy-as-pi-itch-io-giveaway"
+      },
+      {
+        "id": "1669",
+        "title": "Assassin at Crimson Keep (itch.io)",
+        "platforms": "PC, Itch.io, DRM-Free",
+        "type": "Oyun",
+        "key": false,
+        "worth": "$4.99",
+        "endsAt": "2027-01-05 23:59:59",
+        "url": "https://www.gamerpower.com/open/assassin-at-crimson-keep"
+      },
+      {
+        "id": "3771",
+        "title": "Liminal Space Holiday (Itch.io)",
+        "platforms": "PC, Itch.io, DRM-Free",
+        "type": "Oyun",
+        "key": false,
+        "worth": "$3.00",
+        "endsAt": "2027-01-01 23:59:00",
+        "url": "https://www.gamerpower.com/open/liminal-space-holiday-itch-io-giveaway"
+      },
+      {
+        "id": "3096",
+        "title": "Madness Inside (itch.io)",
+        "platforms": "PC, Itch.io, DRM-Free",
+        "type": "Oyun",
+        "key": false,
+        "worth": "$6.99",
+        "endsAt": "2026-12-31 23:59:59",
+        "url": "https://www.gamerpower.com/open/madness-inside-itch-io-giveaway"
+      },
+      {
+        "id": "3595",
+        "title": "The Lost Painter (itchio)",
+        "platforms": "PC, Itch.io, DRM-Free",
+        "type": "Oyun",
+        "key": false,
+        "worth": "$2.99",
+        "endsAt": "2027-01-01 23:59:00",
+        "url": "https://www.gamerpower.com/open/the-lost-painter-itchio-giveaway"
+      },
+      {
+        "id": "3386",
+        "title": "Maze Burrow (itch.io)",
+        "platforms": "PC, Itch.io, DRM-Free",
+        "type": "Oyun",
+        "key": false,
+        "worth": "$2.99",
+        "endsAt": "2027-01-05 23:59:00",
+        "url": "https://www.gamerpower.com/open/maze-burrow-itch-io-giveaway"
+      },
       {
         "id": "1482",
         "title": "Will Glow the Wisp (itchio)",
@@ -319,6 +483,16 @@
         "worth": "$9.99",
         "endsAt": null,
         "url": "https://www.gamerpower.com/open/dwarven-realms-steam-key-giveaway"
+      },
+      {
+        "id": "3553",
+        "title": "Sleep Demon (Itchio)",
+        "platforms": "PC, Itch.io, DRM-Free",
+        "type": "Oyun",
+        "key": false,
+        "worth": "$1.99",
+        "endsAt": "2027-01-01 23:59:00",
+        "url": "https://www.gamerpower.com/open/sleep-demon-itchio-giveaway"
       },
       {
         "id": "3691",
