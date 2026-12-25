@@ -1,14 +1,13 @@
 # Ücretsiz oyunlar ve içerikler
 
-Son kontrol: 25 Aralık 2026 18:55 (İstanbul saati)
+Son kontrol: 26 Aralık 2026 00:04 (İstanbul saati)
 
 ## Epic Games Store — şu an ücretsiz
 
-- [Sea of Stars: Sunset Edition](https://store.epicgames.com/tr/p/sea-of-stars-sunset-edition-c9cf97) — 25 Aralık 2026 19:00 tarihine kadar
+- [DEATHLOOP](https://store.epicgames.com/tr/p/deathloop) — 26 Aralık 2026 19:00 tarihine kadar
 
 ## Epic Games Store — sıradaki
 
-- DEATHLOOP — 25 Aralık 2026 19:00 tarihinde başlıyor
 - Mystery Game 11 - Holiday Sale 2026 — 26 Aralık 2026 19:00 tarihinde başlıyor
 
 ## Steam — kalıcı ücretsiz (%100 indirim)
@@ -58,7 +57,6 @@ Kaynak: [LootScraper](https://github.com/eikowagenknecht/lootscraper)
 - [Best Plumber (IndieGala)](https://www.gamerpower.com/open/best-plumber-pc-giveaway) — PC, DRM-Free — değeri $29.99
 - [Warframe Igaro Syandana and Ice Colour Picker Pack](https://www.gamerpower.com/open/warframe-igaro-syandana-and-ice-colour-picker-pack-key-giveaway) — PC, Playstation 5, Xbox Series X|S, Playstation 4, Xbox One, Android, iOS — DLC — anahtar/kod
 - [Battle Ram (IndieGala)](https://www.gamerpower.com/open/battle-ram-pc-giveaway) — PC, DRM-Free — değeri $29.99
-- [Leaper (IndieGala)](https://www.gamerpower.com/open/leaper-pc-giveaway) — PC, DRM-Free — değeri $4.99
 - [Dwarven Realms (Steam)](https://www.gamerpower.com/open/dwarven-realms-steam-key-giveaway) — PC, Steam — anahtar/kod — değeri $9.99
 - [Sleep Demon (Itchio)](https://www.gamerpower.com/open/sleep-demon-itchio-giveaway) — PC, Itch.io, DRM-Free — değeri $1.99 — son: 2027-01-01 23:59:00
 - [Crystal Saga Nova: Free Gift Pack Keys](https://www.gamerpower.com/open/crystal-saga-nova-free-gift-pack-keys) — PC — DLC — son: 2028-01-01 23:59:00
@@ -69,6 +67,7 @@ Kaynak: [LootScraper](https://github.com/eikowagenknecht/lootscraper)
 - [Super Animal Royale Bundle](https://www.gamerpower.com/open/super-animal-royale-bundle-key-giveaway) — PC — DLC — anahtar/kod
 - [Idle Champions Lae'zel](https://www.gamerpower.com/open/idle-champions-lae-zel-key-giveaway) — PC, Playstation 5, Xbox Series X|S, Playstation 4, Xbox One, Android, iOS — DLC — anahtar/kod
 - [Star Trek Online: Corruption Gift Pack](https://www.gamerpower.com/open/star-trek-online-corruption-gift-pack-key-giveaway) — PC — DLC — anahtar/kod
+- [Blade and Soul NEO Anniversary Weapon Skin](https://www.gamerpower.com/open/blade-and-soul-neo-anniversary-weapon-skin-key-giveaway) — PC — DLC — anahtar/kod
 
 Veri: [GamerPower](https://www.gamerpower.com)
 
