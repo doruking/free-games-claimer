@@ -1,6 +1,6 @@
 # Ücretsiz oyunlar ve içerikler
 
-Son kontrol: 26 Aralık 2026 00:04 (İstanbul saati)
+Son kontrol: 26 Aralık 2026 11:03 (İstanbul saati)
 
 ## Epic Games Store — şu an ücretsiz
 
@@ -36,7 +36,6 @@ Kaynak: [LootScraper](https://github.com/eikowagenknecht/lootscraper)
 - [NIGHTBELL (Itch.io)](https://www.gamerpower.com/open/nightbell-itch-io-giveaway) — PC, Itch.io, DRM-Free — değeri $3.99 — son: 2026-12-31 23:59:00
 - [Dire Echo (itchio)](https://www.gamerpower.com/open/dire-echo-itchio-giveaway) — PC, Itch.io, DRM-Free — değeri $5.99 — son: 2026-12-31 23:59:00
 - [Liminal Lane (itch.io)](https://www.gamerpower.com/open/liminal-lane-itch-io-giveaway) — PC, Itch.io, DRM-Free — değeri $1.99 — son: 2027-01-01 23:59:00
-- [Poubelle City (Itch.io)](https://www.gamerpower.com/open/poubelle-city-itch-io-giveaway) — PC, Itch.io, DRM-Free — değeri $3.99 — son: 2026-12-25 23:59:00
 - [Easy as Pi (Itch.io)](https://www.gamerpower.com/open/easy-as-pi-itch-io-giveaway) — PC, Itch.io — değeri $3.14 — son: 2027-01-05 23:59:00
 - [Assassin at Crimson Keep (itch.io)](https://www.gamerpower.com/open/assassin-at-crimson-keep) — PC, Itch.io, DRM-Free — değeri $4.99 — son: 2027-01-05 23:59:59
 - [Liminal Space Holiday (Itch.io)](https://www.gamerpower.com/open/liminal-space-holiday-itch-io-giveaway) — PC, Itch.io, DRM-Free — değeri $3.00 — son: 2027-01-01 23:59:00
@@ -68,6 +67,7 @@ Kaynak: [LootScraper](https://github.com/eikowagenknecht/lootscraper)
 - [Idle Champions Lae'zel](https://www.gamerpower.com/open/idle-champions-lae-zel-key-giveaway) — PC, Playstation 5, Xbox Series X|S, Playstation 4, Xbox One, Android, iOS — DLC — anahtar/kod
 - [Star Trek Online: Corruption Gift Pack](https://www.gamerpower.com/open/star-trek-online-corruption-gift-pack-key-giveaway) — PC — DLC — anahtar/kod
 - [Blade and Soul NEO Anniversary Weapon Skin](https://www.gamerpower.com/open/blade-and-soul-neo-anniversary-weapon-skin-key-giveaway) — PC — DLC — anahtar/kod
+- [KARDS Special Bundle](https://www.gamerpower.com/open/kards-special-bundle-key-giveaway) — PC — DLC — anahtar/kod
 
 Veri: [GamerPower](https://www.gamerpower.com)
 
