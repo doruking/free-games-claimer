@@ -1,21 +1,21 @@
 {
   "epic": {
-    "key": "b147a2be906141109b85a94b5a8d54e0@2026-12-26T16:00:00.000Z",
+    "key": "a8e2ea044b3940f5ac72d4a6b287f3b4@2026-12-27T16:00:00.000Z",
     "current": [
       {
-        "id": "b147a2be906141109b85a94b5a8d54e0",
-        "title": "DEATHLOOP",
-        "url": "https://store.epicgames.com/tr/p/deathloop",
-        "endsAt": "2026-12-26T16:00:00.000Z"
+        "id": "a8e2ea044b3940f5ac72d4a6b287f3b4",
+        "title": "UNBEATABLE",
+        "url": "https://store.epicgames.com/tr/p/unbeatable-e0ea49",
+        "endsAt": "2026-12-27T16:00:00.000Z"
       }
     ],
     "upcoming": [
       {
-        "id": "a8e2ea044b3940f5ac72d4a6b287f3b4",
-        "title": "Mystery Game 11 - Holiday Sale 2026",
+        "id": "c44e9c5a41fd409baca8acb28887ecd8",
+        "title": "Mystery Game 12 - Holiday Sale 2026",
         "url": "https://store.epicgames.com/tr/free-games",
-        "startsAt": "2026-12-26T16:00:00.000Z",
-        "endsAt": "2026-12-27T16:00:00.000Z"
+        "startsAt": "2026-12-27T16:00:00.000Z",
+        "endsAt": "2026-12-28T16:00:00.000Z"
       }
     ]
   },
@@ -62,8 +62,9 @@
       "https://feed.eikowagenknecht.com/lootscraper/11131",
       "https://feed.eikowagenknecht.com/lootscraper/11132",
       "https://feed.eikowagenknecht.com/lootscraper/11133",
-      "https://feed.eikowagenknecht.com/lootscraper/11134",
       "https://feed.eikowagenknecht.com/lootscraper/11135",
+      "https://feed.eikowagenknecht.com/lootscraper/11136",
+      "https://feed.eikowagenknecht.com/lootscraper/11134",
       "https://feed.eikowagenknecht.com/lootscraper/11082",
       "https://feed.eikowagenknecht.com/lootscraper/11106",
       "https://feed.eikowagenknecht.com/lootscraper/11130",
@@ -188,16 +189,6 @@
         "worth": "$5.00",
         "endsAt": "2027-01-05 23:59:00",
         "url": "https://www.gamerpower.com/open/labyrinthine-dreams-itch-io-giveaway"
-      },
-      {
-        "id": "3432",
-        "title": "Saga of the Moon Priestess (Itch.io)",
-        "platforms": "PC, Itch.io, DRM-Free",
-        "type": "Oyun",
-        "key": false,
-        "worth": "$5.99",
-        "endsAt": "2026-12-25 23:59:00",
-        "url": "https://www.gamerpower.com/open/saga-of-the-moon-priestess-itch-io-giveaway"
       },
       {
         "id": "3912",

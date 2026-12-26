@@ -1,14 +1,14 @@
 # Ücretsiz oyunlar ve içerikler
 
-Son kontrol: 26 Aralık 2026 11:03 (İstanbul saati)
+Son kontrol: 26 Aralık 2026 22:32 (İstanbul saati)
 
 ## Epic Games Store — şu an ücretsiz
 
-- [DEATHLOOP](https://store.epicgames.com/tr/p/deathloop) — 26 Aralık 2026 19:00 tarihine kadar
+- [UNBEATABLE](https://store.epicgames.com/tr/p/unbeatable-e0ea49) — 27 Aralık 2026 19:00 tarihine kadar
 
 ## Epic Games Store — sıradaki
 
-- Mystery Game 11 - Holiday Sale 2026 — 26 Aralık 2026 19:00 tarihinde başlıyor
+- Mystery Game 12 - Holiday Sale 2026 — 27 Aralık 2026 19:00 tarihinde başlıyor
 
 ## Steam — kalıcı ücretsiz (%100 indirim)
 
@@ -30,7 +30,6 @@ Kaynak: [LootScraper](https://github.com/eikowagenknecht/lootscraper)
 
 - [Hotdog Killer (Itch.io)](https://www.gamerpower.com/open/hotdog-killer-itch-io-giveaway) — PC, Itch.io — değeri $3.50 — son: 2027-01-01 23:59:00
 - [Labyrinthine Dreams (Itch.io)](https://www.gamerpower.com/open/labyrinthine-dreams-itch-io-giveaway) — PC, Itch.io — değeri $5.00 — son: 2027-01-05 23:59:00
-- [Saga of the Moon Priestess (Itch.io)](https://www.gamerpower.com/open/saga-of-the-moon-priestess-itch-io-giveaway) — PC, Itch.io, DRM-Free — değeri $5.99 — son: 2026-12-25 23:59:00
 - [What Happened to Squad 7 (Itch.io)](https://www.gamerpower.com/open/what-happened-to-squad-7-itch-io-giveaway) — PC, Itch.io — değeri $1.99 — son: 2027-01-05 23:59:00
 - [Exit Limbo: Opening (IndieGala)](https://www.gamerpower.com/open/exit-limbo-opening-pc) — PC, DRM-Free — değeri $6.99
 - [NIGHTBELL (Itch.io)](https://www.gamerpower.com/open/nightbell-itch-io-giveaway) — PC, Itch.io, DRM-Free — değeri $3.99 — son: 2026-12-31 23:59:00
@@ -68,6 +67,7 @@ Kaynak: [LootScraper](https://github.com/eikowagenknecht/lootscraper)
 - [Star Trek Online: Corruption Gift Pack](https://www.gamerpower.com/open/star-trek-online-corruption-gift-pack-key-giveaway) — PC — DLC — anahtar/kod
 - [Blade and Soul NEO Anniversary Weapon Skin](https://www.gamerpower.com/open/blade-and-soul-neo-anniversary-weapon-skin-key-giveaway) — PC — DLC — anahtar/kod
 - [KARDS Special Bundle](https://www.gamerpower.com/open/kards-special-bundle-key-giveaway) — PC — DLC — anahtar/kod
+- [Untrusted 10K Credits](https://www.gamerpower.com/open/untrusted-10k-credits-key-giveaway) — PC — DLC — anahtar/kod
 
 Veri: [GamerPower](https://www.gamerpower.com)
 
