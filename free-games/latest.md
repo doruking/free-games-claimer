@@ -1,6 +1,6 @@
 # Ücretsiz oyunlar ve içerikler
 
-Son kontrol: 26 Aralık 2026 22:32 (İstanbul saati)
+Son kontrol: 27 Aralık 2026 18:30 (İstanbul saati)
 
 ## Epic Games Store — şu an ücretsiz
 
@@ -8,7 +8,8 @@ Son kontrol: 26 Aralık 2026 22:32 (İstanbul saati)
 
 ## Epic Games Store — sıradaki
 
-- Mystery Game 12 - Holiday Sale 2026 — 27 Aralık 2026 19:00 tarihinde başlıyor
+- Monument Valley 3 — 27 Aralık 2026 19:00 tarihinde başlıyor
+- Mystery Game 13 - Holiday Sale 2026 — 28 Aralık 2026 19:00 tarihinde başlıyor
 
 ## Steam — kalıcı ücretsiz (%100 indirim)
 

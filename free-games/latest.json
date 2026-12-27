@@ -12,10 +12,17 @@
     "upcoming": [
       {
         "id": "c44e9c5a41fd409baca8acb28887ecd8",
-        "title": "Mystery Game 12 - Holiday Sale 2026",
-        "url": "https://store.epicgames.com/tr/free-games",
+        "title": "Monument Valley 3",
+        "url": "https://store.epicgames.com/tr/p/monument-valley-3-e8f642",
         "startsAt": "2026-12-27T16:00:00.000Z",
         "endsAt": "2026-12-28T16:00:00.000Z"
+      },
+      {
+        "id": "a531d855e14041518358f2d1f743adde",
+        "title": "Mystery Game 13 - Holiday Sale 2026",
+        "url": "https://store.epicgames.com/tr/free-games",
+        "startsAt": "2026-12-28T16:00:00.000Z",
+        "endsAt": "2026-12-29T16:00:00.000Z"
       }
     ]
   },
@@ -62,8 +69,9 @@
       "https://feed.eikowagenknecht.com/lootscraper/11131",
       "https://feed.eikowagenknecht.com/lootscraper/11132",
       "https://feed.eikowagenknecht.com/lootscraper/11133",
-      "https://feed.eikowagenknecht.com/lootscraper/11135",
       "https://feed.eikowagenknecht.com/lootscraper/11136",
+      "https://feed.eikowagenknecht.com/lootscraper/11137",
+      "https://feed.eikowagenknecht.com/lootscraper/11135",
       "https://feed.eikowagenknecht.com/lootscraper/11134",
       "https://feed.eikowagenknecht.com/lootscraper/11082",
       "https://feed.eikowagenknecht.com/lootscraper/11106",
