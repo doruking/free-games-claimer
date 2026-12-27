@@ -1,14 +1,13 @@
 # Ücretsiz oyunlar ve içerikler
 
-Son kontrol: 27 Aralık 2026 18:30 (İstanbul saati)
+Son kontrol: 27 Aralık 2026 23:18 (İstanbul saati)
 
 ## Epic Games Store — şu an ücretsiz
 
-- [UNBEATABLE](https://store.epicgames.com/tr/p/unbeatable-e0ea49) — 27 Aralık 2026 19:00 tarihine kadar
+- [Monument Valley 3](https://store.epicgames.com/tr/p/monument-valley-3-e8f642) — 28 Aralık 2026 19:00 tarihine kadar
 
 ## Epic Games Store — sıradaki
 
-- Monument Valley 3 — 27 Aralık 2026 19:00 tarihinde başlıyor
 - Mystery Game 13 - Holiday Sale 2026 — 28 Aralık 2026 19:00 tarihinde başlıyor
 
 ## Steam — kalıcı ücretsiz (%100 indirim)
