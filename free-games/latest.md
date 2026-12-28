@@ -1,14 +1,14 @@
 # Ücretsiz oyunlar ve içerikler
 
-Son kontrol: 27 Aralık 2026 23:18 (İstanbul saati)
+Son kontrol: 28 Aralık 2026 23:14 (İstanbul saati)
 
 ## Epic Games Store — şu an ücretsiz
 
-- [Monument Valley 3](https://store.epicgames.com/tr/p/monument-valley-3-e8f642) — 28 Aralık 2026 19:00 tarihine kadar
+- [Alien: Isolation](https://store.epicgames.com/tr/p/alien-isolation) — 29 Aralık 2026 19:00 tarihine kadar
 
 ## Epic Games Store — sıradaki
 
-- Mystery Game 13 - Holiday Sale 2026 — 28 Aralık 2026 19:00 tarihinde başlıyor
+- Mystery Game 14 - Holiday Sale 2026 — 29 Aralık 2026 19:00 tarihinde başlıyor
 
 ## Steam — kalıcı ücretsiz (%100 indirim)
 
@@ -16,7 +16,7 @@ Son kontrol: 27 Aralık 2026 23:18 (İstanbul saati)
 
 ## GOG — bedava (giveaway ve %100 indirim)
 
-- [Memoria (giveaway)](https://www.gog.com/en/game/memoria)
+- Şu an bedava oyun görünmüyor.
 
 ## Diğer platformlar (Prime Gaming, Humble, Fab, Epic mobil) — son 7 gün
 
@@ -73,19 +73,13 @@ Veri: [GamerPower](https://www.gamerpower.com)
 
 ## Play Store — ücretsiz uygulama ve oyunlar (%100 indirim)
 
-- [Another World – NPC Rewards](https://play.google.com/store/apps/details?id=ai.neuralarcade.another_world) — normalde $7.50
-- [Icy Village: Survival Idle](https://play.google.com/store/apps/details?id=com.unimob.icy.village) — normalde $1
-- [My Company: Business Simulator](https://play.google.com/store/apps/details?id=com.yaofuntech.game.mycompany) — normalde $5
-- [Prism – Light & Laser Puzzle](https://play.google.com/store/apps/details?id=com.mezario.prism) — normalde $3
-- [Neo Monsters](https://play.google.com/store/apps/details?id=com.pockettrend.neomonsters) — normalde $1
-- [BuddyChef](https://play.google.com/store/apps/details?id=buddychef.app) — normalde $2
-- [Cushion Kings: Sprint Cars](https://play.google.com/store/apps/details?id=com.cushionkings.game) — normalde $5
-- [STEELWORKS: Steel Mill Tycoon](https://play.google.com/store/apps/details?id=net.nakawa.steelworks3d) — normalde $3.25
-- [Medieval Conquest: Rise](https://play.google.com/store/apps/details?id=com.amtadgh.medievalconquest) — normalde $2.50
-- [Box Head: Roguelike Premium](https://play.google.com/store/apps/details?id=com.pantheraplay.boxheadpremium) — normalde $1
-- [Space shooter – Galaxy attack](https://play.google.com/store/apps/details?id=com.game.space.shooter2) — normalde $1
+- [Joseon Blades: Card Roguelike](https://play.google.com/store/apps/details?id=com.joseonblades.game) — normalde $3.75
+- [Infinity Dungeon 2!](https://play.google.com/store/apps/details?id=com.zabob.infinitydungeon2vip) — normalde $1
+- [Naturally Unstable](https://play.google.com/store/apps/details?id=com.coldrice.overgrowth) — normalde $2
+- [Defense Zone 3 Ultra HD](https://play.google.com/store/apps/details?id=net.defensezone3.ultra) — normalde $3
+- [Traffix: Traffic Simulator](https://play.google.com/store/apps/details?id=com.infinity.traffix) — normalde $2.25
 
-Kaynak: [9to5Toys günlük Google Play fırsatları](https://9to5toys.com/2026/12/22/holiday-google-play-deals/), 2026-12-22. Süre dolmuş olabilir, almadan önce Play Store'da fiyatı kontrol et.
+Kaynak: [9to5Toys günlük Google Play fırsatları](https://9to5toys.com/2026/12/28/todays-highlight-google-play-deals-64/), 2026-12-28. Süre dolmuş olabilir, almadan önce Play Store'da fiyatı kontrol et.
 
 ## Legion Gaming Community — Game Key Drops
 

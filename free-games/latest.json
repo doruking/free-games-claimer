@@ -1,21 +1,21 @@
 {
   "epic": {
-    "key": "c44e9c5a41fd409baca8acb28887ecd8@2026-12-28T16:00:00.000Z",
+    "key": "a531d855e14041518358f2d1f743adde@2026-12-29T16:00:00.000Z",
     "current": [
       {
-        "id": "c44e9c5a41fd409baca8acb28887ecd8",
-        "title": "Monument Valley 3",
-        "url": "https://store.epicgames.com/tr/p/monument-valley-3-e8f642",
-        "endsAt": "2026-12-28T16:00:00.000Z"
+        "id": "a531d855e14041518358f2d1f743adde",
+        "title": "Alien: Isolation",
+        "url": "https://store.epicgames.com/tr/p/alien-isolation",
+        "endsAt": "2026-12-29T16:00:00.000Z"
       }
     ],
     "upcoming": [
       {
-        "id": "a531d855e14041518358f2d1f743adde",
-        "title": "Mystery Game 13 - Holiday Sale 2026",
+        "id": "6530149f2d574e2a923fe059027e1473",
+        "title": "Mystery Game 14 - Holiday Sale 2026",
         "url": "https://store.epicgames.com/tr/free-games",
-        "startsAt": "2026-12-28T16:00:00.000Z",
-        "endsAt": "2026-12-29T16:00:00.000Z"
+        "startsAt": "2026-12-29T16:00:00.000Z",
+        "endsAt": "2026-12-30T16:00:00.000Z"
       }
     ]
   },
@@ -24,20 +24,13 @@
     "items": []
   },
   "gog": {
-    "key": "giveaway:memoria",
-    "items": [
-      {
-        "id": "giveaway:memoria",
-        "title": "Memoria (giveaway)",
-        "url": "https://www.gog.com/en/game/memoria"
-      }
-    ]
+    "key": "",
+    "items": []
   },
   "lootscraper": {
     "seen": [
       "https://feed.eikowagenknecht.com/lootscraper/10961",
       "https://feed.eikowagenknecht.com/lootscraper/11041",
-      "https://feed.eikowagenknecht.com/lootscraper/11060",
       "https://feed.eikowagenknecht.com/lootscraper/11067",
       "https://feed.eikowagenknecht.com/lootscraper/11080",
       "https://feed.eikowagenknecht.com/lootscraper/11081",
@@ -63,6 +56,9 @@
       "https://feed.eikowagenknecht.com/lootscraper/11132",
       "https://feed.eikowagenknecht.com/lootscraper/11133",
       "https://feed.eikowagenknecht.com/lootscraper/11137",
+      "https://feed.eikowagenknecht.com/lootscraper/11139",
+      "https://feed.eikowagenknecht.com/lootscraper/11140",
+      "https://feed.eikowagenknecht.com/lootscraper/11060",
       "https://feed.eikowagenknecht.com/lootscraper/11138",
       "https://feed.eikowagenknecht.com/lootscraper/11136",
       "https://feed.eikowagenknecht.com/lootscraper/11135",
@@ -985,78 +981,47 @@
     ]
   },
   "play": {
-    "post": "https://9to5toys.com/2026/12/22/holiday-google-play-deals/",
-    "postDate": "2026-12-22",
+    "post": "https://9to5toys.com/2026/12/28/todays-highlight-google-play-deals-64/",
+    "postDate": "2026-12-28",
     "ageFilter": 1,
     "items": [
       {
-        "id": "ai.neuralarcade.another_world",
-        "title": "Another World – NPC Rewards",
-        "url": "https://play.google.com/store/apps/details?id=ai.neuralarcade.another_world",
-        "reg": "$7.50"
+        "id": "com.joseonblades.game",
+        "title": "Joseon Blades: Card Roguelike",
+        "url": "https://play.google.com/store/apps/details?id=com.joseonblades.game",
+        "reg": "$3.75"
       },
       {
-        "id": "com.unimob.icy.village",
-        "title": "Icy Village: Survival Idle",
-        "url": "https://play.google.com/store/apps/details?id=com.unimob.icy.village",
+        "id": "com.zabob.infinitydungeon2vip",
+        "title": "Infinity Dungeon 2!",
+        "url": "https://play.google.com/store/apps/details?id=com.zabob.infinitydungeon2vip",
         "reg": "$1"
       },
       {
-        "id": "com.yaofuntech.game.mycompany",
-        "title": "My Company: Business Simulator",
-        "url": "https://play.google.com/store/apps/details?id=com.yaofuntech.game.mycompany",
-        "reg": "$5"
-      },
-      {
-        "id": "com.mezario.prism",
-        "title": "Prism – Light & Laser Puzzle",
-        "url": "https://play.google.com/store/apps/details?id=com.mezario.prism",
-        "reg": "$3"
-      },
-      {
-        "id": "com.pockettrend.neomonsters",
-        "title": "Neo Monsters",
-        "url": "https://play.google.com/store/apps/details?id=com.pockettrend.neomonsters",
-        "reg": "$1"
-      },
-      {
-        "id": "buddychef.app",
-        "title": "BuddyChef",
-        "url": "https://play.google.com/store/apps/details?id=buddychef.app",
+        "id": "com.coldrice.overgrowth",
+        "title": "Naturally Unstable",
+        "url": "https://play.google.com/store/apps/details?id=com.coldrice.overgrowth",
         "reg": "$2"
       },
       {
-        "id": "com.cushionkings.game",
-        "title": "Cushion Kings: Sprint Cars",
-        "url": "https://play.google.com/store/apps/details?id=com.cushionkings.game",
-        "reg": "$5"
+        "id": "net.defensezone3.ultra",
+        "title": "Defense Zone 3 Ultra HD",
+        "url": "https://play.google.com/store/apps/details?id=net.defensezone3.ultra",
+        "reg": "$3"
       },
       {
-        "id": "net.nakawa.steelworks3d",
-        "title": "STEELWORKS: Steel Mill Tycoon",
-        "url": "https://play.google.com/store/apps/details?id=net.nakawa.steelworks3d",
-        "reg": "$3.25"
-      },
-      {
-        "id": "com.amtadgh.medievalconquest",
-        "title": "Medieval Conquest: Rise",
-        "url": "https://play.google.com/store/apps/details?id=com.amtadgh.medievalconquest",
-        "reg": "$2.50"
-      },
-      {
-        "id": "com.pantheraplay.boxheadpremium",
-        "title": "Box Head: Roguelike Premium",
-        "url": "https://play.google.com/store/apps/details?id=com.pantheraplay.boxheadpremium",
-        "reg": "$1"
-      },
-      {
-        "id": "com.game.space.shooter2",
-        "title": "Space shooter – Galaxy attack",
-        "url": "https://play.google.com/store/apps/details?id=com.game.space.shooter2",
-        "reg": "$1"
+        "id": "com.infinity.traffix",
+        "title": "Traffix: Traffic Simulator",
+        "url": "https://play.google.com/store/apps/details?id=com.infinity.traffix",
+        "reg": "$2.25"
       }
     ],
     "seen": [
+      "com.joseonblades.game",
+      "com.zabob.infinitydungeon2vip",
+      "com.coldrice.overgrowth",
+      "net.defensezone3.ultra",
+      "com.infinity.traffix",
       "ai.neuralarcade.another_world",
       "com.unimob.icy.village",
       "com.yaofuntech.game.mycompany",
