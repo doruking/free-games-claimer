@@ -1,14 +1,14 @@
 # Ücretsiz oyunlar ve içerikler
 
-Son kontrol: 28 Aralık 2026 23:14 (İstanbul saati)
+Son kontrol: 29 Aralık 2026 20:27 (İstanbul saati)
 
 ## Epic Games Store — şu an ücretsiz
 
-- [Alien: Isolation](https://store.epicgames.com/tr/p/alien-isolation) — 29 Aralık 2026 19:00 tarihine kadar
+- [The Survivalists](https://store.epicgames.com/tr/p/the-survivalists-a43bfc) — 30 Aralık 2026 19:00 tarihine kadar
 
 ## Epic Games Store — sıradaki
 
-- Mystery Game 14 - Holiday Sale 2026 — 29 Aralık 2026 19:00 tarihinde başlıyor
+- Mystery Game 15 - Holiday Sale 2026 — 30 Aralık 2026 19:00 tarihinde başlıyor
 
 ## Steam — kalıcı ücretsiz (%100 indirim)
 
@@ -20,6 +20,9 @@ Son kontrol: 28 Aralık 2026 23:14 (İstanbul saati)
 
 ## Diğer platformlar (Prime Gaming, Humble, Fab, Epic mobil) — son 7 gün
 
+- Fab: [Forest Strip - PCG Biome Generator](https://www.fab.com/listings/473b11b3-12c7-463e-8627-c37c8b4a68aa)
+- Fab: [Sandstorm FX | Storms, Tornadoes & Sand Effects](https://www.fab.com/listings/707760fe-c844-477b-8463-bab6230d9bd8)
+- Fab: [Animals - Low Poly Animated Pack](https://www.fab.com/listings/1be6641a-a71c-45eb-af56-98679efd50e3)
 - Epic Games: [Calico (iOS)](https://store.epicgames.com/en-US/p/calico-ios-868e00) — son: 2026-12-31 16:00
 - Epic Games: [Calico (Android)](https://store.epicgames.com/en-US/p/calico-android-83faf9) — son: 2026-12-31 16:00
 - Amazon Prime: [Unrailed!](https://luna.amazon.com/claims/unrailed-epic/dp/amzn1.pg.item.1658c16c-6336-4076-a210-d4d58f5a7f89?g=s&ingress=amzn&ref_=SM_Unrailed_S01_FGWP_CRWN) — son: 2027-01-25 00:00
@@ -73,13 +76,20 @@ Veri: [GamerPower](https://www.gamerpower.com)
 
 ## Play Store — ücretsiz uygulama ve oyunlar (%100 indirim)
 
+- [Diteya](https://play.google.com/store/apps/details?id=com.certaincertain.diteya) — normalde $2
+- [Rogue Gambit: Chess Roguelike](https://play.google.com/store/apps/details?id=com.roguegambit.app) — normalde $2.25
+- [Police Department Tycoon](https://play.google.com/store/apps/details?id=police.department.tycoon) — normalde $0.50
+- [Pixel Knights VIP](https://play.google.com/store/apps/details?id=com.gdx.dh.game.asmg) — normalde $0.50
+- [Monster Killer Pro – Shooter](https://play.google.com/store/apps/details?id=com.pgstudio.bowmasters.rpg.shooting.monster) — normalde $1
+- [Waddle Wings: Duck Adventure](https://play.google.com/store/apps/details?id=com.sumartech.duckmigration) — normalde $1
+- [KidsChess – Chess for children](https://play.google.com/store/apps/details?id=com.ownlinks.kidschess) — normalde $4
 - [Joseon Blades: Card Roguelike](https://play.google.com/store/apps/details?id=com.joseonblades.game) — normalde $3.75
 - [Infinity Dungeon 2!](https://play.google.com/store/apps/details?id=com.zabob.infinitydungeon2vip) — normalde $1
 - [Naturally Unstable](https://play.google.com/store/apps/details?id=com.coldrice.overgrowth) — normalde $2
 - [Defense Zone 3 Ultra HD](https://play.google.com/store/apps/details?id=net.defensezone3.ultra) — normalde $3
 - [Traffix: Traffic Simulator](https://play.google.com/store/apps/details?id=com.infinity.traffix) — normalde $2.25
 
-Kaynak: [9to5Toys günlük Google Play fırsatları](https://9to5toys.com/2026/12/28/todays-highlight-google-play-deals-64/), 2026-12-28. Süre dolmuş olabilir, almadan önce Play Store'da fiyatı kontrol et.
+Kaynak: [9to5Toys günlük Google Play fırsatları](https://9to5toys.com/2026/12/29/todays-highlight-google-play-deals-dune/), 2026-12-29. Süre dolmuş olabilir, almadan önce Play Store'da fiyatı kontrol et.
 
 ## Legion Gaming Community — Game Key Drops
 

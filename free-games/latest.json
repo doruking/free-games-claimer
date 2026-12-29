@@ -1,21 +1,21 @@
 {
   "epic": {
-    "key": "a531d855e14041518358f2d1f743adde@2026-12-29T16:00:00.000Z",
+    "key": "6530149f2d574e2a923fe059027e1473@2026-12-30T16:00:00.000Z",
     "current": [
       {
-        "id": "a531d855e14041518358f2d1f743adde",
-        "title": "Alien: Isolation",
-        "url": "https://store.epicgames.com/tr/p/alien-isolation",
-        "endsAt": "2026-12-29T16:00:00.000Z"
+        "id": "6530149f2d574e2a923fe059027e1473",
+        "title": "The Survivalists",
+        "url": "https://store.epicgames.com/tr/p/the-survivalists-a43bfc",
+        "endsAt": "2026-12-30T16:00:00.000Z"
       }
     ],
     "upcoming": [
       {
-        "id": "6530149f2d574e2a923fe059027e1473",
-        "title": "Mystery Game 14 - Holiday Sale 2026",
+        "id": "59e442a7230d4f5ea04d51c79d4eda1e",
+        "title": "Mystery Game 15 - Holiday Sale 2026",
         "url": "https://store.epicgames.com/tr/free-games",
-        "startsAt": "2026-12-29T16:00:00.000Z",
-        "endsAt": "2026-12-30T16:00:00.000Z"
+        "startsAt": "2026-12-30T16:00:00.000Z",
+        "endsAt": "2026-12-31T16:00:00.000Z"
       }
     ]
   },
@@ -30,13 +30,12 @@
   "lootscraper": {
     "seen": [
       "https://feed.eikowagenknecht.com/lootscraper/10961",
+      "https://feed.eikowagenknecht.com/lootscraper/10976",
       "https://feed.eikowagenknecht.com/lootscraper/11041",
       "https://feed.eikowagenknecht.com/lootscraper/11067",
       "https://feed.eikowagenknecht.com/lootscraper/11080",
       "https://feed.eikowagenknecht.com/lootscraper/11081",
       "https://feed.eikowagenknecht.com/lootscraper/11093",
-      "https://feed.eikowagenknecht.com/lootscraper/11095",
-      "https://feed.eikowagenknecht.com/lootscraper/11096",
       "https://feed.eikowagenknecht.com/lootscraper/11100",
       "https://feed.eikowagenknecht.com/lootscraper/11101",
       "https://feed.eikowagenknecht.com/lootscraper/11102",
@@ -46,10 +45,8 @@
       "https://feed.eikowagenknecht.com/lootscraper/11109",
       "https://feed.eikowagenknecht.com/lootscraper/11110",
       "https://feed.eikowagenknecht.com/lootscraper/11113",
-      "https://feed.eikowagenknecht.com/lootscraper/11114",
       "https://feed.eikowagenknecht.com/lootscraper/11118",
       "https://feed.eikowagenknecht.com/lootscraper/11122",
-      "https://feed.eikowagenknecht.com/lootscraper/11125",
       "https://feed.eikowagenknecht.com/lootscraper/11126",
       "https://feed.eikowagenknecht.com/lootscraper/11128",
       "https://feed.eikowagenknecht.com/lootscraper/11131",
@@ -57,6 +54,15 @@
       "https://feed.eikowagenknecht.com/lootscraper/11133",
       "https://feed.eikowagenknecht.com/lootscraper/11137",
       "https://feed.eikowagenknecht.com/lootscraper/11139",
+      "https://feed.eikowagenknecht.com/lootscraper/11141",
+      "https://feed.eikowagenknecht.com/lootscraper/11142",
+      "https://feed.eikowagenknecht.com/lootscraper/11143",
+      "https://feed.eikowagenknecht.com/lootscraper/11144",
+      "https://feed.eikowagenknecht.com/lootscraper/11145",
+      "https://feed.eikowagenknecht.com/lootscraper/11095",
+      "https://feed.eikowagenknecht.com/lootscraper/11096",
+      "https://feed.eikowagenknecht.com/lootscraper/11114",
+      "https://feed.eikowagenknecht.com/lootscraper/11125",
       "https://feed.eikowagenknecht.com/lootscraper/11140",
       "https://feed.eikowagenknecht.com/lootscraper/11060",
       "https://feed.eikowagenknecht.com/lootscraper/11138",
@@ -66,7 +72,6 @@
       "https://feed.eikowagenknecht.com/lootscraper/11082",
       "https://feed.eikowagenknecht.com/lootscraper/11106",
       "https://feed.eikowagenknecht.com/lootscraper/11130",
-      "https://feed.eikowagenknecht.com/lootscraper/10976",
       "https://feed.eikowagenknecht.com/lootscraper/11107",
       "https://feed.eikowagenknecht.com/lootscraper/11112",
       "https://feed.eikowagenknecht.com/lootscraper/11123",
@@ -140,6 +145,30 @@
       "https://feed.eikowagenknecht.com/lootscraper/10943"
     ],
     "items": [
+      {
+        "id": "https://feed.eikowagenknecht.com/lootscraper/11143",
+        "source": "Fab",
+        "title": "Forest Strip - PCG Biome Generator",
+        "url": "https://www.fab.com/listings/473b11b3-12c7-463e-8627-c37c8b4a68aa",
+        "published": "2026-12-29T15:15:08.574Z",
+        "note": ""
+      },
+      {
+        "id": "https://feed.eikowagenknecht.com/lootscraper/11144",
+        "source": "Fab",
+        "title": "Sandstorm FX | Storms, Tornadoes & Sand Effects",
+        "url": "https://www.fab.com/listings/707760fe-c844-477b-8463-bab6230d9bd8",
+        "published": "2026-12-29T15:15:08.574Z",
+        "note": ""
+      },
+      {
+        "id": "https://feed.eikowagenknecht.com/lootscraper/11142",
+        "source": "Fab",
+        "title": "Animals - Low Poly Animated Pack",
+        "url": "https://www.fab.com/listings/1be6641a-a71c-45eb-af56-98679efd50e3",
+        "published": "2026-12-29T15:15:08.573Z",
+        "note": ""
+      },
       {
         "id": "https://feed.eikowagenknecht.com/lootscraper/11132",
         "source": "Epic Games",
@@ -981,10 +1010,52 @@
     ]
   },
   "play": {
-    "post": "https://9to5toys.com/2026/12/28/todays-highlight-google-play-deals-64/",
-    "postDate": "2026-12-28",
+    "post": "https://9to5toys.com/2026/12/29/todays-highlight-google-play-deals-dune/",
+    "postDate": "2026-12-29",
     "ageFilter": 1,
     "items": [
+      {
+        "id": "com.certaincertain.diteya",
+        "title": "Diteya",
+        "url": "https://play.google.com/store/apps/details?id=com.certaincertain.diteya",
+        "reg": "$2"
+      },
+      {
+        "id": "com.roguegambit.app",
+        "title": "Rogue Gambit: Chess Roguelike",
+        "url": "https://play.google.com/store/apps/details?id=com.roguegambit.app",
+        "reg": "$2.25"
+      },
+      {
+        "id": "police.department.tycoon",
+        "title": "Police Department Tycoon",
+        "url": "https://play.google.com/store/apps/details?id=police.department.tycoon",
+        "reg": "$0.50"
+      },
+      {
+        "id": "com.gdx.dh.game.asmg",
+        "title": "Pixel Knights VIP",
+        "url": "https://play.google.com/store/apps/details?id=com.gdx.dh.game.asmg",
+        "reg": "$0.50"
+      },
+      {
+        "id": "com.pgstudio.bowmasters.rpg.shooting.monster",
+        "title": "Monster Killer Pro – Shooter",
+        "url": "https://play.google.com/store/apps/details?id=com.pgstudio.bowmasters.rpg.shooting.monster",
+        "reg": "$1"
+      },
+      {
+        "id": "com.sumartech.duckmigration",
+        "title": "Waddle Wings: Duck Adventure",
+        "url": "https://play.google.com/store/apps/details?id=com.sumartech.duckmigration",
+        "reg": "$1"
+      },
+      {
+        "id": "com.ownlinks.kidschess",
+        "title": "KidsChess – Chess for children",
+        "url": "https://play.google.com/store/apps/details?id=com.ownlinks.kidschess",
+        "reg": "$4"
+      },
       {
         "id": "com.joseonblades.game",
         "title": "Joseon Blades: Card Roguelike",
@@ -1017,6 +1088,13 @@
       }
     ],
     "seen": [
+      "com.certaincertain.diteya",
+      "com.roguegambit.app",
+      "police.department.tycoon",
+      "com.gdx.dh.game.asmg",
+      "com.pgstudio.bowmasters.rpg.shooting.monster",
+      "com.sumartech.duckmigration",
+      "com.ownlinks.kidschess",
       "com.joseonblades.game",
       "com.zabob.infinitydungeon2vip",
       "com.coldrice.overgrowth",
@@ -1047,7 +1125,6 @@
       "com.sunbeesoft.sheeptycoon",
       "com.netflix.NGP.FootballManagerMobile",
       "com.gameforcouple",
-      "com.roguegambit.app",
       "com.gamma.scan2",
       "com.grantsgames.cma",
       "com.grantsgames.PlanetventureFull",
