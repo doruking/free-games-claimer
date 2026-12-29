@@ -59,6 +59,7 @@
       "https://feed.eikowagenknecht.com/lootscraper/11143",
       "https://feed.eikowagenknecht.com/lootscraper/11144",
       "https://feed.eikowagenknecht.com/lootscraper/11145",
+      "https://feed.eikowagenknecht.com/lootscraper/11146",
       "https://feed.eikowagenknecht.com/lootscraper/11095",
       "https://feed.eikowagenknecht.com/lootscraper/11096",
       "https://feed.eikowagenknecht.com/lootscraper/11114",
@@ -146,12 +147,20 @@
     ],
     "items": [
       {
+        "id": "https://feed.eikowagenknecht.com/lootscraper/11146",
+        "source": "Amazon Prime",
+        "title": "Construction Simulator 3",
+        "url": "https://luna.amazon.com/claims/construction-simulator-3-gog/dp/amzn1.pg.item.565cd1f5-0c9e-4c0a-94bc-24e6992e2cb9?g=s&ingress=amzn&ref_=SM_ConstructionSimulator3_S01_FGWP_CRWN",
+        "published": "2026-12-29T19:00:30.050Z",
+        "note": "son: 2027-02-01 00:00"
+      },
+      {
         "id": "https://feed.eikowagenknecht.com/lootscraper/11143",
         "source": "Fab",
         "title": "Forest Strip - PCG Biome Generator",
         "url": "https://www.fab.com/listings/473b11b3-12c7-463e-8627-c37c8b4a68aa",
         "published": "2026-12-29T15:15:08.574Z",
-        "note": ""
+        "note": "son: 2027-01-12 14:59"
       },
       {
         "id": "https://feed.eikowagenknecht.com/lootscraper/11144",
@@ -159,7 +168,7 @@
         "title": "Sandstorm FX | Storms, Tornadoes & Sand Effects",
         "url": "https://www.fab.com/listings/707760fe-c844-477b-8463-bab6230d9bd8",
         "published": "2026-12-29T15:15:08.574Z",
-        "note": ""
+        "note": "son: 2027-01-12 14:59"
       },
       {
         "id": "https://feed.eikowagenknecht.com/lootscraper/11142",
@@ -167,7 +176,7 @@
         "title": "Animals - Low Poly Animated Pack",
         "url": "https://www.fab.com/listings/1be6641a-a71c-45eb-af56-98679efd50e3",
         "published": "2026-12-29T15:15:08.573Z",
-        "note": ""
+        "note": "son: 2027-01-12 14:59"
       },
       {
         "id": "https://feed.eikowagenknecht.com/lootscraper/11132",
@@ -184,14 +193,6 @@
         "url": "https://store.epicgames.com/en-US/p/calico-android-83faf9",
         "published": "2026-12-24T16:05:47.880Z",
         "note": "son: 2026-12-31 16:00"
-      },
-      {
-        "id": "https://feed.eikowagenknecht.com/lootscraper/11128",
-        "source": "Amazon Prime",
-        "title": "Unrailed!",
-        "url": "https://luna.amazon.com/claims/unrailed-epic/dp/amzn1.pg.item.1658c16c-6336-4076-a210-d4d58f5a7f89?g=s&ingress=amzn&ref_=SM_Unrailed_S01_FGWP_CRWN",
-        "published": "2026-12-22T19:00:35.937Z",
-        "note": "son: 2027-01-25 00:00"
       }
     ]
   },

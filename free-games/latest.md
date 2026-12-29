@@ -1,6 +1,6 @@
 # Ücretsiz oyunlar ve içerikler
 
-Son kontrol: 29 Aralık 2026 20:27 (İstanbul saati)
+Son kontrol: 30 Aralık 2026 01:47 (İstanbul saati)
 
 ## Epic Games Store — şu an ücretsiz
 
@@ -20,12 +20,12 @@ Son kontrol: 29 Aralık 2026 20:27 (İstanbul saati)
 
 ## Diğer platformlar (Prime Gaming, Humble, Fab, Epic mobil) — son 7 gün
 
-- Fab: [Forest Strip - PCG Biome Generator](https://www.fab.com/listings/473b11b3-12c7-463e-8627-c37c8b4a68aa)
-- Fab: [Sandstorm FX | Storms, Tornadoes & Sand Effects](https://www.fab.com/listings/707760fe-c844-477b-8463-bab6230d9bd8)
-- Fab: [Animals - Low Poly Animated Pack](https://www.fab.com/listings/1be6641a-a71c-45eb-af56-98679efd50e3)
+- Amazon Prime: [Construction Simulator 3](https://luna.amazon.com/claims/construction-simulator-3-gog/dp/amzn1.pg.item.565cd1f5-0c9e-4c0a-94bc-24e6992e2cb9?g=s&ingress=amzn&ref_=SM_ConstructionSimulator3_S01_FGWP_CRWN) — son: 2027-02-01 00:00
+- Fab: [Forest Strip - PCG Biome Generator](https://www.fab.com/listings/473b11b3-12c7-463e-8627-c37c8b4a68aa) — son: 2027-01-12 14:59
+- Fab: [Sandstorm FX | Storms, Tornadoes & Sand Effects](https://www.fab.com/listings/707760fe-c844-477b-8463-bab6230d9bd8) — son: 2027-01-12 14:59
+- Fab: [Animals - Low Poly Animated Pack](https://www.fab.com/listings/1be6641a-a71c-45eb-af56-98679efd50e3) — son: 2027-01-12 14:59
 - Epic Games: [Calico (iOS)](https://store.epicgames.com/en-US/p/calico-ios-868e00) — son: 2026-12-31 16:00
 - Epic Games: [Calico (Android)](https://store.epicgames.com/en-US/p/calico-android-83faf9) — son: 2026-12-31 16:00
-- Amazon Prime: [Unrailed!](https://luna.amazon.com/claims/unrailed-epic/dp/amzn1.pg.item.1658c16c-6336-4076-a210-d4d58f5a7f89?g=s&ingress=amzn&ref_=SM_Unrailed_S01_FGWP_CRWN) — son: 2027-01-25 00:00
 
 Kaynak: [LootScraper](https://github.com/eikowagenknecht/lootscraper)
 
