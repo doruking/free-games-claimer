@@ -1,14 +1,14 @@
 # Ücretsiz oyunlar ve içerikler
 
-Son kontrol: 30 Aralık 2026 01:47 (İstanbul saati)
+Son kontrol: 30 Aralık 2026 19:47 (İstanbul saati)
 
 ## Epic Games Store — şu an ücretsiz
 
-- [The Survivalists](https://store.epicgames.com/tr/p/the-survivalists-a43bfc) — 30 Aralık 2026 19:00 tarihine kadar
+- [Another Crab's Treasure](https://store.epicgames.com/tr/p/another-crabs-treasure-643c46) — 31 Aralık 2026 19:00 tarihine kadar
 
 ## Epic Games Store — sıradaki
 
-- Mystery Game 15 - Holiday Sale 2026 — 30 Aralık 2026 19:00 tarihinde başlıyor
+- Mystery Game 16 - Holiday Sale 2026 — 31 Aralık 2026 19:00 tarihinde başlıyor
 
 ## Steam — kalıcı ücretsiz (%100 indirim)
 
@@ -16,7 +16,7 @@ Son kontrol: 30 Aralık 2026 01:47 (İstanbul saati)
 
 ## GOG — bedava (giveaway ve %100 indirim)
 
-- Şu an bedava oyun görünmüyor.
+- [Anna's Quest (giveaway)](https://www.gog.com/en/game/annas_quest)
 
 ## Diğer platformlar (Prime Gaming, Humble, Fab, Epic mobil) — son 7 gün
 
