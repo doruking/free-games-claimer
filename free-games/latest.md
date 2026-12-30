@@ -1,6 +1,6 @@
 # Ücretsiz oyunlar ve içerikler
 
-Son kontrol: 30 Aralık 2026 19:47 (İstanbul saati)
+Son kontrol: 31 Aralık 2026 01:38 (İstanbul saati)
 
 ## Epic Games Store — şu an ücretsiz
 
@@ -94,7 +94,7 @@ Kaynak: [9to5Toys günlük Google Play fırsatları](https://9to5toys.com/2026/1
 ## Legion Gaming Community — Game Key Drops
 
 - [Want to pre-link your accounts? Click here to prep!](https://gaming.lenovo.com/key-drops-demo) — tarih okunamadı
-- [Evoland 2](https://gaming.lenovo.com/evoland-2-key-drops) — 2026-12-30
+- [Train Valley 2](https://gaming.lenovo.com/train-valley-2-key-drops) — tarih okunamadı
 
 ## Fab
 
