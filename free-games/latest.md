@@ -1,6 +1,6 @@
 # Ücretsiz oyunlar ve içerikler
 
-Son kontrol: 31 Aralık 2026 01:38 (İstanbul saati)
+Son kontrol: 31 Aralık 2026 11:53 (İstanbul saati)
 
 ## Epic Games Store — şu an ücretsiz
 
@@ -58,7 +58,6 @@ Kaynak: [LootScraper](https://github.com/eikowagenknecht/lootscraper)
 - [Best Plumber (IndieGala)](https://www.gamerpower.com/open/best-plumber-pc-giveaway) — PC, DRM-Free — değeri $29.99
 - [Warframe Igaro Syandana and Ice Colour Picker Pack](https://www.gamerpower.com/open/warframe-igaro-syandana-and-ice-colour-picker-pack-key-giveaway) — PC, Playstation 5, Xbox Series X|S, Playstation 4, Xbox One, Android, iOS — DLC — anahtar/kod
 - [Battle Ram (IndieGala)](https://www.gamerpower.com/open/battle-ram-pc-giveaway) — PC, DRM-Free — değeri $29.99
-- [Dwarven Realms (Steam)](https://www.gamerpower.com/open/dwarven-realms-steam-key-giveaway) — PC, Steam — anahtar/kod — değeri $9.99
 - [Sleep Demon (Itchio)](https://www.gamerpower.com/open/sleep-demon-itchio-giveaway) — PC, Itch.io, DRM-Free — değeri $1.99 — son: 2027-01-01 23:59:00
 - [Crystal Saga Nova: Free Gift Pack Keys](https://www.gamerpower.com/open/crystal-saga-nova-free-gift-pack-keys) — PC — DLC — son: 2028-01-01 23:59:00
 - [Neverwinter: Cape of the Noble North](https://www.gamerpower.com/open/neverwinter-cape-of-the-noble-north-key-giveaway) — PC — DLC — anahtar/kod
@@ -71,6 +70,7 @@ Kaynak: [LootScraper](https://github.com/eikowagenknecht/lootscraper)
 - [Blade and Soul NEO Anniversary Weapon Skin](https://www.gamerpower.com/open/blade-and-soul-neo-anniversary-weapon-skin-key-giveaway) — PC — DLC — anahtar/kod
 - [KARDS Special Bundle](https://www.gamerpower.com/open/kards-special-bundle-key-giveaway) — PC — DLC — anahtar/kod
 - [Untrusted 10K Credits](https://www.gamerpower.com/open/untrusted-10k-credits-key-giveaway) — PC — DLC — anahtar/kod
+- [GigaBash (Stove)](https://www.gamerpower.com/open/gigabash-pc-giveaway) — PC — değeri $24.99
 
 Veri: [GamerPower](https://www.gamerpower.com)
 
