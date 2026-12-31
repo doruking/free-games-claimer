@@ -1,23 +1,15 @@
 {
   "epic": {
-    "key": "59e442a7230d4f5ea04d51c79d4eda1e@2026-12-31T16:00:00.000Z",
+    "key": "bc46e442de0b4d2aaf317a947e1c0ce1@2027-01-07T16:00:00.000Z",
     "current": [
       {
-        "id": "59e442a7230d4f5ea04d51c79d4eda1e",
-        "title": "Another Crab's Treasure",
-        "url": "https://store.epicgames.com/tr/p/another-crabs-treasure-643c46",
-        "endsAt": "2026-12-31T16:00:00.000Z"
-      }
-    ],
-    "upcoming": [
-      {
         "id": "bc46e442de0b4d2aaf317a947e1c0ce1",
-        "title": "Mystery Game 16 - Holiday Sale 2026",
-        "url": "https://store.epicgames.com/tr/free-games",
-        "startsAt": "2026-12-31T16:00:00.000Z",
+        "title": "PAYDAY 3",
+        "url": "https://store.epicgames.com/tr/p/payday-3",
         "endsAt": "2027-01-07T16:00:00.000Z"
       }
-    ]
+    ],
+    "upcoming": []
   },
   "steam": {
     "key": "",
@@ -37,20 +29,19 @@
     "seen": [
       "https://feed.eikowagenknecht.com/lootscraper/10961",
       "https://feed.eikowagenknecht.com/lootscraper/10976",
+      "https://feed.eikowagenknecht.com/lootscraper/11041",
       "https://feed.eikowagenknecht.com/lootscraper/11067",
       "https://feed.eikowagenknecht.com/lootscraper/11080",
       "https://feed.eikowagenknecht.com/lootscraper/11081",
       "https://feed.eikowagenknecht.com/lootscraper/11093",
+      "https://feed.eikowagenknecht.com/lootscraper/11103",
       "https://feed.eikowagenknecht.com/lootscraper/11108",
       "https://feed.eikowagenknecht.com/lootscraper/11109",
       "https://feed.eikowagenknecht.com/lootscraper/11110",
       "https://feed.eikowagenknecht.com/lootscraper/11113",
       "https://feed.eikowagenknecht.com/lootscraper/11118",
       "https://feed.eikowagenknecht.com/lootscraper/11122",
-      "https://feed.eikowagenknecht.com/lootscraper/11126",
       "https://feed.eikowagenknecht.com/lootscraper/11128",
-      "https://feed.eikowagenknecht.com/lootscraper/11131",
-      "https://feed.eikowagenknecht.com/lootscraper/11132",
       "https://feed.eikowagenknecht.com/lootscraper/11133",
       "https://feed.eikowagenknecht.com/lootscraper/11137",
       "https://feed.eikowagenknecht.com/lootscraper/11139",
@@ -59,13 +50,18 @@
       "https://feed.eikowagenknecht.com/lootscraper/11143",
       "https://feed.eikowagenknecht.com/lootscraper/11144",
       "https://feed.eikowagenknecht.com/lootscraper/11146",
+      "https://feed.eikowagenknecht.com/lootscraper/11149",
+      "https://feed.eikowagenknecht.com/lootscraper/11150",
+      "https://feed.eikowagenknecht.com/lootscraper/11151",
+      "https://feed.eikowagenknecht.com/lootscraper/11152",
+      "https://feed.eikowagenknecht.com/lootscraper/11126",
+      "https://feed.eikowagenknecht.com/lootscraper/11131",
+      "https://feed.eikowagenknecht.com/lootscraper/11132",
       "https://feed.eikowagenknecht.com/lootscraper/11147",
       "https://feed.eikowagenknecht.com/lootscraper/11148",
-      "https://feed.eikowagenknecht.com/lootscraper/11041",
       "https://feed.eikowagenknecht.com/lootscraper/11100",
       "https://feed.eikowagenknecht.com/lootscraper/11101",
       "https://feed.eikowagenknecht.com/lootscraper/11102",
-      "https://feed.eikowagenknecht.com/lootscraper/11103",
       "https://feed.eikowagenknecht.com/lootscraper/11104",
       "https://feed.eikowagenknecht.com/lootscraper/11145",
       "https://feed.eikowagenknecht.com/lootscraper/11095",
@@ -155,6 +151,22 @@
     ],
     "items": [
       {
+        "id": "https://feed.eikowagenknecht.com/lootscraper/11152",
+        "source": "Epic Games",
+        "title": "Mark of the Deep (iOS)",
+        "url": "https://store.epicgames.com/en-US/p/mark-of-the-deep-ios-71e9d1",
+        "published": "2026-12-31T16:35:30.308Z",
+        "note": "son: 2027-01-07 16:00"
+      },
+      {
+        "id": "https://feed.eikowagenknecht.com/lootscraper/11151",
+        "source": "Epic Games",
+        "title": "Mark of the Deep (Android)",
+        "url": "https://store.epicgames.com/en-US/p/mark-of-the-deep-android-ddf622",
+        "published": "2026-12-31T16:35:06.704Z",
+        "note": "son: 2027-01-07 16:00"
+      },
+      {
         "id": "https://feed.eikowagenknecht.com/lootscraper/11146",
         "source": "Amazon Prime",
         "title": "Construction Simulator 3",
@@ -185,22 +197,6 @@
         "url": "https://www.fab.com/listings/1be6641a-a71c-45eb-af56-98679efd50e3",
         "published": "2026-12-29T15:15:08.573Z",
         "note": "son: 2027-01-12 14:59"
-      },
-      {
-        "id": "https://feed.eikowagenknecht.com/lootscraper/11132",
-        "source": "Epic Games",
-        "title": "Calico (iOS)",
-        "url": "https://store.epicgames.com/en-US/p/calico-ios-868e00",
-        "published": "2026-12-24T16:15:14.872Z",
-        "note": "son: 2026-12-31 16:00"
-      },
-      {
-        "id": "https://feed.eikowagenknecht.com/lootscraper/11131",
-        "source": "Epic Games",
-        "title": "Calico (Android)",
-        "url": "https://store.epicgames.com/en-US/p/calico-android-83faf9",
-        "published": "2026-12-24T16:05:47.880Z",
-        "note": "son: 2026-12-31 16:00"
       }
     ]
   },

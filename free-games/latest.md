@@ -1,14 +1,14 @@
 # Ücretsiz oyunlar ve içerikler
 
-Son kontrol: 31 Aralık 2026 11:53 (İstanbul saati)
+Son kontrol: 31 Aralık 2026 19:56 (İstanbul saati)
 
 ## Epic Games Store — şu an ücretsiz
 
-- [Another Crab's Treasure](https://store.epicgames.com/tr/p/another-crabs-treasure-643c46) — 31 Aralık 2026 19:00 tarihine kadar
+- [PAYDAY 3](https://store.epicgames.com/tr/p/payday-3) — 7 Ocak 2027 19:00 tarihine kadar
 
 ## Epic Games Store — sıradaki
 
-- Mystery Game 16 - Holiday Sale 2026 — 31 Aralık 2026 19:00 tarihinde başlıyor
+- Duyurulmuş bir sonraki oyun yok.
 
 ## Steam — kalıcı ücretsiz (%100 indirim)
 
@@ -20,12 +20,12 @@ Son kontrol: 31 Aralık 2026 11:53 (İstanbul saati)
 
 ## Diğer platformlar (Prime Gaming, Humble, Fab, Epic mobil) — son 7 gün
 
+- Epic Games: [Mark of the Deep (iOS)](https://store.epicgames.com/en-US/p/mark-of-the-deep-ios-71e9d1) — son: 2027-01-07 16:00
+- Epic Games: [Mark of the Deep (Android)](https://store.epicgames.com/en-US/p/mark-of-the-deep-android-ddf622) — son: 2027-01-07 16:00
 - Amazon Prime: [Construction Simulator 3](https://luna.amazon.com/claims/construction-simulator-3-gog/dp/amzn1.pg.item.565cd1f5-0c9e-4c0a-94bc-24e6992e2cb9?g=s&ingress=amzn&ref_=SM_ConstructionSimulator3_S01_FGWP_CRWN) — son: 2027-02-01 00:00
 - Fab: [Forest Strip - PCG Biome Generator](https://www.fab.com/listings/473b11b3-12c7-463e-8627-c37c8b4a68aa) — son: 2027-01-12 14:59
 - Fab: [Sandstorm FX | Storms, Tornadoes & Sand Effects](https://www.fab.com/listings/707760fe-c844-477b-8463-bab6230d9bd8) — son: 2027-01-12 14:59
 - Fab: [Animals - Low Poly Animated Pack](https://www.fab.com/listings/1be6641a-a71c-45eb-af56-98679efd50e3) — son: 2027-01-12 14:59
-- Epic Games: [Calico (iOS)](https://store.epicgames.com/en-US/p/calico-ios-868e00) — son: 2026-12-31 16:00
-- Epic Games: [Calico (Android)](https://store.epicgames.com/en-US/p/calico-android-83faf9) — son: 2026-12-31 16:00
 
 Kaynak: [LootScraper](https://github.com/eikowagenknecht/lootscraper)
 
