@@ -243,26 +243,6 @@
         "url": "https://www.gamerpower.com/open/exit-limbo-opening-pc"
       },
       {
-        "id": "3697",
-        "title": "NIGHTBELL (Itch.io)",
-        "platforms": "PC, Itch.io, DRM-Free",
-        "type": "Oyun",
-        "key": false,
-        "worth": "$3.99",
-        "endsAt": "2026-12-31 23:59:00",
-        "url": "https://www.gamerpower.com/open/nightbell-itch-io-giveaway"
-      },
-      {
-        "id": "3676",
-        "title": "Dire Echo (itchio)",
-        "platforms": "PC, Itch.io, DRM-Free",
-        "type": "Oyun",
-        "key": false,
-        "worth": "$5.99",
-        "endsAt": "2026-12-31 23:59:00",
-        "url": "https://www.gamerpower.com/open/dire-echo-itchio-giveaway"
-      },
-      {
         "id": "3628",
         "title": "Liminal Lane (itch.io)",
         "platforms": "PC, Itch.io, DRM-Free",
@@ -309,7 +289,7 @@
         "type": "Oyun",
         "key": false,
         "worth": "$6.99",
-        "endsAt": "2026-12-31 23:59:59",
+        "endsAt": "2027-12-31 23:59:59",
         "url": "https://www.gamerpower.com/open/madness-inside-itch-io-giveaway"
       },
       {
@@ -353,26 +333,6 @@
         "url": "https://www.gamerpower.com/open/world-of-tanks-holiday-ops-bonus-code-giveaway"
       },
       {
-        "id": "3871",
-        "title": "World of Warships: Holiday Pack",
-        "platforms": "PC",
-        "type": "DLC",
-        "key": false,
-        "worth": null,
-        "endsAt": "2026-12-31 23:59:00",
-        "url": "https://www.gamerpower.com/open/world-of-warships-holiday-pack-giveaway"
-      },
-      {
-        "id": "3861",
-        "title": "Rulebound (itch.io)",
-        "platforms": "PC, Itch.io",
-        "type": "Oyun",
-        "key": false,
-        "worth": "$6.99",
-        "endsAt": "2026-12-31 23:59:00",
-        "url": "https://www.gamerpower.com/open/rulebound-itch-io-giveaway"
-      },
-      {
         "id": "3334",
         "title": "Mysterious House (IndieGala)",
         "platforms": "PC, DRM-Free",
@@ -391,16 +351,6 @@
         "worth": null,
         "endsAt": null,
         "url": "https://www.gamerpower.com/open/kettlebell-inferno-hotel-afterimage-effect-key-giveaway"
-      },
-      {
-        "id": "1546",
-        "title": "Dead by Daylight 100k Bloodpoints",
-        "platforms": "PC",
-        "type": "DLC",
-        "key": true,
-        "worth": null,
-        "endsAt": "2026-12-31 23:59:59",
-        "url": "https://www.gamerpower.com/open/dead-by-daylight-100k-bloodpoints-key-giveaway"
       },
       {
         "id": "3346",

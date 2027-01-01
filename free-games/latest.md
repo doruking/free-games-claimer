@@ -1,6 +1,6 @@
 # Ücretsiz oyunlar ve içerikler
 
-Son kontrol: 31 Aralık 2026 19:56 (İstanbul saati)
+Son kontrol: 1 Ocak 2027 12:12 (İstanbul saati)
 
 ## Epic Games Store — şu an ücretsiz
 
@@ -35,22 +35,17 @@ Kaynak: [LootScraper](https://github.com/eikowagenknecht/lootscraper)
 - [Labyrinthine Dreams (Itch.io)](https://www.gamerpower.com/open/labyrinthine-dreams-itch-io-giveaway) — PC, Itch.io — değeri $5.00 — son: 2027-01-05 23:59:00
 - [What Happened to Squad 7 (Itch.io)](https://www.gamerpower.com/open/what-happened-to-squad-7-itch-io-giveaway) — PC, Itch.io — değeri $1.99 — son: 2027-01-05 23:59:00
 - [Exit Limbo: Opening (IndieGala)](https://www.gamerpower.com/open/exit-limbo-opening-pc) — PC, DRM-Free — değeri $6.99
-- [NIGHTBELL (Itch.io)](https://www.gamerpower.com/open/nightbell-itch-io-giveaway) — PC, Itch.io, DRM-Free — değeri $3.99 — son: 2026-12-31 23:59:00
-- [Dire Echo (itchio)](https://www.gamerpower.com/open/dire-echo-itchio-giveaway) — PC, Itch.io, DRM-Free — değeri $5.99 — son: 2026-12-31 23:59:00
 - [Liminal Lane (itch.io)](https://www.gamerpower.com/open/liminal-lane-itch-io-giveaway) — PC, Itch.io, DRM-Free — değeri $1.99 — son: 2027-01-01 23:59:00
 - [Easy as Pi (Itch.io)](https://www.gamerpower.com/open/easy-as-pi-itch-io-giveaway) — PC, Itch.io — değeri $3.14 — son: 2027-01-05 23:59:00
 - [Assassin at Crimson Keep (itch.io)](https://www.gamerpower.com/open/assassin-at-crimson-keep) — PC, Itch.io, DRM-Free — değeri $4.99 — son: 2027-01-05 23:59:59
 - [Liminal Space Holiday (Itch.io)](https://www.gamerpower.com/open/liminal-space-holiday-itch-io-giveaway) — PC, Itch.io, DRM-Free — değeri $3.00 — son: 2027-01-01 23:59:00
-- [Madness Inside (itch.io)](https://www.gamerpower.com/open/madness-inside-itch-io-giveaway) — PC, Itch.io, DRM-Free — değeri $6.99 — son: 2026-12-31 23:59:59
+- [Madness Inside (itch.io)](https://www.gamerpower.com/open/madness-inside-itch-io-giveaway) — PC, Itch.io, DRM-Free — değeri $6.99 — son: 2027-12-31 23:59:59
 - [The Lost Painter (itchio)](https://www.gamerpower.com/open/the-lost-painter-itchio-giveaway) — PC, Itch.io, DRM-Free — değeri $2.99 — son: 2027-01-01 23:59:00
 - [Maze Burrow (itch.io)](https://www.gamerpower.com/open/maze-burrow-itch-io-giveaway) — PC, Itch.io, DRM-Free — değeri $2.99 — son: 2027-01-05 23:59:00
 - [Will Glow the Wisp (itchio)](https://www.gamerpower.com/open/will-glow-the-wisp-itchio) — PC, Itch.io, DRM-Free — değeri $2.99 — son: 2027-01-05 23:59:59
 - [World of Tanks Holiday Ops Bonus Code](https://www.gamerpower.com/open/world-of-tanks-holiday-ops-bonus-code-giveaway) — PC — DLC — son: 2027-01-11 23:59:00
-- [World of Warships: Holiday Pack](https://www.gamerpower.com/open/world-of-warships-holiday-pack-giveaway) — PC — DLC — son: 2026-12-31 23:59:00
-- [Rulebound (itch.io)](https://www.gamerpower.com/open/rulebound-itch-io-giveaway) — PC, Itch.io — değeri $6.99 — son: 2026-12-31 23:59:00
 - [Mysterious House (IndieGala)](https://www.gamerpower.com/open/mysterious-house-pc-giveaway) — PC, DRM-Free — değeri $0.99
 - [Kettlebell: Inferno Hotel Afterimage Effect](https://www.gamerpower.com/open/kettlebell-inferno-hotel-afterimage-effect-key-giveaway) — PC — DLC — anahtar/kod
-- [Dead by Daylight 100k Bloodpoints](https://www.gamerpower.com/open/dead-by-daylight-100k-bloodpoints-key-giveaway) — PC — DLC — anahtar/kod — son: 2026-12-31 23:59:59
 - [My Darkest Witch (IndieGala)](https://www.gamerpower.com/open/my-darkest-witch-pc-giveaway) — PC, DRM-Free — değeri $4.99
 - [ANCIENT EVIL (IndieGala)](https://www.gamerpower.com/open/ancient-evil-pc-giveaway) — PC, DRM-Free — değeri $4.99
 - [Last Room (IndieGala)](https://www.gamerpower.com/open/last-room-pc-giveaway) — PC, DRM-Free — değeri $29.99
@@ -71,6 +66,11 @@ Kaynak: [LootScraper](https://github.com/eikowagenknecht/lootscraper)
 - [KARDS Special Bundle](https://www.gamerpower.com/open/kards-special-bundle-key-giveaway) — PC — DLC — anahtar/kod
 - [Untrusted 10K Credits](https://www.gamerpower.com/open/untrusted-10k-credits-key-giveaway) — PC — DLC — anahtar/kod
 - [GigaBash (Stove)](https://www.gamerpower.com/open/gigabash-pc-giveaway) — PC — değeri $24.99
+- [Tomb Raider Legacy of Atlantis: Lara Croft Wetsuit Skin](https://www.gamerpower.com/open/tomb-raider-legacy-of-atlantis-lara-croft-wetsuit-skin-giveaway) — PC, Playstation 5, Xbox One — DLC
+- [Vampire Master Gift Pack Codes](https://www.gamerpower.com/open/vampire-master-gift-pack-codes-giveaway) — PC — DLC
+- [Arena Breakout: Infinite Koen Pack](https://www.gamerpower.com/open/arena-breakout-infinite-koen-pack-key-giveaway) — PC — DLC — anahtar/kod
+- [Sharknado VR (Rift)](https://www.gamerpower.com/open/sharknado-vr-rift-giveaway) — VR — değeri $1.99
+- [Magic: The Gathering Arena Sliver Overlord Sleeve](https://www.gamerpower.com/open/magic-the-gathering-arena-sliver-overlord-sleeve-key-giveaway) — PC — DLC — anahtar/kod
 
 Veri: [GamerPower](https://www.gamerpower.com)
 
