@@ -1,6 +1,6 @@
 # Ücretsiz oyunlar ve içerikler
 
-Son kontrol: 1 Ocak 2027 12:12 (İstanbul saati)
+Son kontrol: 2 Ocak 2027 11:44 (İstanbul saati)
 
 ## Epic Games Store — şu an ücretsiz
 
@@ -31,16 +31,12 @@ Kaynak: [LootScraper](https://github.com/eikowagenknecht/lootscraper)
 
 ## Diğer çekilişler (Steam anahtarları, Itch.io, IndieGala, Android/iOS...)
 
-- [Hotdog Killer (Itch.io)](https://www.gamerpower.com/open/hotdog-killer-itch-io-giveaway) — PC, Itch.io — değeri $3.50 — son: 2027-01-01 23:59:00
 - [Labyrinthine Dreams (Itch.io)](https://www.gamerpower.com/open/labyrinthine-dreams-itch-io-giveaway) — PC, Itch.io — değeri $5.00 — son: 2027-01-05 23:59:00
 - [What Happened to Squad 7 (Itch.io)](https://www.gamerpower.com/open/what-happened-to-squad-7-itch-io-giveaway) — PC, Itch.io — değeri $1.99 — son: 2027-01-05 23:59:00
 - [Exit Limbo: Opening (IndieGala)](https://www.gamerpower.com/open/exit-limbo-opening-pc) — PC, DRM-Free — değeri $6.99
-- [Liminal Lane (itch.io)](https://www.gamerpower.com/open/liminal-lane-itch-io-giveaway) — PC, Itch.io, DRM-Free — değeri $1.99 — son: 2027-01-01 23:59:00
 - [Easy as Pi (Itch.io)](https://www.gamerpower.com/open/easy-as-pi-itch-io-giveaway) — PC, Itch.io — değeri $3.14 — son: 2027-01-05 23:59:00
 - [Assassin at Crimson Keep (itch.io)](https://www.gamerpower.com/open/assassin-at-crimson-keep) — PC, Itch.io, DRM-Free — değeri $4.99 — son: 2027-01-05 23:59:59
-- [Liminal Space Holiday (Itch.io)](https://www.gamerpower.com/open/liminal-space-holiday-itch-io-giveaway) — PC, Itch.io, DRM-Free — değeri $3.00 — son: 2027-01-01 23:59:00
 - [Madness Inside (itch.io)](https://www.gamerpower.com/open/madness-inside-itch-io-giveaway) — PC, Itch.io, DRM-Free — değeri $6.99 — son: 2027-12-31 23:59:59
-- [The Lost Painter (itchio)](https://www.gamerpower.com/open/the-lost-painter-itchio-giveaway) — PC, Itch.io, DRM-Free — değeri $2.99 — son: 2027-01-01 23:59:00
 - [Maze Burrow (itch.io)](https://www.gamerpower.com/open/maze-burrow-itch-io-giveaway) — PC, Itch.io, DRM-Free — değeri $2.99 — son: 2027-01-05 23:59:00
 - [Will Glow the Wisp (itchio)](https://www.gamerpower.com/open/will-glow-the-wisp-itchio) — PC, Itch.io, DRM-Free — değeri $2.99 — son: 2027-01-05 23:59:59
 - [World of Tanks Holiday Ops Bonus Code](https://www.gamerpower.com/open/world-of-tanks-holiday-ops-bonus-code-giveaway) — PC — DLC — son: 2027-01-11 23:59:00
@@ -53,7 +49,6 @@ Kaynak: [LootScraper](https://github.com/eikowagenknecht/lootscraper)
 - [Best Plumber (IndieGala)](https://www.gamerpower.com/open/best-plumber-pc-giveaway) — PC, DRM-Free — değeri $29.99
 - [Warframe Igaro Syandana and Ice Colour Picker Pack](https://www.gamerpower.com/open/warframe-igaro-syandana-and-ice-colour-picker-pack-key-giveaway) — PC, Playstation 5, Xbox Series X|S, Playstation 4, Xbox One, Android, iOS — DLC — anahtar/kod
 - [Battle Ram (IndieGala)](https://www.gamerpower.com/open/battle-ram-pc-giveaway) — PC, DRM-Free — değeri $29.99
-- [Sleep Demon (Itchio)](https://www.gamerpower.com/open/sleep-demon-itchio-giveaway) — PC, Itch.io, DRM-Free — değeri $1.99 — son: 2027-01-01 23:59:00
 - [Crystal Saga Nova: Free Gift Pack Keys](https://www.gamerpower.com/open/crystal-saga-nova-free-gift-pack-keys) — PC — DLC — son: 2028-01-01 23:59:00
 - [Neverwinter: Cape of the Noble North](https://www.gamerpower.com/open/neverwinter-cape-of-the-noble-north-key-giveaway) — PC — DLC — anahtar/kod
 - [007 First Light: Ops Radiant Outfit](https://www.gamerpower.com/open/007-first-light-ops-radiant-outfit-key-giveaway) — PC, Playstation 5, Xbox Series X|S, Nintendo Switch — DLC — anahtar/kod — son: 2027-05-27 23:59:00
@@ -71,6 +66,11 @@ Kaynak: [LootScraper](https://github.com/eikowagenknecht/lootscraper)
 - [Arena Breakout: Infinite Koen Pack](https://www.gamerpower.com/open/arena-breakout-infinite-koen-pack-key-giveaway) — PC — DLC — anahtar/kod
 - [Sharknado VR (Rift)](https://www.gamerpower.com/open/sharknado-vr-rift-giveaway) — VR — değeri $1.99
 - [Magic: The Gathering Arena Sliver Overlord Sleeve](https://www.gamerpower.com/open/magic-the-gathering-arena-sliver-overlord-sleeve-key-giveaway) — PC — DLC — anahtar/kod
+- [ScreenPlay CCG: Box Office Bundle](https://www.gamerpower.com/open/screenplay-ccg-box-office-bundle-key-giveaway) — PC — DLC — anahtar/kod
+- [World of Tanks - Invite/Bonus Code](https://www.gamerpower.com/open/world-of-tanks-invite-bonus-code-giveaway) — PC — DLC
+- [The Elder Scrolls Online: Experience Scroll](https://www.gamerpower.com/open/the-elder-scrolls-online-experience-scroll-key-giveaway) — PC, Playstation 5, Xbox Series X|S, Playstation 4, Xbox One — DLC — anahtar/kod
+- [Homeworld 3 Emblem](https://www.gamerpower.com/open/homeworld-3-emblem-key-giveaway) — PC — DLC — anahtar/kod
+- [The Elder Scrolls Online: Pyromancer's Quandary Emote](https://www.gamerpower.com/open/the-elder-scrolls-online-pyromancer-s-quandary-emote-key-giveaway) — PC, Playstation 5, Xbox Series X|S, Playstation 4, Xbox One — DLC — anahtar/kod
 
 Veri: [GamerPower](https://www.gamerpower.com)
 

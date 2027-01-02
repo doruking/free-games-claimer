@@ -204,16 +204,6 @@
   "gamerpower": {
     "items": [
       {
-        "id": "3913",
-        "title": "Hotdog Killer (Itch.io)",
-        "platforms": "PC, Itch.io",
-        "type": "Oyun",
-        "key": false,
-        "worth": "$3.50",
-        "endsAt": "2027-01-01 23:59:00",
-        "url": "https://www.gamerpower.com/open/hotdog-killer-itch-io-giveaway"
-      },
-      {
         "id": "3914",
         "title": "Labyrinthine Dreams (Itch.io)",
         "platforms": "PC, Itch.io",
@@ -244,16 +234,6 @@
         "url": "https://www.gamerpower.com/open/exit-limbo-opening-pc"
       },
       {
-        "id": "3628",
-        "title": "Liminal Lane (itch.io)",
-        "platforms": "PC, Itch.io, DRM-Free",
-        "type": "Oyun",
-        "key": false,
-        "worth": "$1.99",
-        "endsAt": "2027-01-01 23:59:00",
-        "url": "https://www.gamerpower.com/open/liminal-lane-itch-io-giveaway"
-      },
-      {
         "id": "3911",
         "title": "Easy as Pi (Itch.io)",
         "platforms": "PC, Itch.io",
@@ -274,16 +254,6 @@
         "url": "https://www.gamerpower.com/open/assassin-at-crimson-keep"
       },
       {
-        "id": "3771",
-        "title": "Liminal Space Holiday (Itch.io)",
-        "platforms": "PC, Itch.io, DRM-Free",
-        "type": "Oyun",
-        "key": false,
-        "worth": "$3.00",
-        "endsAt": "2027-01-01 23:59:00",
-        "url": "https://www.gamerpower.com/open/liminal-space-holiday-itch-io-giveaway"
-      },
-      {
         "id": "3096",
         "title": "Madness Inside (itch.io)",
         "platforms": "PC, Itch.io, DRM-Free",
@@ -292,16 +262,6 @@
         "worth": "$6.99",
         "endsAt": "2027-12-31 23:59:59",
         "url": "https://www.gamerpower.com/open/madness-inside-itch-io-giveaway"
-      },
-      {
-        "id": "3595",
-        "title": "The Lost Painter (itchio)",
-        "platforms": "PC, Itch.io, DRM-Free",
-        "type": "Oyun",
-        "key": false,
-        "worth": "$2.99",
-        "endsAt": "2027-01-01 23:59:00",
-        "url": "https://www.gamerpower.com/open/the-lost-painter-itchio-giveaway"
       },
       {
         "id": "3386",
@@ -422,16 +382,6 @@
         "worth": "$29.99",
         "endsAt": null,
         "url": "https://www.gamerpower.com/open/battle-ram-pc-giveaway"
-      },
-      {
-        "id": "3553",
-        "title": "Sleep Demon (Itchio)",
-        "platforms": "PC, Itch.io, DRM-Free",
-        "type": "Oyun",
-        "key": false,
-        "worth": "$1.99",
-        "endsAt": "2027-01-01 23:59:00",
-        "url": "https://www.gamerpower.com/open/sleep-demon-itchio-giveaway"
       },
       {
         "id": "3691",
