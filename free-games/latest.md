@@ -1,6 +1,6 @@
 # Ücretsiz oyunlar ve içerikler
 
-Son kontrol: 2 Ocak 2027 11:44 (İstanbul saati)
+Son kontrol: 2 Ocak 2027 18:57 (İstanbul saati)
 
 ## Epic Games Store — şu an ücretsiz
 
@@ -16,7 +16,7 @@ Son kontrol: 2 Ocak 2027 11:44 (İstanbul saati)
 
 ## GOG — bedava (giveaway ve %100 indirim)
 
-- [Anna's Quest (giveaway)](https://www.gog.com/en/game/annas_quest)
+- Şu an bedava oyun görünmüyor.
 
 ## Diğer platformlar (Prime Gaming, Humble, Fab, Epic mobil) — son 7 gün
 

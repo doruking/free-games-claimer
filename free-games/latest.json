@@ -16,31 +16,18 @@
     "items": []
   },
   "gog": {
-    "key": "giveaway:annas_quest",
-    "items": [
-      {
-        "id": "giveaway:annas_quest",
-        "title": "Anna's Quest (giveaway)",
-        "url": "https://www.gog.com/en/game/annas_quest"
-      }
-    ]
+    "key": "",
+    "items": []
   },
   "lootscraper": {
     "seen": [
       "https://feed.eikowagenknecht.com/lootscraper/10961",
-      "https://feed.eikowagenknecht.com/lootscraper/10976",
-      "https://feed.eikowagenknecht.com/lootscraper/11041",
-      "https://feed.eikowagenknecht.com/lootscraper/11067",
       "https://feed.eikowagenknecht.com/lootscraper/11080",
       "https://feed.eikowagenknecht.com/lootscraper/11081",
       "https://feed.eikowagenknecht.com/lootscraper/11093",
-      "https://feed.eikowagenknecht.com/lootscraper/11103",
-      "https://feed.eikowagenknecht.com/lootscraper/11104",
       "https://feed.eikowagenknecht.com/lootscraper/11108",
       "https://feed.eikowagenknecht.com/lootscraper/11109",
       "https://feed.eikowagenknecht.com/lootscraper/11110",
-      "https://feed.eikowagenknecht.com/lootscraper/11113",
-      "https://feed.eikowagenknecht.com/lootscraper/11118",
       "https://feed.eikowagenknecht.com/lootscraper/11128",
       "https://feed.eikowagenknecht.com/lootscraper/11137",
       "https://feed.eikowagenknecht.com/lootscraper/11139",
@@ -49,17 +36,26 @@
       "https://feed.eikowagenknecht.com/lootscraper/11143",
       "https://feed.eikowagenknecht.com/lootscraper/11144",
       "https://feed.eikowagenknecht.com/lootscraper/11146",
+      "https://feed.eikowagenknecht.com/lootscraper/11147",
       "https://feed.eikowagenknecht.com/lootscraper/11149",
       "https://feed.eikowagenknecht.com/lootscraper/11150",
       "https://feed.eikowagenknecht.com/lootscraper/11151",
       "https://feed.eikowagenknecht.com/lootscraper/11152",
       "https://feed.eikowagenknecht.com/lootscraper/11153",
+      "https://feed.eikowagenknecht.com/lootscraper/11154",
+      "https://feed.eikowagenknecht.com/lootscraper/11155",
+      "https://feed.eikowagenknecht.com/lootscraper/10976",
+      "https://feed.eikowagenknecht.com/lootscraper/11041",
+      "https://feed.eikowagenknecht.com/lootscraper/11067",
+      "https://feed.eikowagenknecht.com/lootscraper/11103",
+      "https://feed.eikowagenknecht.com/lootscraper/11104",
+      "https://feed.eikowagenknecht.com/lootscraper/11113",
+      "https://feed.eikowagenknecht.com/lootscraper/11118",
       "https://feed.eikowagenknecht.com/lootscraper/11122",
       "https://feed.eikowagenknecht.com/lootscraper/11133",
       "https://feed.eikowagenknecht.com/lootscraper/11126",
       "https://feed.eikowagenknecht.com/lootscraper/11131",
       "https://feed.eikowagenknecht.com/lootscraper/11132",
-      "https://feed.eikowagenknecht.com/lootscraper/11147",
       "https://feed.eikowagenknecht.com/lootscraper/11148",
       "https://feed.eikowagenknecht.com/lootscraper/11100",
       "https://feed.eikowagenknecht.com/lootscraper/11101",
